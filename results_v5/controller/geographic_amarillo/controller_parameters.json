@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_amarillo",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "RandomForest",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair75",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0013759032814740048,
+  "FixedObjective": 0.001571993364995152,
+  "AdaptiveShiftedRegret": 0.0013759032814740048,
+  "FixedShiftedRegret": 0.001571993364995152,
+  "AdaptiveHistoricalRegret": 0.0017326536428169525,
+  "FixedHistoricalRegret": 0.0012875139171483307,
+  "ObjectiveImprovementPercent": 12.473976537537858,
+  "Accepted": 359,
+  "Improved": 10,
+  "Worsened": 8,
+  "RuntimeSeconds": 4.5525459999917075
+}

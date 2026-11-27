@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_texas",
+  "Scheme": "geographic",
+  "Contexts": 396,
+  "Model": "RandomForest",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.00025,
+  "FixedConfiguration": "Direct",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0015957188164551967,
+  "FixedObjective": 0.001658001960732747,
+  "AdaptiveShiftedRegret": 0.0015957188164551967,
+  "FixedShiftedRegret": 0.001658001960732747,
+  "AdaptiveHistoricalRegret": 0.0014300650278248643,
+  "FixedHistoricalRegret": 0.0014300650278248643,
+  "ObjectiveImprovementPercent": 3.7565181316205694,
+  "Accepted": 13,
+  "Improved": 2,
+  "Worsened": 0,
+  "RuntimeSeconds": 4.372331999940798
+}

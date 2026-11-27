@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_plainview",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "RandomForest",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair75",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0013308512802270953,
+  "FixedObjective": 0.0013773454176109596,
+  "AdaptiveShiftedRegret": 0.0013308512802270953,
+  "FixedShiftedRegret": 0.0013773454176109596,
+  "AdaptiveHistoricalRegret": 0.001217565666491327,
+  "FixedHistoricalRegret": 0.001251940630339028,
+  "ObjectiveImprovementPercent": 3.3756337944993877,
+  "Accepted": 247,
+  "Improved": 7,
+  "Worsened": 3,
+  "RuntimeSeconds": 4.825874125002883
+}

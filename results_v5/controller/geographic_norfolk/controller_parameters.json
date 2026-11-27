@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_norfolk",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "KNN",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.00025,
+  "FixedConfiguration": "Repair75",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0012857990118661687,
+  "FixedObjective": 0.0013303137709724483,
+  "AdaptiveShiftedRegret": 0.0012857990118661687,
+  "FixedShiftedRegret": 0.0013303137709724483,
+  "AdaptiveHistoricalRegret": 0.00092487941126018,
+  "FixedHistoricalRegret": 0.0011068823858402666,
+  "ObjectiveImprovementPercent": 3.3461849435520548,
+  "Accepted": 76,
+  "Improved": 11,
+  "Worsened": 6,
+  "RuntimeSeconds": 4.510728665976785
+}

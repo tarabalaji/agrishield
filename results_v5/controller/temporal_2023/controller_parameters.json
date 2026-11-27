@@ -1,0 +1,22 @@
+{
+  "FoldID": "temporal_2023",
+  "Scheme": "temporal",
+  "Contexts": 405,
+  "Model": "RandomForest",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair25",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0011819113863520932,
+  "FixedObjective": 0.0012303483964392185,
+  "AdaptiveShiftedRegret": 0.0011819113863520932,
+  "FixedShiftedRegret": 0.0012303483964392185,
+  "AdaptiveHistoricalRegret": 0.0007910353812373138,
+  "FixedHistoricalRegret": 0.0008447099786659843,
+  "ObjectiveImprovementPercent": 3.936853189495595,
+  "Accepted": 317,
+  "Improved": 13,
+  "Worsened": 8,
+  "RuntimeSeconds": 4.340572832967155
+}

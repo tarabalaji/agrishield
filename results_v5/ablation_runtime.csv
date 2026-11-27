@@ -1,0 +1,37 @@
+FoldID,Configuration,Cached,RuntimeSeconds
+temporal_2020,Full V5.2,True,0.2319575409637764
+temporal_2020,No Physical Features,False,7.762579208007082
+temporal_2020,No Temporal Features,False,7.014920332934707
+temporal_2020,Uniform Weighting,False,12.201657042023726
+temporal_2020,Direct Matched Features,False,14.706176165957004
+temporal_2020,Direct Climate Only,False,9.218027999973856
+temporal_2023,Full V5.2,True,0.6294934590114281
+temporal_2023,No Physical Features,False,9.036717333015986
+temporal_2023,No Temporal Features,False,7.15495066693984
+temporal_2023,Uniform Weighting,False,11.054379625013098
+temporal_2023,Direct Matched Features,False,13.307345832930878
+temporal_2023,Direct Climate Only,False,8.611276082927361
+temporal_2024,Full V5.2,True,0.5924260829342529
+temporal_2024,No Physical Features,False,9.414279791992158
+temporal_2024,No Temporal Features,False,7.582772291032597
+temporal_2024,Uniform Weighting,False,11.336225374951027
+temporal_2024,Direct Matched Features,False,13.098174958024174
+temporal_2024,Direct Climate Only,False,7.545260041952133
+geographic_california,Full V5.2,True,0.6789402909344062
+geographic_california,No Physical Features,False,8.548807582934387
+geographic_california,No Temporal Features,False,7.680918790982105
+geographic_california,Uniform Weighting,False,11.367455333005637
+geographic_california,Direct Matched Features,False,12.74814737495035
+geographic_california,Direct Climate Only,False,7.7777262079762295
+geographic_nebraska,Full V5.2,True,0.6602213749429211
+geographic_nebraska,No Physical Features,False,8.380131958052516
+geographic_nebraska,No Temporal Features,False,7.4102415420347825
+geographic_nebraska,Uniform Weighting,False,10.624059124966152
+geographic_nebraska,Direct Matched Features,False,13.268505832995288
+geographic_nebraska,Direct Climate Only,False,7.712186833028682
+geographic_texas,Full V5.2,True,0.7194970840355381
+geographic_texas,No Physical Features,False,8.242305375053547
+geographic_texas,No Temporal Features,False,7.050959083950147
+geographic_texas,Uniform Weighting,False,11.306427208008245
+geographic_texas,Direct Matched Features,False,12.678267042036168
+geographic_texas,Direct Climate Only,False,8.768618333037011

@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_nebraska",
+    "Scheme": "geographic",
+    "Contexts": 396,
+    "ProposedChanges": 76,
+    "BeneficialChanges": 23,
+    "HarmfulChanges": 51,
+    "SkippedSubfolds": 2,
+    "RuntimeSeconds": 31.86636104201898
+}

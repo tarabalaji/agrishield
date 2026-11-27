@@ -1,0 +1,12 @@
+{
+  "OuterFolds": 19,
+  "DecisionEvaluations": 16524,
+  "BootstrapIterations": 10000,
+  "ConfidenceLevel": 0.95,
+  "RandomSeed": 42,
+  "BootstrapComparisons": 600,
+  "PrimaryCluster": "LocationYear",
+  "SensitivityCluster": "FoldID",
+  "SelectionObjective": "Mean shifted regret across schemes + mean positive historical degradation",
+  "RuntimeSeconds": 1.691792874946259
+}

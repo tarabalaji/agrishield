@@ -1,0 +1,460 @@
+Region,Year,Scenario,StaticTarget,AdaptiveTarget,StaticRegret,AdaptiveRegret,ActualGain,ProposedChange,TargetA,TargetB,Direction,Configuration,RepairCount,InnerFold,SkippedSubfolds,SelectorTrainingContexts,DeltaUtility,RF_Prediction,HGB_Prediction,RF_Gain,HGB_Gain,EnsembleGain,Condition,Accepted,GatedRegret,FinalTarget,Threshold,FoldID,Scheme
+amarillo,2025,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,prolonged_dry_spell,30,40,0.0,0.020832724783405365,-0.020832724783405365,True,30,40,1,soil_moisture:0.75|water_stress:0.75,2,1,0,351,-0.020832724783405365,-0.016588893221266027,-0.014571969744168729,-0.016588893221266027,-0.014571969744168729,-0.016588893221266027,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2025,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,compound_shift,30,30,0.0031156842791854045,0.0031156842791854045,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0031156842791854045,30,0.00025,temporal_2016,temporal
+bakersfield,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2025,severe_warming,30,30,0.0027008488929188834,0.0027008488929188834,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0027008488929188834,30,0.00025,temporal_2016,temporal
+california,2018,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,moderate_warming,30,30,0.0026364068153703624,0.0026364068153703624,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0026364068153703624,30,0.00025,temporal_2016,temporal
+california,2018,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2018,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,compound_shift,40,40,0.000730210370925799,0.000730210370925799,0.0,False,40,40,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.000730210370925799,40,0.00025,temporal_2016,temporal
+california,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2025,severe_warming,40,40,0.0010226110781833553,0.0010226110781833553,0.0,False,40,40,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0010226110781833553,40,0.00025,temporal_2016,temporal
+kearney,2025,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2025,compound_shift,30,30,0.0033979321445394284,0.0033979321445394284,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0033979321445394284,30,0.00025,temporal_2016,temporal
+kearney,2025,drought,0,10,0.0,0.0,0.0,True,0,10,1,soil_moisture:0.75,1,1,0,351,0.0,-0.000280879612496363,-0.001776154320993905,-0.000280879612496363,-0.001776154320993905,-0.001776154320993905,Climate Shift,False,0.0,0,0.00025,temporal_2016,temporal
+kearney,2025,extreme_heatwave,30,0,0.0,0.0,0.0,True,0,30,-1,soil_moisture:1.00|water_stress:0.50,2,1,0,351,0.0,-0.0005346589971757664,-0.0009867719462631466,0.0005346589971757664,0.0009867719462631466,0.0005346589971757664,Climate Shift,True,0.0,0,0.00025,temporal_2016,temporal
+kearney,2025,historical,20,0,0.0,0.0,0.0,True,0,20,-1,soil_moisture:0.75|water_stress:1.00,2,1,0,351,0.0,-0.00031853205217489543,0.0005265841970232503,0.00031853205217489543,-0.0005265841970232503,-0.0005265841970232503,Historical,False,0.0,20,0.00025,temporal_2016,temporal
+kearney,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2025,prolonged_dry_spell,30,20,0.012072230090874991,0.0,0.012072230090874991,True,20,30,-1,soil_moisture:0.75,1,1,0,351,-0.012072230090874991,0.003953681239614109,0.011321810890065986,-0.003953681239614109,-0.011321810890065986,-0.011321810890065986,Climate Shift,False,0.012072230090874991,30,0.00025,temporal_2016,temporal
+kearney,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:1.00,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2025,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,compound_extreme,30,30,0.0004176833597658858,0.0004176833597658858,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0004176833597658858,30,0.00025,temporal_2016,temporal
+modesto,2025,compound_shift,30,30,0.0013527484896658226,0.0013527484896658226,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0013527484896658226,30,0.00025,temporal_2016,temporal
+modesto,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,moderate_warming,40,40,0.0,0.0,0.0,False,40,40,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+modesto,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2025,severe_warming,40,40,0.0,0.0,0.0,False,40,40,0,None,0,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2018,compound_extreme,40,40,0.008243314986797201,0.008243314986797201,0.0,False,40,40,0,soil_moisture:0.50|agricultural_response:0.25,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008243314986797201,40,0.00025,temporal_2016,temporal
+nebraska,2018,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2018,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2018,extreme_heatwave,0,10,0.0,0.0,0.0,True,0,10,1,soil_moisture:0.75|agricultural_response:0.25,2,1,0,351,0.0,-0.0002649863013592244,-0.00221275686196809,-0.0002649863013592244,-0.00221275686196809,-0.00221275686196809,Climate Shift,False,0.0,0,0.00025,temporal_2016,temporal
+nebraska,2018,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2018,moderate_warming,20,30,0.0,0.0,0.0,True,20,30,1,soil_moisture:1.00|water_stress:0.50,2,1,0,351,0.0,-5.3485189294073885e-05,0.008218093691130834,-5.3485189294073885e-05,0.008218093691130834,-5.3485189294073885e-05,Climate Shift,False,0.0,20,0.00025,temporal_2016,temporal
+nebraska,2018,prolonged_dry_spell,40,30,0.012499999999999956,0.0,0.012499999999999956,True,30,40,-1,soil_moisture:0.75,1,1,0,351,-0.012499999999999956,-0.007396418337357896,-0.01187586624656099,0.007396418337357896,0.01187586624656099,0.007396418337357896,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2018,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2018,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.50,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,compound_extreme,40,40,0.008446845691571836,0.008446845691571836,0.0,False,40,40,0,soil_moisture:0.75|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008446845691571836,40,0.00025,temporal_2016,temporal
+nebraska,2025,compound_shift,30,20,0.0,0.0,0.0,True,20,30,-1,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.00034905893332983135,0.009048461503396648,-0.00034905893332983135,-0.009048461503396648,-0.009048461503396648,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:1.00,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,moderate_warming,20,20,0.0,0.0,0.0,False,20,20,0,soil_moisture:1.00|water_stress:0.50,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,20,0.00025,temporal_2016,temporal
+nebraska,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2025,rainfall_redistribution,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2025,severe_warming,20,20,0.0,0.0,0.0,False,20,20,0,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,20,0.00025,temporal_2016,temporal
+norfolk,2025,compound_extreme,40,30,0.011765138081200943,0.0,0.011765138081200943,True,30,40,-1,soil_moisture:0.75|water_stress:0.75,2,1,0,351,-0.011765138081200943,-0.01554840094522616,-0.01463550910016216,0.01554840094522616,0.01463550910016216,0.01463550910016216,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,compound_shift,20,30,0.0,0.0,0.0,True,20,30,1,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.001115331853649575,0.0067991086091135095,0.001115331853649575,0.0067991086091135095,0.001115331853649575,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,drought,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+norfolk,2025,extreme_heatwave,30,40,0.0,0.0,0.0,True,30,40,1,soil_moisture:0.75,1,1,0,351,0.0,-0.00046669156072966656,-0.0034151099636278086,-0.00046669156072966656,-0.0034151099636278086,-0.0034151099636278086,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,historical,40,60,0.0,0.0,0.0,True,40,60,1,soil_moisture:0.75,1,1,0,351,0.0,-0.0038986003536902254,-0.015793868591275646,-0.0038986003536902254,-0.015793868591275646,-0.015793868591275646,Historical,False,0.0,40,0.00025,temporal_2016,temporal
+norfolk,2025,moderate_warming,40,30,0.0,0.0,0.0,True,30,40,-1,soil_moisture:1.00,1,1,0,351,0.0,-0.0006538484900101794,-0.0032754736631108177,0.0006538484900101794,0.0032754736631108177,0.0006538484900101794,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2025,severe_warming,20,20,0.0,0.0,0.0,False,20,20,0,soil_moisture:1.00|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,20,0.00025,temporal_2016,temporal
+plainview,2025,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,compound_shift,30,30,0.0005472407696954784,0.0005472407696954784,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0005472407696954784,30,0.00025,temporal_2016,temporal
+plainview,2025,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,extreme_heatwave,30,40,0.0,0.01846571459513302,-0.01846571459513302,True,30,40,1,soil_moisture:0.25|water_stress:0.75,2,1,0,351,-0.01846571459513302,-0.014627608993503802,-0.014286707303418479,-0.014627608993503802,-0.014286707303418479,-0.014627608993503802,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2025,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2018,compound_extreme,30,30,0.004795319399644393,0.004795319399644393,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004795319399644393,30,0.00025,temporal_2016,temporal
+texas,2018,compound_shift,30,30,0.005246797214100707,0.005246797214100707,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005246797214100707,30,0.00025,temporal_2016,temporal
+texas,2018,drought,30,30,0.004304966617733719,0.004304966617733719,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004304966617733719,30,0.00025,temporal_2016,temporal
+texas,2018,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2018,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2018,moderate_warming,30,30,0.00431118572228506,0.00431118572228506,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00431118572228506,30,0.00025,temporal_2016,temporal
+texas,2018,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2018,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2018,severe_warming,30,30,0.0032446767092531026,0.0032446767092531026,0.0,False,30,30,0,soil_moisture:0.50|evapotranspiration:1.00,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0032446767092531026,30,0.00025,temporal_2016,temporal
+texas,2025,compound_extreme,30,30,0.01088153407503556,0.01088153407503556,0.0,False,30,30,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.01088153407503556,30,0.00025,temporal_2016,temporal
+texas,2025,compound_shift,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+texas,2025,drought,30,30,0.0016875555005680942,0.0016875555005680942,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0016875555005680942,30,0.00025,temporal_2016,temporal
+texas,2025,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2025,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2025,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2025,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2025,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.75,2,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2025,severe_warming,40,40,0.011936138909339089,0.011936138909339089,0.0,False,40,40,0,soil_moisture:1.00,1,1,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.011936138909339089,40,0.00025,temporal_2016,temporal
+amarillo,2024,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,compound_shift,40,30,0.008105700242607039,0.0,0.008105700242607039,True,30,40,-1,soil_moisture:0.50|water_stress:0.50,2,2,0,351,-0.008105700242607039,-0.007231374286001241,-0.005929105226853324,0.007231374286001241,0.005929105226853324,0.005929105226853324,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2024,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2024,compound_extreme,30,30,0.001471496143705453,0.001471496143705453,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.001471496143705453,30,0.00025,temporal_2016,temporal
+bakersfield,2024,compound_shift,30,30,0.011383526736999494,0.011383526736999494,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.011383526736999494,30,0.00025,temporal_2016,temporal
+bakersfield,2024,drought,40,40,0.004882980715040897,0.004882980715040897,0.0,False,40,40,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004882980715040897,40,0.00025,temporal_2016,temporal
+bakersfield,2024,extreme_heatwave,30,30,0.0023611432754067074,0.0023611432754067074,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0023611432754067074,30,0.00025,temporal_2016,temporal
+bakersfield,2024,historical,40,40,0.006530038639429692,0.006530038639429692,0.0,False,40,40,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.006530038639429692,40,0.00025,temporal_2016,temporal
+bakersfield,2024,moderate_warming,30,30,0.002036080213181357,0.002036080213181357,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.002036080213181357,30,0.00025,temporal_2016,temporal
+bakersfield,2024,prolonged_dry_spell,40,40,0.006551811708175426,0.006551811708175426,0.0,False,40,40,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006551811708175426,40,0.00025,temporal_2016,temporal
+bakersfield,2024,rainfall_redistribution,40,40,0.004732178710466384,0.004732178710466384,0.0,False,40,40,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004732178710466384,40,0.00025,temporal_2016,temporal
+bakersfield,2024,severe_warming,30,30,0.01165281145042496,0.01165281145042496,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.01165281145042496,30,0.00025,temporal_2016,temporal
+california,2017,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2017,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2017,drought,30,30,0.006693685455715803,0.006693685455715803,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006693685455715803,30,0.00025,temporal_2016,temporal
+california,2017,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2017,historical,30,30,0.0034660074066006352,0.0034660074066006352,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0034660074066006352,30,0.00025,temporal_2016,temporal
+california,2017,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2017,prolonged_dry_spell,30,30,0.0034881427913018292,0.0034881427913018292,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0034881427913018292,30,0.00025,temporal_2016,temporal
+california,2017,rainfall_redistribution,30,30,0.0059162661290782514,0.0059162661290782514,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0059162661290782514,30,0.00025,temporal_2016,temporal
+california,2017,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,drought,30,30,0.011438581741081033,0.011438581741081033,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.011438581741081033,30,0.00025,temporal_2016,temporal
+california,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,historical,30,30,0.008700830691019679,0.008700830691019679,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.008700830691019679,30,0.00025,temporal_2016,temporal
+california,2024,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,prolonged_dry_spell,30,30,0.008858668694922911,0.008858668694922911,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008858668694922911,30,0.00025,temporal_2016,temporal
+california,2024,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2024,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2024,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|agricultural_response:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2024,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2024,drought,40,40,0.009914903023207744,0.009914903023207744,0.0,False,40,40,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.009914903023207744,40,0.00025,temporal_2016,temporal
+kearney,2024,extreme_heatwave,30,30,0.004273147676412403,0.004273147676412403,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004273147676412403,30,0.00025,temporal_2016,temporal
+kearney,2024,historical,20,10,0.0,0.0,0.0,True,10,20,-1,soil_moisture:1.00,1,2,0,351,0.0,-0.0003487204513234127,-0.00073225242787971,0.0003487204513234127,0.00073225242787971,0.0003487204513234127,Historical,True,0.0,10,0.00025,temporal_2016,temporal
+kearney,2024,moderate_warming,30,30,0.005762750059504218,0.005762750059504218,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005762750059504218,30,0.00025,temporal_2016,temporal
+kearney,2024,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2024,rainfall_redistribution,40,30,0.03747420480659447,0.014471952656356701,0.023002252150237767,True,30,40,-1,soil_moisture:1.00,1,2,0,351,-0.023002252150237767,-0.014499475968227985,-0.015701126720456645,0.014499475968227985,0.015701126720456645,0.014499475968227985,Climate Shift,True,0.014471952656356701,30,0.00025,temporal_2016,temporal
+kearney,2024,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.25|agricultural_response:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,compound_extreme,30,30,0.003934945262386025,0.003934945262386025,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.003934945262386025,30,0.00025,temporal_2016,temporal
+modesto,2024,compound_shift,30,30,0.004563350894726814,0.004563350894726814,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004563350894726814,30,0.00025,temporal_2016,temporal
+modesto,2024,drought,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,extreme_heatwave,30,30,0.006383799443298588,0.006383799443298588,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006383799443298588,30,0.00025,temporal_2016,temporal
+modesto,2024,historical,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,moderate_warming,30,40,0.0,0.015352071868170114,-0.015352071868170114,True,30,40,1,water_stress:0.75,1,2,0,351,-0.015352071868170114,-0.0027293272269611236,-0.00733538528946511,-0.0027293272269611236,-0.00733538528946511,-0.00733538528946511,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2024,severe_warming,30,30,0.0027817228292910112,0.0027817228292910112,0.0,False,30,30,0,water_stress:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0027817228292910112,30,0.00025,temporal_2016,temporal
+nebraska,2017,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|agricultural_response:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2017,compound_shift,40,40,0.019658300398998407,0.019658300398998407,0.0,False,40,40,0,evapotranspiration:0.25,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.019658300398998407,40,0.00025,temporal_2016,temporal
+nebraska,2017,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2017,extreme_heatwave,30,30,0.00134899672387645,0.00134899672387645,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00134899672387645,30,0.00025,temporal_2016,temporal
+nebraska,2017,historical,10,10,0.0,0.0,0.0,False,10,10,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,10,0.00025,temporal_2016,temporal
+nebraska,2017,moderate_warming,30,10,0.0,0.0032031120042490535,-0.0032031120042490535,True,10,30,-1,soil_moisture:1.00,1,2,0,351,0.0032031120042490535,0.0009707715041672273,0.00306105064030679,-0.0009707715041672273,-0.00306105064030679,-0.00306105064030679,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2017,prolonged_dry_spell,40,30,0.021555573040878295,0.0,0.021555573040878295,True,30,40,-1,soil_moisture:0.75,1,2,0,351,-0.021555573040878295,-0.008560669426710356,-0.010941508981991836,0.008560669426710356,0.010941508981991836,0.008560669426710356,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2017,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2017,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.25,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2024,compound_extreme,40,40,0.004440024485604321,0.004440024485604321,0.0,False,40,40,0,water_stress:0.25|agricultural_response:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004440024485604321,40,0.00025,temporal_2016,temporal
+nebraska,2024,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:0.25|agricultural_response:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2024,drought,30,30,0.00958103568604396,0.00958103568604396,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00958103568604396,30,0.00025,temporal_2016,temporal
+nebraska,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2024,historical,20,20,0.0,0.0,0.0,False,20,20,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,20,0.00025,temporal_2016,temporal
+nebraska,2024,moderate_warming,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2024,prolonged_dry_spell,30,30,0.005912830764325805,0.005912830764325805,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005912830764325805,30,0.00025,temporal_2016,temporal
+nebraska,2024,rainfall_redistribution,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2024,severe_warming,30,40,0.0,0.012499999999999956,-0.012499999999999956,True,30,40,1,soil_moisture:0.50|water_stress:1.00,2,2,0,351,-0.012499999999999956,-0.01273311461179036,-0.013598415524088591,-0.01273311461179036,-0.013598415524088591,-0.013598415524088591,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|agricultural_response:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,compound_shift,40,30,0.023655165431083258,0.0,0.023655165431083258,True,30,40,-1,soil_moisture:0.50|water_stress:1.00,2,2,0,351,-0.023655165431083258,-0.015122017315413823,-0.015822244368258808,0.015122017315413823,0.015822244368258808,0.015122017315413823,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,moderate_warming,40,30,0.0,0.0,0.0,True,30,40,-1,soil_moisture:1.00,1,2,0,351,0.0,-0.003898255023435664,-0.009082578375314215,0.003898255023435664,0.009082578375314215,0.003898255023435664,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2024,rainfall_redistribution,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:0.75,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+norfolk,2024,severe_warming,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:0.50|water_stress:1.00,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+plainview,2024,compound_extreme,30,30,0.005051390835512981,0.005051390835512981,0.0,False,30,30,0,soil_moisture:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005051390835512981,30,0.00025,temporal_2016,temporal
+plainview,2024,compound_shift,30,30,0.007435728607908643,0.007435728607908643,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.007435728607908643,30,0.00025,temporal_2016,temporal
+plainview,2024,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2024,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2024,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|agricultural_response:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2024,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2024,rainfall_redistribution,40,40,0.014648592648647818,0.014648592648647818,0.0,False,40,40,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.014648592648647818,40,0.00025,temporal_2016,temporal
+plainview,2024,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,compound_extreme,30,30,0.001998580881359624,0.001998580881359624,0.0,False,30,30,0,soil_moisture:0.50,1,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.001998580881359624,30,0.00025,temporal_2016,temporal
+texas,2017,compound_shift,40,30,0.0,0.00230462506614304,-0.00230462506614304,True,30,40,-1,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.00230462506614304,0.0009366496304125493,-0.0032526335365725043,-0.0009366496304125493,0.0032526335365725043,-0.0009366496304125493,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+texas,2017,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,extreme_heatwave,30,30,0.006271968154931473,0.006271968154931473,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006271968154931473,30,0.00025,temporal_2016,temporal
+texas,2017,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2017,severe_warming,30,30,0.0029544381360665506,0.0029544381360665506,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0029544381360665506,30,0.00025,temporal_2016,temporal
+texas,2024,compound_extreme,30,30,0.003709420517654438,0.003709420517654438,0.0,False,30,30,0,soil_moisture:0.50|evapotranspiration:0.75,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.003709420517654438,30,0.00025,temporal_2016,temporal
+texas,2024,compound_shift,30,30,0.00834424770445752,0.00834424770445752,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00834424770445752,30,0.00025,temporal_2016,temporal
+texas,2024,drought,30,30,0.0024089675176897085,0.0024089675176897085,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0024089675176897085,30,0.00025,temporal_2016,temporal
+texas,2024,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2024,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2024,moderate_warming,40,40,0.0015813662843741083,0.0015813662843741083,0.0,False,40,40,0,soil_moisture:0.25|agricultural_response:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0015813662843741083,40,0.00025,temporal_2016,temporal
+texas,2024,prolonged_dry_spell,40,40,0.008469392768328587,0.008469392768328587,0.0,False,40,40,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008469392768328587,40,0.00025,temporal_2016,temporal
+texas,2024,rainfall_redistribution,30,30,0.007800797241623192,0.007800797241623192,0.0,False,30,30,0,None,0,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.007800797241623192,30,0.00025,temporal_2016,temporal
+texas,2024,severe_warming,30,30,0.005314336711226164,0.005314336711226164,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.50,2,2,0,351,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005314336711226164,30,0.00025,temporal_2016,temporal
+amarillo,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,compound_shift,40,30,0.011763820322605256,0.0,0.011763820322605256,True,30,40,-1,soil_moisture:0.75|evapotranspiration:0.50,2,3,0,378,-0.011763820322605256,-0.013384345764330853,-0.020094356538934047,0.013384345764330853,0.020094356538934047,0.013384345764330853,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2023,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.25,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2023,compound_extreme,30,30,0.01534087181166266,0.01534087181166266,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.01534087181166266,30,0.00025,temporal_2016,temporal
+bakersfield,2023,compound_shift,30,30,0.0052532324686636045,0.0052532324686636045,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0052532324686636045,30,0.00025,temporal_2016,temporal
+bakersfield,2023,drought,30,30,0.00020361240142174886,0.00020361240142174886,0.0,False,30,30,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00020361240142174886,30,0.00025,temporal_2016,temporal
+bakersfield,2023,extreme_heatwave,40,40,0.010043556645941587,0.010043556645941587,0.0,False,40,40,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.010043556645941587,40,0.00025,temporal_2016,temporal
+bakersfield,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2023,moderate_warming,30,30,0.0018069973019111396,0.0018069973019111396,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0018069973019111396,30,0.00025,temporal_2016,temporal
+bakersfield,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2023,severe_warming,30,30,0.004959370494853177,0.004959370494853177,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004959370494853177,30,0.00025,temporal_2016,temporal
+california,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2023,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2023,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2023,historical,30,30,0.005534164032553024,0.005534164032553024,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.005534164032553024,30,0.00025,temporal_2016,temporal
+california,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2023,prolonged_dry_spell,30,30,0.0055617470120402634,0.0055617470120402634,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0055617470120402634,30,0.00025,temporal_2016,temporal
+california,2023,rainfall_redistribution,30,30,0.007214847191877594,0.007214847191877594,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.007214847191877594,30,0.00025,temporal_2016,temporal
+california,2023,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|water_stress:0.25,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,historical,20,20,0.0,0.0,0.0,False,20,20,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,20,0.00025,temporal_2016,temporal
+kearney,2023,moderate_warming,30,10,0.01037586458617501,0.0,0.01037586458617501,True,10,30,-1,soil_moisture:0.75|water_stress:0.75,2,3,0,378,-0.01037586458617501,-0.00044037215516865377,-0.005621740164202559,0.00044037215516865377,0.005621740164202559,0.00044037215516865377,Climate Shift,True,0.0,10,0.00025,temporal_2016,temporal
+kearney,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2023,rainfall_redistribution,30,30,0.021316456711520715,0.021316456711520715,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.021316456711520715,30,0.00025,temporal_2016,temporal
+kearney,2023,severe_warming,30,30,0.005508618582220848,0.005508618582220848,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005508618582220848,30,0.00025,temporal_2016,temporal
+modesto,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,compound_shift,40,40,0.004610503480188988,0.004610503480188988,0.0,False,40,40,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004610503480188988,40,0.00025,temporal_2016,temporal
+modesto,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,extreme_heatwave,40,40,0.0065457160248464374,0.0065457160248464374,0.0,False,40,40,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0065457160248464374,40,0.00025,temporal_2016,temporal
+modesto,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2023,severe_warming,40,40,0.010317825901817512,0.010317825901817512,0.0,False,40,40,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.010317825901817512,40,0.00025,temporal_2016,temporal
+nebraska,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,extreme_heatwave,40,30,0.012383915736211337,0.0,0.012383915736211337,True,30,40,-1,soil_moisture:0.75,1,3,0,378,-0.012383915736211337,-0.010605223663119345,-0.011270084982960756,0.010605223663119345,0.011270084982960756,0.010605223663119345,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2023,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,drought,30,30,0.00033114405950052106,0.00033114405950052106,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00033114405950052106,30,0.00025,temporal_2016,temporal
+norfolk,2023,extreme_heatwave,0,10,0.0,0.0,0.0,True,0,10,1,soil_moisture:0.75,1,3,0,378,0.0,-0.0004774845446350376,-0.0012500617082015074,-0.0004774845446350376,-0.0012500617082015074,-0.0012500617082015074,Climate Shift,False,0.0,0,0.00025,temporal_2016,temporal
+norfolk,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2023,severe_warming,30,30,0.0009742214340517918,0.0009742214340517918,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.75,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0009742214340517918,30,0.00025,temporal_2016,temporal
+plainview,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,compound_shift,30,40,0.0,0.014118744521112725,-0.014118744521112725,True,30,40,1,soil_moisture:0.25|evapotranspiration:1.00,2,3,0,378,-0.014118744521112725,-0.011816555201143391,-0.011784924191778514,-0.011816555201143391,-0.011784924191778514,-0.011816555201143391,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2023,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.25|evapotranspiration:1.00,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,compound_shift,40,40,0.010870990384809875,0.010870990384809875,0.0,False,40,40,0,soil_moisture:0.25|evapotranspiration:1.00,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.010870990384809875,40,0.00025,temporal_2016,temporal
+texas,2023,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,historical,30,30,7.778146147896514e-05,7.778146147896514e-05,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,7.778146147896514e-05,30,0.00025,temporal_2016,temporal
+texas,2023,moderate_warming,30,30,0.004788429392147853,0.004788429392147853,0.0,False,30,30,0,soil_moisture:0.75|evapotranspiration:0.50,2,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004788429392147853,30,0.00025,temporal_2016,temporal
+texas,2023,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,3,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2023,severe_warming,40,30,0.01861917732661833,0.0,0.01861917732661833,True,30,40,-1,soil_moisture:0.25|evapotranspiration:1.00,2,3,0,378,-0.01861917732661833,-0.01103578080883694,-0.012174106725809014,0.01103578080883694,0.012174106725809014,0.01103578080883694,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,compound_extreme,30,30,0.0043961864164761,0.0043961864164761,0.0,False,30,30,0,soil_moisture:1.00,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0043961864164761,30,0.00025,temporal_2016,temporal
+amarillo,2022,compound_shift,30,30,0.0009638254869577256,0.0009638254869577256,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0009638254869577256,30,0.00025,temporal_2016,temporal
+amarillo,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+amarillo,2022,rainfall_redistribution,30,30,0.004818213812255334,0.004818213812255334,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004818213812255334,30,0.00025,temporal_2016,temporal
+amarillo,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2022,compound_extreme,30,30,0.004242438023701167,0.004242438023701167,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004242438023701167,30,0.00025,temporal_2016,temporal
+bakersfield,2022,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2022,drought,30,30,0.00020937502762952143,0.00020937502762952143,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00020937502762952143,30,0.00025,temporal_2016,temporal
+bakersfield,2022,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2022,historical,30,30,0.0014620138528604887,0.0014620138528604887,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0014620138528604887,30,0.00025,temporal_2016,temporal
+bakersfield,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2022,prolonged_dry_spell,30,30,0.0018973675475084661,0.0018973675475084661,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0018973675475084661,30,0.00025,temporal_2016,temporal
+bakersfield,2022,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+bakersfield,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2022,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2022,drought,30,30,0.0006950698331318339,0.0006950698331318339,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0006950698331318339,30,0.00025,temporal_2016,temporal
+california,2022,extreme_heatwave,30,30,0.0008834869826805924,0.0008834869826805924,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0008834869826805924,30,0.00025,temporal_2016,temporal
+california,2022,historical,30,30,0.0024674746639370415,0.0024674746639370415,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0024674746639370415,30,0.00025,temporal_2016,temporal
+california,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2022,prolonged_dry_spell,30,30,0.002584284454273056,0.002584284454273056,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.002584284454273056,30,0.00025,temporal_2016,temporal
+california,2022,rainfall_redistribution,30,30,0.0006173557388038375,0.0006173557388038375,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0006173557388038375,30,0.00025,temporal_2016,temporal
+california,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:1.00|agricultural_response:0.75,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+kearney,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2022,compound_extreme,30,30,0.00044605868006897254,0.00044605868006897254,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00044605868006897254,30,0.00025,temporal_2016,temporal
+modesto,2022,compound_shift,30,30,0.0034067259022413365,0.0034067259022413365,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0034067259022413365,30,0.00025,temporal_2016,temporal
+modesto,2022,drought,30,30,0.0007423850465807513,0.0007423850465807513,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0007423850465807513,30,0.00025,temporal_2016,temporal
+modesto,2022,extreme_heatwave,30,30,4.724924354104765e-05,4.724924354104765e-05,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,4.724924354104765e-05,30,0.00025,temporal_2016,temporal
+modesto,2022,historical,30,30,0.00048108509963651347,0.00048108509963651347,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.00048108509963651347,30,0.00025,temporal_2016,temporal
+modesto,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+modesto,2022,rainfall_redistribution,30,30,0.0005585177850988554,0.0005585177850988554,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0005585177850988554,30,0.00025,temporal_2016,temporal
+modesto,2022,severe_warming,30,30,0.005469544849968533,0.005469544849968533,0.0,False,30,30,0,None,0,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005469544849968533,30,0.00025,temporal_2016,temporal
+nebraska,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:1.00,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2022,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2022,extreme_heatwave,30,30,0.0096781377230023,0.0096781377230023,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0096781377230023,30,0.00025,temporal_2016,temporal
+nebraska,2022,historical,30,30,0.0065570679337634274,0.0065570679337634274,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0065570679337634274,30,0.00025,temporal_2016,temporal
+nebraska,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.75,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2022,rainfall_redistribution,30,30,0.005525065641346694,0.005525065641346694,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005525065641346694,30,0.00025,temporal_2016,temporal
+nebraska,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:0.75,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:1.00,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,water_stress:1.00,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,extreme_heatwave,30,30,0.001384761095788667,0.001384761095788667,0.0,False,30,30,0,evapotranspiration:0.25|water_stress:0.75,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.001384761095788667,30,0.00025,temporal_2016,temporal
+norfolk,2022,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+norfolk,2022,rainfall_redistribution,30,30,0.011270461525565878,0.011270461525565878,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.011270461525565878,30,0.00025,temporal_2016,temporal
+norfolk,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00|water_stress:1.00,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,compound_shift,30,30,0.0001721523204636366,0.0001721523204636366,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0001721523204636366,30,0.00025,temporal_2016,temporal
+plainview,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,historical,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,moderate_warming,40,30,0.0,0.001697828015174041,-0.001697828015174041,True,30,40,-1,soil_moisture:0.75,1,4,0,378,0.001697828015174041,-0.010156722458585687,-0.007755371362190381,0.010156722458585687,0.007755371362190381,0.007755371362190381,Climate Shift,True,0.001697828015174041,30,0.00025,temporal_2016,temporal
+plainview,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+plainview,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,compound_shift,30,30,0.012273413796154875,0.012273413796154875,0.0,False,30,30,0,evapotranspiration:0.50|water_stress:0.50,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.012273413796154875,30,0.00025,temporal_2016,temporal
+texas,2022,drought,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,historical,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50,1,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2022,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,evapotranspiration:0.50|water_stress:0.50,2,4,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2019,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,compound_extreme,30,30,0.003934914159584246,0.003934914159584246,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.003934914159584246,30,0.00025,temporal_2016,temporal
+california,2020,compound_shift,30,30,0.006144280122555357,0.006144280122555357,0.0,False,30,30,0,soil_moisture:0.75,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006144280122555357,30,0.00025,temporal_2016,temporal
+california,2020,drought,30,30,0.0026704989650508937,0.0026704989650508937,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0026704989650508937,30,0.00025,temporal_2016,temporal
+california,2020,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2020,severe_warming,30,30,0.0025548969587986803,0.0025548969587986803,0.0,False,30,30,0,soil_moisture:0.75,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0025548969587986803,30,0.00025,temporal_2016,temporal
+california,2021,compound_extreme,30,30,0.006637666819728882,0.006637666819728882,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.006637666819728882,30,0.00025,temporal_2016,temporal
+california,2021,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2021,drought,30,30,0.0031405042470056266,0.0031405042470056266,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0031405042470056266,30,0.00025,temporal_2016,temporal
+california,2021,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2021,historical,30,30,0.0031083678053054342,0.0031083678053054342,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0031083678053054342,30,0.00025,temporal_2016,temporal
+california,2021,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+california,2021,prolonged_dry_spell,30,30,0.002439339863412382,0.002439339863412382,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.002439339863412382,30,0.00025,temporal_2016,temporal
+california,2021,rainfall_redistribution,30,30,0.0052024016280396435,0.0052024016280396435,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0052024016280396435,30,0.00025,temporal_2016,temporal
+california,2021,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2019,compound_extreme,40,40,0.024998832777244795,0.024998832777244795,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.024998832777244795,40,0.00025,temporal_2016,temporal
+nebraska,2019,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2019,drought,0,20,0.0,0.0,0.0,True,0,20,1,soil_moisture:1.00,1,5,0,378,0.0,-0.00021194686295339548,0.00047478740355344295,-0.00021194686295339548,0.00047478740355344295,-0.00021194686295339548,Climate Shift,False,0.0,0,0.00025,temporal_2016,temporal
+nebraska,2019,extreme_heatwave,30,60,0.0,0.0,0.0,True,30,60,1,soil_moisture:1.00,1,5,0,378,0.0,-0.00935851577722078,-0.013989386472783829,-0.00935851577722078,-0.013989386472783829,-0.013989386472783829,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2019,historical,10,10,0.0,0.0,0.0,False,10,10,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,10,0.00025,temporal_2016,temporal
+nebraska,2019,moderate_warming,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2019,prolonged_dry_spell,10,40,0.0,0.0,0.0,True,10,40,1,soil_moisture:1.00,1,5,0,378,0.0,-0.002396350366367624,-0.004153432372736224,-0.002396350366367624,-0.004153432372736224,-0.004153432372736224,Climate Shift,False,0.0,10,0.00025,temporal_2016,temporal
+nebraska,2019,rainfall_redistribution,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2019,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2020,compound_extreme,40,30,0.020961178391202928,0.0,0.020961178391202928,True,30,40,-1,soil_moisture:0.75|water_stress:0.75,2,5,0,378,-0.020961178391202928,-0.013318757064317233,-0.01032139616276056,0.013318757064317233,0.01032139616276056,0.01032139616276056,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2020,compound_shift,40,40,0.012242415144138374,0.012242415144138374,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.012242415144138374,40,0.00025,temporal_2016,temporal
+nebraska,2020,drought,30,30,0.01062815340692691,0.01062815340692691,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.01062815340692691,30,0.00025,temporal_2016,temporal
+nebraska,2020,extreme_heatwave,40,40,0.0,0.0,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,40,0.00025,temporal_2016,temporal
+nebraska,2020,historical,40,30,0.0,0.0,0.0,True,30,40,-1,soil_moisture:1.00,1,5,0,378,0.0,-0.009983339580809415,-0.014758808084772935,0.009983339580809415,0.014758808084772935,0.009983339580809415,Historical,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2020,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2020,prolonged_dry_spell,30,30,0.004578018926018168,0.004578018926018168,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004578018926018168,30,0.00025,temporal_2016,temporal
+nebraska,2020,rainfall_redistribution,30,30,0.00999422996580046,0.00999422996580046,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00999422996580046,30,0.00025,temporal_2016,temporal
+nebraska,2020,severe_warming,40,30,0.024982230142665318,0.0,0.024982230142665318,True,30,40,-1,soil_moisture:1.00,1,5,0,378,-0.024982230142665318,-0.015569080767406486,-0.017085361069766093,0.015569080767406486,0.017085361069766093,0.015569080767406486,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2021,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.75|water_stress:0.25,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2021,compound_shift,40,40,0.010178326759660572,0.010178326759660572,0.0,False,40,40,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.010178326759660572,40,0.00025,temporal_2016,temporal
+nebraska,2021,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+nebraska,2021,extreme_heatwave,30,30,0.008127463580841376,0.008127463580841376,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008127463580841376,30,0.00025,temporal_2016,temporal
+nebraska,2021,historical,30,30,0.011995043445514275,0.011995043445514275,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.011995043445514275,30,0.00025,temporal_2016,temporal
+nebraska,2021,moderate_warming,40,10,0.019591795502360454,0.0,0.019591795502360454,True,10,40,-1,soil_moisture:1.00,1,5,0,378,-0.019591795502360454,-0.0071679564641884954,-0.009798614255204246,0.0071679564641884954,0.009798614255204246,0.0071679564641884954,Climate Shift,True,0.0,10,0.00025,temporal_2016,temporal
+nebraska,2021,prolonged_dry_spell,30,30,0.00028813270195604535,0.00028813270195604535,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00028813270195604535,30,0.00025,temporal_2016,temporal
+nebraska,2021,rainfall_redistribution,30,30,0.007636962002206316,0.007636962002206316,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.007636962002206316,30,0.00025,temporal_2016,temporal
+nebraska,2021,severe_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.25,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,compound_shift,40,30,0.0077618638510439375,0.0,0.0077618638510439375,True,30,40,-1,soil_moisture:0.50|water_stress:0.75,2,5,0,378,-0.0077618638510439375,-0.009681129071845625,-0.003127888074139327,0.009681129071845625,0.003127888074139327,0.003127888074139327,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,moderate_warming,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,rainfall_redistribution,40,30,0.005812982560102764,0.0,0.005812982560102764,True,30,40,-1,soil_moisture:0.50|water_stress:1.00,2,5,0,378,-0.005812982560102764,-0.01361051983968123,-0.010642034896083674,0.01361051983968123,0.010642034896083674,0.010642034896083674,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+texas,2019,severe_warming,40,30,0.01132434517805625,0.0,0.01132434517805625,True,30,40,-1,soil_moisture:0.50|water_stress:0.75,2,5,0,378,-0.01132434517805625,-0.0106232066188127,-0.006614601901011203,0.0106232066188127,0.006614601901011203,0.006614601901011203,Climate Shift,True,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,compound_extreme,30,30,0.00044134708343024354,0.00044134708343024354,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.00044134708343024354,30,0.00025,temporal_2016,temporal
+texas,2020,compound_shift,30,30,0.009766540814341584,0.009766540814341584,0.0,False,30,30,0,soil_moisture:0.50|evapotranspiration:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.009766540814341584,30,0.00025,temporal_2016,temporal
+texas,2020,drought,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,extreme_heatwave,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,historical,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,moderate_warming,30,30,0.0002699544685256239,0.0002699544685256239,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0002699544685256239,30,0.00025,temporal_2016,temporal
+texas,2020,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,rainfall_redistribution,30,30,0.0,0.0,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2020,severe_warming,30,30,0.0011725996565629115,0.0011725996565629115,0.0,False,30,30,0,soil_moisture:0.50|evapotranspiration:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0011725996565629115,30,0.00025,temporal_2016,temporal
+texas,2021,compound_extreme,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2021,compound_shift,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2021,drought,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2021,extreme_heatwave,30,30,0.004180414739407445,0.004180414739407445,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.004180414739407445,30,0.00025,temporal_2016,temporal
+texas,2021,historical,30,30,0.009380773996889635,0.009380773996889635,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Historical,False,0.009380773996889635,30,0.00025,temporal_2016,temporal
+texas,2021,moderate_warming,30,30,0.009277527143936593,0.009277527143936593,0.0,False,30,30,0,None,0,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.009277527143936593,30,0.00025,temporal_2016,temporal
+texas,2021,prolonged_dry_spell,30,30,0.0,0.0,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.0,30,0.00025,temporal_2016,temporal
+texas,2021,rainfall_redistribution,30,30,0.008458373999685076,0.008458373999685076,0.0,False,30,30,0,soil_moisture:1.00,1,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.008458373999685076,30,0.00025,temporal_2016,temporal
+texas,2021,severe_warming,30,30,0.005691971379962468,0.005691971379962468,0.0,False,30,30,0,soil_moisture:0.50|water_stress:0.75,2,5,0,378,0.0,0.0,0.0,0.0,0.0,0.0,Climate Shift,False,0.005691971379962468,30,0.00025,temporal_2016,temporal

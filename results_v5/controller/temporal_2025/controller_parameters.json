@@ -1,0 +1,22 @@
+{
+  "FoldID": "temporal_2025",
+  "Scheme": "temporal",
+  "Contexts": 405,
+  "Model": "RandomForest",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.0001,
+  "FixedConfiguration": "Direct",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0011984613427732786,
+  "FixedObjective": 0.0013346341881895459,
+  "AdaptiveShiftedRegret": 0.0011984613427732786,
+  "FixedShiftedRegret": 0.0012401223794069524,
+  "AdaptiveHistoricalRegret": 0.0012768136108987132,
+  "FixedHistoricalRegret": 0.0014225262316490115,
+  "ObjectiveImprovementPercent": 10.20300893093321,
+  "Accepted": 34,
+  "Improved": 4,
+  "Worsened": 1,
+  "RuntimeSeconds": 4.3513492080383
+}

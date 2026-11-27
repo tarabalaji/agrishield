@@ -1,0 +1,22 @@
+{
+  "FoldID": "temporal_2017",
+  "Scheme": "temporal",
+  "Contexts": 459,
+  "Model": "Ridge",
+  "FeatureSet": "Compact",
+  "FeatureCount": 23,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair25",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0011012290947059287,
+  "FixedObjective": 0.001177328492033892,
+  "AdaptiveShiftedRegret": 0.0011012290947059287,
+  "FixedShiftedRegret": 0.001177328492033892,
+  "AdaptiveHistoricalRegret": 0.0009483234266701876,
+  "FixedHistoricalRegret": 0.0008686195720955667,
+  "ObjectiveImprovementPercent": 6.463735299270464,
+  "Accepted": 385,
+  "Improved": 10,
+  "Worsened": 6,
+  "RuntimeSeconds": 4.4404017080087215
+}

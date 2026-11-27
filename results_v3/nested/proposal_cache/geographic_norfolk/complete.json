@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_norfolk",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 58,
+    "BeneficialChanges": 35,
+    "HarmfulChanges": 20,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 39.98708879190963
+}

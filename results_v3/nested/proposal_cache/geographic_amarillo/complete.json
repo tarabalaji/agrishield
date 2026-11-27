@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_amarillo",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 104,
+    "BeneficialChanges": 65,
+    "HarmfulChanges": 24,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 61.79919191694353
+}

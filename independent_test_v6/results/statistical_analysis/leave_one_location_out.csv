@@ -1,0 +1,121 @@
+Condition,Baseline,ExcludedRegion,Contexts,MeanGain
+Climate Shift,Static,columbus,160,0.0007202320203337556
+Climate Shift,Static,dumas,160,0.0009732041947679082
+Climate Shift,Static,hastings,160,0.0008317508420498238
+Climate Shift,Static,hereford,160,0.0006986142711694667
+Climate Shift,Static,merced,160,0.0010577204378913886
+Climate Shift,Static,visalia,160,0.0010498537649504757
+Climate Shift,Standard Full Retraining,columbus,160,0.0006913387262467609
+Climate Shift,Standard Full Retraining,dumas,160,0.000565626564526724
+Climate Shift,Standard Full Retraining,hastings,160,0.0004866695920478743
+Climate Shift,Standard Full Retraining,hereford,160,0.0004554801096830685
+Climate Shift,Standard Full Retraining,merced,160,0.0007906470523488911
+Climate Shift,Standard Full Retraining,visalia,160,0.000466931586380486
+Climate Shift,Temporal Full Retraining,columbus,160,0.0003363292792888503
+Climate Shift,Temporal Full Retraining,dumas,160,0.00017528188229175035
+Climate Shift,Temporal Full Retraining,hastings,160,0.00013493512188982813
+Climate Shift,Temporal Full Retraining,hereford,160,4.6513782056530314e-05
+Climate Shift,Temporal Full Retraining,merced,160,0.00014602777903333346
+Climate Shift,Temporal Full Retraining,visalia,160,0.00036335042684770906
+Climate Shift,Direct Utility HGB,columbus,160,2.690883661509312e-05
+Climate Shift,Direct Utility HGB,dumas,160,6.827282225525813e-05
+Climate Shift,Direct Utility HGB,hastings,160,-0.0001032422327683125
+Climate Shift,Direct Utility HGB,hereford,160,-5.2371531095731274e-05
+Climate Shift,Direct Utility HGB,merced,160,1.0197600909745612e-05
+Climate Shift,Direct Utility HGB,visalia,160,-3.3085302623596876e-05
+Climate Shift,Direct Utility Ensemble,columbus,160,2.690883661509312e-05
+Climate Shift,Direct Utility Ensemble,dumas,160,6.827282225525813e-05
+Climate Shift,Direct Utility Ensemble,hastings,160,-0.0001032422327683125
+Climate Shift,Direct Utility Ensemble,hereford,160,-5.2371531095731274e-05
+Climate Shift,Direct Utility Ensemble,merced,160,1.0197600909745612e-05
+Climate Shift,Direct Utility Ensemble,visalia,160,-3.3085302623596876e-05
+Climate Shift,Direct Climate Only,columbus,160,0.00014971688413565064
+Climate Shift,Direct Climate Only,dumas,160,0.00020507502807842255
+Climate Shift,Direct Climate Only,hastings,160,-3.728333678164625e-05
+Climate Shift,Direct Climate Only,hereford,160,0.0001140093143814281
+Climate Shift,Direct Climate Only,merced,160,0.0001837709880108356
+Climate Shift,Direct Climate Only,visalia,160,0.00013329554285356247
+Climate Shift,Marginal-Only Ensemble,columbus,160,0.00012013824448165564
+Climate Shift,Marginal-Only Ensemble,dumas,160,0.00020507502807842255
+Climate Shift,Marginal-Only Ensemble,hastings,160,-6.686197643564124e-05
+Climate Shift,Marginal-Only Ensemble,hereford,160,8.443067472743311e-05
+Climate Shift,Marginal-Only Ensemble,merced,160,0.0001541923483568406
+Climate Shift,Marginal-Only Ensemble,visalia,160,0.00010371690319956749
+Climate Shift,V5.2 Residual Repair,columbus,160,0.00027673383991133437
+Climate Shift,V5.2 Residual Repair,dumas,160,0.0002656018256829025
+Climate Shift,V5.2 Residual Repair,hastings,160,0.00022920979664589123
+Climate Shift,V5.2 Residual Repair,hereford,160,0.00011773224245347124
+Climate Shift,V5.2 Residual Repair,merced,160,0.00015263850097975814
+Climate Shift,V5.2 Residual Repair,visalia,160,0.00034175299388331437
+Climate Shift,Fixed Repair25,columbus,160,0.00030531516140063625
+Climate Shift,Fixed Repair25,dumas,160,0.00030531516140063625
+Climate Shift,Fixed Repair25,hastings,160,0.00017472304378652622
+Climate Shift,Fixed Repair25,hereford,160,0.0002565522872773775
+Climate Shift,Fixed Repair25,merced,160,0.00017935499173736877
+Climate Shift,Fixed Repair25,visalia,160,0.00030531516140063625
+Climate Shift,Fixed Repair75,columbus,160,5.9076184959596245e-05
+Climate Shift,Fixed Repair75,dumas,160,5.9076184959596245e-05
+Climate Shift,Fixed Repair75,hastings,160,5.9076184959596245e-05
+Climate Shift,Fixed Repair75,hereford,160,5.9076184959596245e-05
+Climate Shift,Fixed Repair75,merced,160,-6.501915397198e-05
+Climate Shift,Fixed Repair75,visalia,160,0.00012409533893157626
+Historical,Static,columbus,20,0.00250690548818443
+Historical,Static,dumas,20,0.00250690548818443
+Historical,Static,hastings,20,0.0012772256131440203
+Historical,Static,hereford,20,0.0011111415607506052
+Historical,Static,merced,20,0.0025548395918140255
+Historical,Static,visalia,20,0.00257750969884464
+Historical,Standard Full Retraining,columbus,20,-0.000369599877086595
+Historical,Standard Full Retraining,dumas,20,-0.000369599877086595
+Historical,Standard Full Retraining,hastings,20,-0.000369599877086595
+Historical,Standard Full Retraining,hereford,20,-0.0016069391401750302
+Historical,Standard Full Retraining,merced,20,0.0006246746893402549
+Historical,Standard Full Retraining,visalia,20,0.00024306469666158506
+Historical,Temporal Full Retraining,columbus,20,-0.00040868636076623005
+Historical,Temporal Full Retraining,dumas,20,-0.00040868636076623005
+Historical,Temporal Full Retraining,hastings,20,-0.00017747793554671
+Historical,Temporal Full Retraining,hereford,20,-0.00030181263587973
+Historical,Temporal Full Retraining,merced,20,-0.00040868636076623005
+Historical,Temporal Full Retraining,visalia,20,-0.00033808215010602
+Historical,Direct Utility HGB,columbus,20,0.000734379568512765
+Historical,Direct Utility HGB,dumas,20,0.000287715019631175
+Historical,Direct Utility HGB,hastings,20,0.00028641844098634
+Historical,Direct Utility HGB,hereford,20,0.00089544319610649
+Historical,Direct Utility HGB,merced,20,0.0013072123485289799
+Historical,Direct Utility HGB,visalia,20,0.0009660474067666999
+Historical,Direct Utility Ensemble,columbus,20,0.000627505843626265
+Historical,Direct Utility Ensemble,dumas,20,0.000473188626391935
+Historical,Direct Utility Ensemble,hastings,20,0.0004718920477471
+Historical,Direct Utility Ensemble,hereford,20,0.0011877905277537502
+Historical,Direct Utility Ensemble,merced,20,0.0014926859552897402
+Historical,Direct Utility Ensemble,visalia,20,0.0011515210135274602
+Historical,Direct Climate Only,columbus,20,0.00130710058480343
+Historical,Direct Climate Only,dumas,20,0.000699372408328115
+Historical,Direct Climate Only,hastings,20,7.742070976301998e-05
+Historical,Direct Climate Only,hereford,20,0.0013071005848034303
+Historical,Direct Climate Only,merced,20,0.0017668038408555152
+Historical,Direct Climate Only,visalia,20,0.0013777047954636403
+Historical,Marginal-Only Ensemble,columbus,20,0.00130710058480343
+Historical,Marginal-Only Ensemble,dumas,20,0.000699372408328115
+Historical,Marginal-Only Ensemble,hastings,20,7.742070976301998e-05
+Historical,Marginal-Only Ensemble,hereford,20,0.0013071005848034303
+Historical,Marginal-Only Ensemble,merced,20,0.0017668038408555152
+Historical,Marginal-Only Ensemble,visalia,20,0.0013777047954636403
+Historical,V5.2 Residual Repair,columbus,20,0.00018389464983467
+Historical,V5.2 Residual Repair,dumas,20,0.00018389464983467
+Historical,V5.2 Residual Repair,hastings,20,0.00018389464983467
+Historical,V5.2 Residual Repair,hereford,20,0.00018389464983467
+Historical,V5.2 Residual Repair,merced,20,0.0
+Historical,V5.2 Residual Repair,visalia,20,0.00018389464983467
+Historical,Fixed Repair25,columbus,20,0.001216752931595465
+Historical,Fixed Repair25,dumas,20,0.00060902475512015
+Historical,Fixed Repair25,hastings,20,0.000607728176475315
+Historical,Fixed Repair25,hereford,20,0.001216752931595465
+Historical,Fixed Repair25,merced,20,0.001216752931595465
+Historical,Fixed Repair25,visalia,20,0.001216752931595465
+Historical,Fixed Repair75,columbus,20,0.00018389464983467
+Historical,Fixed Repair75,dumas,20,0.00018389464983467
+Historical,Fixed Repair75,hastings,20,0.00018389464983467
+Historical,Fixed Repair75,hereford,20,0.00018389464983467
+Historical,Fixed Repair75,merced,20,0.0
+Historical,Fixed Repair75,visalia,20,0.00018389464983467

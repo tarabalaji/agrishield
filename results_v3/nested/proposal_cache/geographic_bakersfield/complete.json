@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_bakersfield",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 96,
+    "BeneficialChanges": 49,
+    "HarmfulChanges": 32,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 40.14550129103009
+}

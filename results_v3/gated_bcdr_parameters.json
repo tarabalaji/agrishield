@@ -1,0 +1,9 @@
+{
+    "threshold": 0.002,
+    "water_weight": 0.5,
+    "ensemble_rule": "Minimum directional predicted gain",
+    "repair_budget": 2,
+    "training_samples": 29370,
+    "training_contexts": 534,
+    "status": "Development prototype"
+}

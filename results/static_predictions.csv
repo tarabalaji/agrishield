@@ -1,0 +1,46 @@
+Module,Target,MAE,R2,Scenario
+soil_moisture,MeanSoilWater,4.907627148414321,0.9742551396416107,compound_extreme
+evapotranspiration,TotalActualET,44.67499352596093,0.8934715642029802,compound_extreme
+water_stress,MeanWaterStress,0.006347740080721919,0.9470576879739931,compound_extreme
+agricultural_response,Dry yield (tonne/ha),0.6933100841981764,0.9028068663477751,compound_extreme
+agricultural_response,Seasonal irrigation (mm),49.52766043544551,0.9482528426517488,compound_extreme
+soil_moisture,MeanSoilWater,3.8129456454857693,0.9884355574002051,compound_shift
+evapotranspiration,TotalActualET,36.11054762214211,0.9276121833150659,compound_shift
+water_stress,MeanWaterStress,0.006645611834102609,0.9306843366239507,compound_shift
+agricultural_response,Dry yield (tonne/ha),1.2275372483507256,0.7507470473324589,compound_shift
+agricultural_response,Seasonal irrigation (mm),41.75098534360052,0.9669504872193827,compound_shift
+soil_moisture,MeanSoilWater,4.564656785527951,0.9825969426169476,drought
+evapotranspiration,TotalActualET,22.654141785685376,0.9630117910863779,drought
+water_stress,MeanWaterStress,0.00451057397127119,0.9578084352842257,drought
+agricultural_response,Dry yield (tonne/ha),0.3407387731113169,0.9549186864613065,drought
+agricultural_response,Seasonal irrigation (mm),24.360502085332598,0.980212593312446,drought
+soil_moisture,MeanSoilWater,8.443004572303986,0.9475978399435304,extreme_heatwave
+evapotranspiration,TotalActualET,32.34137553724403,0.9176102844202788,extreme_heatwave
+water_stress,MeanWaterStress,0.005214578366654355,0.8899304918460748,extreme_heatwave
+agricultural_response,Dry yield (tonne/ha),0.4980943886614745,0.8820859229347044,extreme_heatwave
+agricultural_response,Seasonal irrigation (mm),39.51024028903247,0.9555790748077639,extreme_heatwave
+soil_moisture,MeanSoilWater,6.65100915495815,0.9710597753929664,historical
+evapotranspiration,TotalActualET,21.52124695738398,0.954633621259075,historical
+water_stress,MeanWaterStress,0.0035551548574653466,0.9666212230607586,historical
+agricultural_response,Dry yield (tonne/ha),0.32921702929081414,0.9689450925217096,historical
+agricultural_response,Seasonal irrigation (mm),26.3396356984141,0.9821152496910457,historical
+soil_moisture,MeanSoilWater,7.072696548717631,0.9604763964471196,moderate_warming
+evapotranspiration,TotalActualET,31.363288601630785,0.9188947935185492,moderate_warming
+water_stress,MeanWaterStress,0.0058225597727000495,0.9078222634295747,moderate_warming
+agricultural_response,Dry yield (tonne/ha),0.617552460291218,0.8656067560906691,moderate_warming
+agricultural_response,Seasonal irrigation (mm),41.0979584619318,0.9528473665176074,moderate_warming
+soil_moisture,MeanSoilWater,4.98390788119601,0.9819384778786762,prolonged_dry_spell
+evapotranspiration,TotalActualET,20.98799676234109,0.966707122581822,prolonged_dry_spell
+water_stress,MeanWaterStress,0.003942127663442726,0.9663348838490518,prolonged_dry_spell
+agricultural_response,Dry yield (tonne/ha),0.3881823913087266,0.9503067689293717,prolonged_dry_spell
+agricultural_response,Seasonal irrigation (mm),31.1629446025366,0.969216304531076,prolonged_dry_spell
+soil_moisture,MeanSoilWater,8.849845351904145,0.9426930762040134,rainfall_redistribution
+evapotranspiration,TotalActualET,23.612957982982216,0.9495602893989857,rainfall_redistribution
+water_stress,MeanWaterStress,0.00395700254956818,0.9462226329538832,rainfall_redistribution
+agricultural_response,Dry yield (tonne/ha),0.4177994838954121,0.9459271520920283,rainfall_redistribution
+agricultural_response,Seasonal irrigation (mm),30.71768354178366,0.9744413565430784,rainfall_redistribution
+soil_moisture,MeanSoilWater,8.220383036951832,0.9435452327810436,severe_warming
+evapotranspiration,TotalActualET,38.644616963481255,0.8922676210283923,severe_warming
+water_stress,MeanWaterStress,0.007479770612572142,0.8211075423802761,severe_warming
+agricultural_response,Dry yield (tonne/ha),1.3309626011153888,0.7073210734049953,severe_warming
+agricultural_response,Seasonal irrigation (mm),59.17505763844333,0.9335305504014162,severe_warming

@@ -1,0 +1,37 @@
+Scheme,Condition,SelectedConfiguration,Selections
+geographic,Climate Shift,Conservative25,64
+geographic,Climate Shift,Conservative50,25
+geographic,Climate Shift,Direct,134
+geographic,Climate Shift,Repair,26
+geographic,Climate Shift,Repair25,3
+geographic,Climate Shift,Repair50,61
+geographic,Climate Shift,Repair75,100
+geographic,Climate Shift,Static,7
+geographic,Climate Shift,StaticDirect,4
+geographic,Climate Shift,StaticRepair,8
+geographic,Historical,Conservative25,7
+geographic,Historical,Direct,18
+geographic,Historical,Repair,7
+geographic,Historical,Repair50,6
+geographic,Historical,Repair75,14
+geographic,Historical,StaticDirect,1
+geographic,Historical,StaticRepair,1
+temporal,Climate Shift,Conservative25,3
+temporal,Climate Shift,Conservative50,7
+temporal,Climate Shift,Conservative75,6
+temporal,Climate Shift,Direct,123
+temporal,Climate Shift,Repair,31
+temporal,Climate Shift,Repair25,178
+temporal,Climate Shift,Repair50,36
+temporal,Climate Shift,Repair75,34
+temporal,Climate Shift,Static,6
+temporal,Climate Shift,StaticDirect,3
+temporal,Climate Shift,StaticRepair,5
+temporal,Historical,Conservative50,1
+temporal,Historical,Direct,14
+temporal,Historical,Repair,7
+temporal,Historical,Repair25,17
+temporal,Historical,Repair50,9
+temporal,Historical,Repair75,4
+temporal,Historical,Static,1
+temporal,Historical,StaticRepair,1

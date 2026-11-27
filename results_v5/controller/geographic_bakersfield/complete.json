@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_bakersfield",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 450,
+  "Configurations": 11,
+  "DecisionEvaluations": 4950,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Repair50",
+  "BestFixedRegret": 0.0012257676989640201,
+  "OracleRegret": 0.000562279339336336,
+  "RuntimeSeconds": 118.2636437920155
+}

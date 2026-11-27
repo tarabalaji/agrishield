@@ -1,0 +1,6 @@
+Module,Target,MAE,R2
+soil_moisture,MeanSoilWater,5.560537798190518,0.9789344871056659
+evapotranspiration,TotalActualET,23.930508537774863,0.9562714405286531
+water_stress,MeanWaterStress,0.006737733741986607,0.8110016396444875
+agricultural_response,Dry yield (tonne/ha),0.6883040904290573,0.8379169299991088
+agricultural_response,Seasonal irrigation (mm),43.25340974210483,0.9476848494442747

@@ -1,0 +1,8 @@
+Method,Contexts,InferenceSeconds
+Static,216,0.05027870798949152
+Standard Full Retraining,216,0.037645666976459324
+Temporal Full Retraining,216,0.04243520798627287
+Direct Utility HGB,216,0.02827758400235325
+Direct Utility Ensemble,216,0.05195158300921321
+Marginal-Only Ensemble,216,5.188710959046148
+Shared V6 Pairwise Inference,216,3.1676742910640314

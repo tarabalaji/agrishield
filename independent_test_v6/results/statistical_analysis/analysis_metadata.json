@@ -1,0 +1,15 @@
+{
+  "Iterations": 10000,
+  "Seed": 42,
+  "ConfidenceLevel": 0.95,
+  "Interval": "Percentile paired cluster bootstrap",
+  "PrimarySuccess": true,
+  "PrimaryMeanGain": 0.0008885625885271365,
+  "PrimaryCI95": [
+    0.00024533915081425726,
+    0.0016931342589615328
+  ],
+  "DecisionsSHA256": "6bc1cae43b027b343b610bd3834ababb29309879aafc41c9109ebb6f19b52a9e",
+  "ExploratoryIntervalsUnadjusted": true,
+  "ModelsRetrained": false
+}

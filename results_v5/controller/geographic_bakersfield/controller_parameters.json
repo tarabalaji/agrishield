@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_bakersfield",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "KNN",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.001,
+  "FixedConfiguration": "Repair50",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0013058273945137514,
+  "FixedObjective": 0.0013360079697409388,
+  "AdaptiveShiftedRegret": 0.0013058273945137514,
+  "FixedShiftedRegret": 0.0013360079697409388,
+  "AdaptiveHistoricalRegret": 0.0015404472469207886,
+  "FixedHistoricalRegret": 0.0015404472469207886,
+  "ObjectiveImprovementPercent": 2.259011616004027,
+  "Accepted": 21,
+  "Improved": 1,
+  "Worsened": 0,
+  "RuntimeSeconds": 4.770980249973945
+}

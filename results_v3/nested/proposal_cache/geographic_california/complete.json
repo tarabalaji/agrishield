@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_california",
+    "Scheme": "geographic",
+    "Contexts": 396,
+    "ProposedChanges": 102,
+    "BeneficialChanges": 66,
+    "HarmfulChanges": 31,
+    "SkippedSubfolds": 2,
+    "RuntimeSeconds": 30.82760545797646
+}

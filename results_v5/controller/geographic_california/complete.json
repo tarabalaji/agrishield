@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_california",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 396,
+  "Configurations": 11,
+  "DecisionEvaluations": 4356,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Direct",
+  "BestFixedRegret": 0.0013537508403564694,
+  "OracleRegret": 0.0006070583565561946,
+  "RuntimeSeconds": 112.38708479190245
+}

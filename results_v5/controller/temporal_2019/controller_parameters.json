@@ -1,0 +1,22 @@
+{
+  "FoldID": "temporal_2019",
+  "Scheme": "temporal",
+  "Contexts": 459,
+  "Model": "KNN",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.0001,
+  "FixedConfiguration": "Repair25",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.001309830954309913,
+  "FixedObjective": 0.0015335633776038498,
+  "AdaptiveShiftedRegret": 0.001309830954309913,
+  "FixedShiftedRegret": 0.0015335633776038498,
+  "AdaptiveHistoricalRegret": 0.0009196993254181569,
+  "FixedHistoricalRegret": 0.0011229113270300206,
+  "ObjectiveImprovementPercent": 14.58905621778165,
+  "Accepted": 236,
+  "Improved": 16,
+  "Worsened": 9,
+  "RuntimeSeconds": 4.46245195902884
+}

@@ -1,0 +1,26 @@
+{
+  "Version": "V6",
+  "Methods": [
+    "AgriShield V6",
+    "Static",
+    "Standard Full Retraining",
+    "Temporal Full Retraining",
+    "Direct Utility HGB",
+    "Direct Utility Ensemble",
+    "Direct Climate Only",
+    "Marginal-Only Ensemble",
+    "V5.2 Residual Repair",
+    "Fixed Repair25",
+    "Fixed Repair75"
+  ],
+  "Recommendations": 2376,
+  "CandidateScores": 26136,
+  "RecommendationsSHA256": "6bace73b2d4574ae883bb6c6e34c3a97a585f0e97295f8dce57065d337cc1829",
+  "CandidateScoresSHA256": "307872eaa2cf611fcf22451ec1c7466e16df7b46089203b00399b32b0684f42b",
+  "InferenceInputsSHA256": "700ca8750a0b5d6586e3d5fc247de4e3c9448916b1b36252a1b58e9f2a95fad7",
+  "V6ManifestSHA256": "5aa23b0a9e54c8bcbe33f07096dafe9c9949cda190f20b47453dddf82a5a6725",
+  "BaselineManifestSHA256": "ce63fce36e72f8511d0c09f509d05a38394ecee4beb9ccc8e7cb5a204ad1fa22",
+  "OutcomesLoadedDuringInference": false,
+  "ModelsRetrained": false,
+  "TimestampUTC": "2026-11-27T22:50:25.506152+00:00"
+}

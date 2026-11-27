@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_kearney",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 450,
+  "Configurations": 11,
+  "DecisionEvaluations": 4950,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Repair75",
+  "BestFixedRegret": 0.0013585254526187812,
+  "OracleRegret": 0.0006661531584919919,
+  "RuntimeSeconds": 117.79642600007355
+}

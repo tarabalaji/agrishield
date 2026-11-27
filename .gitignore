@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary simulation caches
+**/simulation_cache/
+
+# Large intermediate training caches
+**/nested_cache/
+**/repair_cache/
+**/marginal_cache/
+**/baseline_cache/
+
+# Trained model binaries
+*.joblib
+*.pkl
+*.pickle

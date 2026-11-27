@@ -1,0 +1,6 @@
+Module,Target,CV_MAE,subsample,n_estimators,min_samples_leaf,max_features,max_depth,learning_rate
+soil_moisture,MeanSoilWater,5.151227251849889,1.0,100,10,,3,0.1
+evapotranspiration,TotalActualET,20.697150980629146,1.0,200,10,0.8,3,0.05
+water_stress,MeanWaterStress,0.005500302997445002,1.0,100,5,0.8,3,0.05
+agricultural_response,Dry yield (tonne/ha),0.41812316245578796,1.0,50,10,,3,0.1
+agricultural_response,Seasonal irrigation (mm),27.907431828418492,1.0,500,3,sqrt,5,0.1

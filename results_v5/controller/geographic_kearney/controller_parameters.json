@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_kearney",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "RandomForest",
+  "FeatureSet": "Compact",
+  "FeatureCount": 23,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair75",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0013713983709598024,
+  "FixedObjective": 0.001895150043668571,
+  "AdaptiveShiftedRegret": 0.0013713983709598024,
+  "FixedShiftedRegret": 0.001895150043668571,
+  "AdaptiveHistoricalRegret": 0.001217565666491327,
+  "FixedHistoricalRegret": 0.001217565666491327,
+  "ObjectiveImprovementPercent": 27.636422480560267,
+  "Accepted": 325,
+  "Improved": 38,
+  "Worsened": 9,
+  "RuntimeSeconds": 4.825495125027373
+}

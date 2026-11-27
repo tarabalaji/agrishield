@@ -1,0 +1,36 @@
+{
+    "Version": "AgriShield V3",
+    "Status": "Development validation",
+    "PrimaryMetric": "Mean decision regret",
+    "PrimaryCondition": "Climate Shift",
+    "SecondaryMetrics": [
+        "Maximum decision regret",
+        "Mean crop yield",
+        "Mean irrigation water",
+        "Historical regret degradation",
+        "Active repair count",
+        "Intervention acceptance rate"
+    ],
+    "RepairBudget": 2,
+    "CandidateGateThresholds": [
+        0,
+        0.00025,
+        0.0005,
+        0.001,
+        0.002,
+        0.003,
+        0.005,
+        0.0075,
+        0.01,
+        0.015
+    ],
+    "GateSelectionObjective": "Shifted regret plus positive historical degradation",
+    "WaterWeight": 0.5,
+    "RandomSeed": 42,
+    "TemporalOuterFolds": 10,
+    "GeographicOuterFolds": 9,
+    "TotalOuterFolds": 19,
+    "BaseTrainingContexts": 48,
+    "DevelopmentContexts": 486,
+    "IndependentHoldoutUsed": false
+}

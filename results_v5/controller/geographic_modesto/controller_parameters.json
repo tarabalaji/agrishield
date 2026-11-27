@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_modesto",
+  "Scheme": "geographic",
+  "Contexts": 450,
+  "Model": "KNN",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair75",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.001550622540382866,
+  "FixedObjective": 0.0016631304295587862,
+  "AdaptiveShiftedRegret": 0.001550622540382866,
+  "FixedShiftedRegret": 0.0016631304295587862,
+  "AdaptiveHistoricalRegret": 0.0011928124438056976,
+  "FixedHistoricalRegret": 0.0012619443370279848,
+  "ObjectiveImprovementPercent": 6.764826569000213,
+  "Accepted": 218,
+  "Improved": 22,
+  "Worsened": 19,
+  "RuntimeSeconds": 4.730189207941294
+}

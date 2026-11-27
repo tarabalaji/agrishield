@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_nebraska",
+  "Scheme": "geographic",
+  "Contexts": 396,
+  "Model": "KNN",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.0,
+  "FixedConfiguration": "Repair50",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.001465661709490771,
+  "FixedObjective": 0.0020328089881195143,
+  "AdaptiveShiftedRegret": 0.001465661709490771,
+  "FixedShiftedRegret": 0.0020328089881195143,
+  "AdaptiveHistoricalRegret": 0.001154480884604827,
+  "FixedHistoricalRegret": 0.001154480884604827,
+  "ObjectiveImprovementPercent": 27.899683735331806,
+  "Accepted": 214,
+  "Improved": 30,
+  "Worsened": 5,
+  "RuntimeSeconds": 4.331148124998435
+}

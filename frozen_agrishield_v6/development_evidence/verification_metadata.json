@@ -1,0 +1,14 @@
+{
+  "Version": "V6",
+  "VerificationContexts": 534,
+  "CandidateScores": 5874,
+  "ChecksPassed": 7,
+  "DecisionChanges": 140,
+  "RepairDirectAgreementRate": 0.7303370786516854,
+  "MeanDecisionMargin": 0.004913995887106197,
+  "InferenceTrials": 20,
+  "MeanInferenceMilliseconds": 64.99909589765593,
+  "StdInferenceMilliseconds": 7.473537297532464,
+  "TotalVerificationRuntimeSeconds": 28.343609625007957,
+  "IndependentValidationPerformed": false
+}

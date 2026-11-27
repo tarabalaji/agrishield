@@ -1,0 +1,10 @@
+{
+    "FoldID": "temporal_2024",
+    "Scheme": "temporal",
+    "Contexts": 405,
+    "ProposedChanges": 37,
+    "BeneficialChanges": 14,
+    "HarmfulChanges": 11,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 46.77988425001968
+}

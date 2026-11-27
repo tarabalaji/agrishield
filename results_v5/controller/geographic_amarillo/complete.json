@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_amarillo",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 450,
+  "Configurations": 11,
+  "DecisionEvaluations": 4950,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Repair75",
+  "BestFixedRegret": 0.0014119205800966653,
+  "OracleRegret": 0.0006596562879796952,
+  "RuntimeSeconds": 135.028869709
+}

@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_nebraska",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 396,
+  "Configurations": 11,
+  "DecisionEvaluations": 4356,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Repair50",
+  "BestFixedRegret": 0.0015028641529799768,
+  "OracleRegret": 0.0011416693159102022,
+  "RuntimeSeconds": 110.78589016699698
+}

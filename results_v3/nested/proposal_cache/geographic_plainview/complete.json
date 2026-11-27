@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_plainview",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 49,
+    "BeneficialChanges": 23,
+    "HarmfulChanges": 20,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 40.53271116700489
+}

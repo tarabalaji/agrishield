@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_modesto",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 92,
+    "BeneficialChanges": 58,
+    "HarmfulChanges": 23,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 40.15763608296402
+}

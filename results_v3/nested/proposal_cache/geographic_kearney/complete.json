@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_kearney",
+    "Scheme": "geographic",
+    "Contexts": 450,
+    "ProposedChanges": 53,
+    "BeneficialChanges": 35,
+    "HarmfulChanges": 11,
+    "SkippedSubfolds": 0,
+    "RuntimeSeconds": 40.58890808396973
+}

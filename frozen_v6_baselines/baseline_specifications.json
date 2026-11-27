@@ -1,0 +1,68 @@
+{
+  "Static": {
+    "Source": "Frozen V6 base model",
+    "TrainingRows": 528
+  },
+  "Standard Full Retraining": {
+    "Artifact": "standard_full_retraining.joblib",
+    "TrainingRows": 5874,
+    "OOFGrouping": "Region",
+    "TemporalFeatures": false
+  },
+  "Temporal Full Retraining": {
+    "Artifact": "temporal_full_retraining.joblib",
+    "TrainingRows": 5874,
+    "OOFGrouping": "Region",
+    "TemporalFeatures": true
+  },
+  "Direct Utility HGB": {
+    "Artifact": "direct_utility_models.joblib",
+    "Model": "hgb",
+    "TrainingRows": 5874
+  },
+  "Direct Utility Ensemble": {
+    "Artifact": "direct_utility_models.joblib",
+    "Models": [
+      "rf",
+      "hgb"
+    ],
+    "Weights": [
+      0.5,
+      0.5
+    ],
+    "TrainingRows": 5874
+  },
+  "Marginal-Only Ensemble": {
+    "Artifact": "marginal_only_models.joblib",
+    "Models": [
+      "RF",
+      "HGB"
+    ],
+    "Weights": [
+      0.5,
+      0.5
+    ],
+    "TrainingRows": 5874,
+    "TrainingPairs": 29370
+  },
+  "Direct Climate Only": {
+    "Source": "Frozen V6 decision ensembles",
+    "RepairWeight": 0.0,
+    "DirectWeight": 1.0
+  },
+  "V5.2 Residual Repair": {
+    "Source": "Frozen V6 decision ensembles",
+    "RepairWeight": 1.0,
+    "DirectWeight": 0.0
+  },
+  "Fixed Repair25": {
+    "Source": "Frozen V6 decision ensembles",
+    "RepairWeight": 0.25,
+    "DirectWeight": 0.75
+  },
+  "Fixed Repair75": {
+    "Source": "Frozen V6 decision ensembles",
+    "RepairWeight": 0.75,
+    "DirectWeight": 0.25
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "Location": "columbus",
+  "RequestedCoordinates": {
+    "latitude": 41.4297,
+    "longitude": -97.3684,
+    "region": "nebraska",
+    "region_code": 1
+  },
+  "ReturnedGeometry": {
+    "type": "Point",
+    "coordinates": [
+      -97.368,
+      41.43,
+      487.87
+    ]
+  },
+  "NASAHeader": {
+    "title": "NASA/POWER Source Native Resolution Daily Data",
+    "api": {
+      "version": "v2.10.5",
+      "name": "POWER Daily API"
+    },
+    "sources": [
+      "MERRA2",
+      "SYN1DEG",
+      "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "LST",
+    "start": "20220101",
+    "end": "20251231"
+  },
+  "NASAParameters": {
+    "T2M_MIN": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Minimum"
+    },
+    "T2M_MAX": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Maximum"
+    },
+    "PRECTOTCORR": {
+      "units": "mm/day",
+      "longname": "Precipitation Corrected"
+    },
+    "RH2M": {
+      "units": "%",
+      "longname": "Relative Humidity at 2 Meters"
+    },
+    "WS2M": {
+      "units": "m/s",
+      "longname": "Wind Speed at 2 Meters"
+    },
+    "ALLSKY_SFC_SW_DWN": {
+      "units": "MJ/m^2/day",
+      "longname": "All Sky Surface Shortwave Downward Irradiance"
+    }
+  },
+  "RequestURL": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MIN%2CT2M_MAX%2CPRECTOTCORR%2CRH2M%2CWS2M%2CALLSKY_SFC_SW_DWN&community=AG&longitude=-97.3684&latitude=41.4297&start=20220101&end=20251231&format=JSON",
+  "Rows": 1461,
+  "MissingValues": 0,
+  "StartDate": "2022-01-01",
+  "EndDate": "2025-12-31",
+  "SHA256": "af5634d6c07cd1ab59adc4a0c052f25878b31c2db87d63984f06c6d79a7ad371"
+}

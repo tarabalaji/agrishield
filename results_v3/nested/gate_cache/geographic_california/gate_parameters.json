@@ -1,0 +1,8 @@
+{
+    "threshold": 0.0,
+    "water_weight": 0.5,
+    "ensemble_rule": "Minimum directional predicted gain",
+    "historical_penalty_weight": 1.0,
+    "calibration_contexts": 396,
+    "status": "Inner-fold calibrated"
+}

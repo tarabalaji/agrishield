@@ -1,0 +1,412 @@
+{
+  "Version": "V6",
+  "Architecture": "Fixed Repair50",
+  "FreezeTimestampUTC": "2026-11-27T18:47:23.965293+00:00",
+  "ArtifactCount": 101,
+  "Artifacts": {
+    "base_model.joblib": {
+      "SHA256": "914f49a9b001253bda25e8b21b0c330e82c600390a63fc56737846c66f04c027",
+      "Bytes": 8572912
+    },
+    "configuration.json": {
+      "SHA256": "5563a06616eb0fa99fa4186f6dfe709a02c49e9990ba3f374ee4f9a316664e35",
+      "Bytes": 5911
+    },
+    "development_evidence/agricultural_tradeoffs.csv": {
+      "SHA256": "511b8d772051333c34d76a27c3f63c5106b355da80ac234a728a14d3f846ddab",
+      "Bytes": 27215
+    },
+    "development_evidence/analysis_metadata.json": {
+      "SHA256": "f734c6f09e548038256db3c6c7fb8d061f78f1b225d7d3586660ab6dbf6aef23",
+      "Bytes": 374
+    },
+    "development_evidence/architecture_rankings.csv": {
+      "SHA256": "d6bcbdd23f203b2b01a6f8a634c647c813933515ebeeffeadcd862fa5be82f2e",
+      "Bytes": 5611
+    },
+    "development_evidence/fine_tuned_hyperparameters.json": {
+      "SHA256": "2308932ff7c1007649c9f26c635483b84336b47e9d7d17c3274cb710be7c6933",
+      "Bytes": 1465
+    },
+    "development_evidence/marginal_feature_names.json": {
+      "SHA256": "f450a4ee1c7e64b6398c8086800738ba289a7b322a5ea06ba6c783b6a256c1af",
+      "Bytes": 1753
+    },
+    "development_evidence/outer_decisions.csv": {
+      "SHA256": "787345a4b72d6d77ec73d3bd2ce1782029fb183bc12f6656b92fb802b2ce06de",
+      "Bytes": 2089261
+    },
+    "development_evidence/outer_folds.json": {
+      "SHA256": "90bf22dd002821ace2b516427cf17db63ffd99d6c9f8d5885b16e35f2284b50d",
+      "Bytes": 1983394
+    },
+    "development_evidence/outer_summary.csv": {
+      "SHA256": "768c0d5fa5657bbcfe49035db6498a27ec6a7f6eccb21f934cb62cd05bc31a6a",
+      "Bytes": 11293
+    },
+    "development_evidence/paired_bootstrap_comparisons.csv": {
+      "SHA256": "abe2aec53cc3920a5e794adcd822bc7cbe35e53d00a7e8d380c5558a13b1963e",
+      "Bytes": 149559
+    },
+    "development_evidence/robustness_summary.csv": {
+      "SHA256": "bf6645f864c940a558288dbd31ab9c9e4a560d591c7ce8bcf8dd36103db4750c",
+      "Bytes": 15910
+    },
+    "development_evidence/temporal_feature_names.json": {
+      "SHA256": "9daba54b525fc630bbd416c33f94b632b2fb0c52ba8f18e416af3287a3bb0118",
+      "Bytes": 1489
+    },
+    "development_evidence/verification_metadata.json": {
+      "SHA256": "b6b3dedb272a95d5380899c4bf3455322e3fa68bc8bdd8594ad4d4a94e05ea2a",
+      "Bytes": 447
+    },
+    "direct_utility.joblib": {
+      "SHA256": "01384b5b9437072a0f6591236b21c70cca2a31e31e835a644e77085994398bf9",
+      "Bytes": 36507725
+    },
+    "environment.json": {
+      "SHA256": "5c13abd4ad7e7f949b6d045dc14163f53cdc7867036d960e710a38eddbf0d9a6",
+      "Bytes": 247
+    },
+    "independent_protocol.json": {
+      "SHA256": "fdc81b0d89056a7d4732bdabc1de087ff1dcac7acd863849193d15addffe605b",
+      "Bytes": 3676
+    },
+    "requirements.txt": {
+      "SHA256": "a3001786ed6a8f518bda069369e7fb474a51ce1bf9394961fa0249a51bd9f404",
+      "Bytes": 909
+    },
+    "residual_repair.joblib": {
+      "SHA256": "fa6800f0236f4748a764e9afe4cd44f776ac35f52a82c12e6bc60568f961e51e",
+      "Bytes": 21704249
+    },
+    "source/ablation_v5.py": {
+      "SHA256": "2246f4019621b7e42cf1277ac00c4ee718458644e3df4bbf7be7dd09029f8703",
+      "Bytes": 12213
+    },
+    "source/adaptive_bcdr.py": {
+      "SHA256": "fe0f1b920f0b4cfeb1565024825d9a516d14611c5ad29147027f96edff1b109c",
+      "Bytes": 3114
+    },
+    "source/adaptive_selector.py": {
+      "SHA256": "0781e626cca23052e20b118540756e176ce87277bf3fd1de00481bc03f4318a1",
+      "Bytes": 9155
+    },
+    "source/adaptive_training.py": {
+      "SHA256": "e359601eea97ec36ff3ff8a736fc3771d099bf7701edf49bafabfe5f0f1a7e52",
+      "Bytes": 5596
+    },
+    "source/agrishield_v6.py": {
+      "SHA256": "877dfb8e365b28d8838fdc7595d86d61ef577d62c5418dafdfe90404ec27bc3e",
+      "Bytes": 5304
+    },
+    "source/baselines.py": {
+      "SHA256": "c764cef8211c132ff9f101540503ae891a029a86a5d0f34b07d9087bf20114a7",
+      "Bytes": 3877
+    },
+    "source/bcdr.py": {
+      "SHA256": "e51563af2bd528b9ef73eed6ebb3842267370fef7a599cb928acf5be90d41ac7",
+      "Bytes": 3287
+    },
+    "source/bcdr_selection.py": {
+      "SHA256": "9a46e37a35e49ae660d31f581cd7caa3ee8451feb0aa76109cc1a8261c2c22ec",
+      "Bytes": 3213
+    },
+    "source/benchmark_efficiency.py": {
+      "SHA256": "8482744cde947e1cc6870802d25324ecaaa68e503d60f66c459870805cbdbce8",
+      "Bytes": 2077
+    },
+    "source/calibrate_marginal_models.py": {
+      "SHA256": "fe92c921c54a4ebc445635f5223ab9c7d438e17b4d9f4a0e4dd6a6c23b39cf2d",
+      "Bytes": 5272
+    },
+    "source/climate_shift.py": {
+      "SHA256": "89da54080133b6bdf6173df8e64e60e1d9f651f041389dd284319ac187e9612f",
+      "Bytes": 3713
+    },
+    "source/compare_adaptive_methods.py": {
+      "SHA256": "81d2b17b43845d7de0cceee2b0811dd925a117c97c3f34a2e8e418d84b3cebec",
+      "Bytes": 8981
+    },
+    "source/compare_architectures.py": {
+      "SHA256": "7019a8b915aa83161ce2155bb0e8d8286300176e8c3fbb8e60cf5d12f63749c4",
+      "Bytes": 2424
+    },
+    "source/context_bcdr.py": {
+      "SHA256": "bfcb17c3f48ea1357882a25d8060c25650dc6422546c2a6266880e4893763011",
+      "Bytes": 5527
+    },
+    "source/context_training.py": {
+      "SHA256": "1e93fd070a7f900ece29be5a7ab58977b8b3a587eb69ee7302d53c21df7b9483",
+      "Bytes": 3801
+    },
+    "source/data_efficiency.py": {
+      "SHA256": "16b8a75c09539552fddc2d2177dec80801edcc5aa94de4c1ad3db72732d3afd1",
+      "Bytes": 3207
+    },
+    "source/data_loader.py": {
+      "SHA256": "d2dcd5a85854e5da7773d717783ad0b043e2da9c4dfbdee5d7c727e1a2e859ba",
+      "Bytes": 1730
+    },
+    "source/decision_evaluation.py": {
+      "SHA256": "aafb3c6ae31823365cbf121210f9080c7ceaed610d0c641de3275305a39e0d9b",
+      "Bytes": 2862
+    },
+    "source/decision_repair_v5.py": {
+      "SHA256": "10e9030fcaa24c3e0c3fc4b053a992a9ef82fd01e41bedc7113e09e732ccd518",
+      "Bytes": 8810
+    },
+    "source/diagnose_v2.py": {
+      "SHA256": "03ce18c7a9979a3a2081e2f514e002a7649875a6880bf39d3e023922ab2f8f6d",
+      "Bytes": 6504
+    },
+    "source/diagnose_v3.py": {
+      "SHA256": "b73d9bb9df157cce49d35a8d5831df91fee1fd87d30ea8ea099e3af7841151ea",
+      "Bytes": 3044
+    },
+    "source/evaluate_hybrid_controller.py": {
+      "SHA256": "465a6b82bd62a4bc8e22dcdd63d84995684b4e43f477b32b6e49d589f1feb483",
+      "Bytes": 14632
+    },
+    "source/evaluate_independent.py": {
+      "SHA256": "9ad630444332eaf8bf4506f42f0e41adbbc1e63e64a89a49fa151736cfedc7de",
+      "Bytes": 10288
+    },
+    "source/evaluate_intervention_gate.py": {
+      "SHA256": "33a7a032025fb1b25049307f2d57e6d23b6f9733a5bcf8524249c15c4824fa15",
+      "Bytes": 7348
+    },
+    "source/evaluate_shift.py": {
+      "SHA256": "fde2002f47abff6b75dda82de9330e7a9d5c69e20ce4a9fb33cd6bc05a446dad",
+      "Bytes": 2352
+    },
+    "source/expand_development.py": {
+      "SHA256": "74beb7303f25580581594049bce4e7a8ea5aa970f1734955cfd4083ccc0f8a5a",
+      "Bytes": 5492
+    },
+    "source/expand_development_standardized.py": {
+      "SHA256": "3125f534adce7b39aee8015822af1536ffcf15a6046f6f434e48bd25a7740bf3",
+      "Bytes": 3791
+    },
+    "source/expand_v5_models.py": {
+      "SHA256": "8e6488c7183f120be3efe4392f55cc32c1fad24f3a66c68046893b42325dbae8",
+      "Bytes": 3666
+    },
+    "source/final_evaluation.py": {
+      "SHA256": "375a77df52902a9c2775d13b2ecd937d0eac2556b7b82e6512b5a8cea7c5a9f3",
+      "Bytes": 6742
+    },
+    "source/fine_tune_models.py": {
+      "SHA256": "662cf7967e6909154e17d3efa04f7d72d756af6305ceb9b2393307e4280dd575",
+      "Bytes": 3235
+    },
+    "source/freeze_agrishield.py": {
+      "SHA256": "07572e8de7f61946562f45980afab3f7ea046baea55927dc9029e4ae0a50be33",
+      "Bytes": 5562
+    },
+    "source/freeze_agrishield_v6.py": {
+      "SHA256": "a84d6b595fde9aef5266bb8bf3f84cb17445bb881cbfad3992b44ff2f7bbbe07",
+      "Bytes": 9898
+    },
+    "source/full_retraining.py": {
+      "SHA256": "2684e6c88a62b3a8748a575577762dadcca76682408648a3223e90d7c757f6d0",
+      "Bytes": 1908
+    },
+    "source/gated_bcdr.py": {
+      "SHA256": "131196af1e965bced1312ec492338f0ef81c90f5a5724deed9e89cac208b34c7",
+      "Bytes": 5031
+    },
+    "source/generate_dataset.py": {
+      "SHA256": "d0981a72e2abc75e7bd91279da674837abadd53821ba3661c7a5a6cf25f77239",
+      "Bytes": 3117
+    },
+    "source/generate_independent_dataset.py": {
+      "SHA256": "02ac6b5a84ee3655da26e8819e5597f52b73203f3ba68782cd0aa467089ca7de",
+      "Bytes": 6179
+    },
+    "source/generate_shifted_dataset.py": {
+      "SHA256": "c3ca7c4407bb30a4c79ee236d0720e29a8d7cc9809a6a56b4c3beb53af6bd4b3",
+      "Bytes": 3257
+    },
+    "source/historical_retention.py": {
+      "SHA256": "36d30ac3b08a3f9f257513ae0a795ed7ef0dd8a423adbbf68d2263136b698e04",
+      "Bytes": 3167
+    },
+    "source/hybrid_controller_training.py": {
+      "SHA256": "8b62b25ca44781777cf9850dc32818e57e4d7e2dc5c2bc98b2ecaa437e9604bd",
+      "Bytes": 21033
+    },
+    "source/hybrid_feasibility_v5.py": {
+      "SHA256": "bacb5bea37ae702cf6c2e2061d4e604e45ed780306b0146ea037e968895c1f63",
+      "Bytes": 14354
+    },
+    "source/independent_protocol.py": {
+      "SHA256": "2a76b92161d5908066425ac43fd5851d32edaacc07ba03301cee33ac2756c4cf",
+      "Bytes": 7006
+    },
+    "source/independent_weather.py": {
+      "SHA256": "4bf8db9c20e03eaa3ec663b394691c8d358fc6c1a54a99c2b2c45be7a4e9c504",
+      "Bytes": 5798
+    },
+    "source/integrate_temporal_features.py": {
+      "SHA256": "0d89f587bca7e3eae9671fdad2afb5ed6500333de9d959ed3c73275d2cf7f1fd",
+      "Bytes": 5804
+    },
+    "source/marginal_dataset.py": {
+      "SHA256": "a46a08c1723d07ccb6aa028328e71b64f0d832f3a9c38a99b95ac8b24559bd46",
+      "Bytes": 5459
+    },
+    "source/models.py": {
+      "SHA256": "a5f96080247fea2aa02514d5451a289abed5c9d76106df2ce0cbc2aaaf5b638e",
+      "Bytes": 3800
+    },
+    "source/nested_adaptive_data.py": {
+      "SHA256": "1b3179d024f983918cbdaf3e3ff3141ed67d3d60afcf281c4d4ee96688be80fb",
+      "Bytes": 5224
+    },
+    "source/nested_v3_baselines.py": {
+      "SHA256": "ad319419e06b5201358fa76ae36e6546545c5615c383647c91cba36b2613d043",
+      "Bytes": 7242
+    },
+    "source/nested_v3_evaluation.py": {
+      "SHA256": "7d36e2c6a3afc82c771303c84c64ebb031a7c470f8dde45cb73e541825024bb3",
+      "Bytes": 12748
+    },
+    "source/nested_v3_gate.py": {
+      "SHA256": "15ca52397e2d3704f300189ffbfa0cffb03f5f2327e5bfae3a9f7caac1f049bc",
+      "Bytes": 8413
+    },
+    "source/nested_v3_marginal.py": {
+      "SHA256": "73ecb363de5c8c3557f8c9342b9628fc4b37291ccee46bd7aaa0bb7d721ef785",
+      "Bytes": 7537
+    },
+    "source/nested_v3_proposals.py": {
+      "SHA256": "af300ae8a86432030e07a60fae6996e2c4e50bdaa30be38d4ec2443a0885ab8c",
+      "Bytes": 11639
+    },
+    "source/nested_v3_protocol.py": {
+      "SHA256": "eaf315aedf427001be164d34c36ba0e7b29f3a784d229070a86bb98cdf28d25d",
+      "Bytes": 6674
+    },
+    "source/nested_v3_repairs.py": {
+      "SHA256": "16e52051d23658bd8373efae9b919a9354453c41ff6d4d532967bba1d45a777c",
+      "Bytes": 8036
+    },
+    "source/optimize_selector.py": {
+      "SHA256": "6630692f6d665ef88c9cff7972a5fd0f2234062c630ada3eb16f8a21795b7209",
+      "Bytes": 7866
+    },
+    "source/optimizer.py": {
+      "SHA256": "fcdb2b0f0d5ee678acbf95a886ada9187e1a3c9bc3f25bc48cec6255abf7095a",
+      "Bytes": 1308
+    },
+    "source/pairwise_repair_v5.py": {
+      "SHA256": "ccebf78b775f10fec80f888f956f4a0afeea37084ab505a84acc5069e6178bf0",
+      "Bytes": 13464
+    },
+    "source/prepare_dataset.py": {
+      "SHA256": "afb3b1a059baa4cf218ad582fc1fde5abc499f00817cd40ce79d16741f7c254c",
+      "Bytes": 2078
+    },
+    "source/prototype_v4.py": {
+      "SHA256": "edc60c256140f495ac2ba23a41570f602a6e4c65713801110060ba5fea449637",
+      "Bytes": 9221
+    },
+    "source/random_baseline.py": {
+      "SHA256": "9606af62482aeb7d82a028dae7eb9f55781d349d2466e083ac8c6185b32244a9",
+      "Bytes": 1394
+    },
+    "source/save_marginal_ensemble.py": {
+      "SHA256": "2a11cf27dc54ab977739501d5eb6d73adf0bbbfe98097790456e3b4634118995",
+      "Bytes": 1780
+    },
+    "source/save_tuned_models.py": {
+      "SHA256": "95ab65acad6def94cd10e3f42959f920dbc6937363709184cf8935971af1cf98",
+      "Bytes": 451
+    },
+    "source/seasonal_features.py": {
+      "SHA256": "0f9c911fdf08516ded8f48968ed833794a7d415ae5217da6c394ffc300b4184b",
+      "Bytes": 2539
+    },
+    "source/seasonal_models.py": {
+      "SHA256": "3e34d316bee4c9f0afaa9ca8b5a706632f5c3524d33df02af1a7ce79953c0f3b",
+      "Bytes": 4331
+    },
+    "source/sensitivity_analysis.py": {
+      "SHA256": "7b3121f91c0190714542967f2be8fc5605bcfed18d9442a4972a35834d48baf2",
+      "Bytes": 2087
+    },
+    "source/simulator.py": {
+      "SHA256": "b0bc459d85c4a3a6cee0db12e011a53f9ee5fd4d7b673d5537ca839443cde5b3",
+      "Bytes": 2723
+    },
+    "source/standardize_development.py": {
+      "SHA256": "0c034f87cb1606e02ffcac8add86534ff0fba4d32c6d87692db7316d6948ed9d",
+      "Bytes": 1319
+    },
+    "source/statistical_analysis_v5.py": {
+      "SHA256": "7546dbb5c0ef08d9d0b1af715ec4f6abb60208073e54113253770e1dd482885d",
+      "Bytes": 12415
+    },
+    "source/temporal_features.py": {
+      "SHA256": "88844151210fafad47e5e438e2764bddb4b87c0712a0887cc709627c8fa06549",
+      "Bytes": 4427
+    },
+    "source/test_simulator.py": {
+      "SHA256": "3db53432def0ef42eab49f0d66eadda5b7edf19f50d1c346a8991ce547a0fb16",
+      "Bytes": 650
+    },
+    "source/train_final_agrishield.py": {
+      "SHA256": "d7849440bbe1ea6d1e20a2d5d403c8c1cae28daa4f3a0d119251e59668729037",
+      "Bytes": 6991
+    },
+    "source/train_hybrid_controller.py": {
+      "SHA256": "e1b952d2ae12bb99d8cd1d62f374a7d9254efb65f3e330ecb87277bda3712be6",
+      "Bytes": 15522
+    },
+    "source/train_marginal_models.py": {
+      "SHA256": "9639c23ba82e3fe86599331ed2a0064491aab1a79a89d1df7f334a9507079e00",
+      "Bytes": 6906
+    },
+    "source/tune_models.py": {
+      "SHA256": "0a59b795daa23f0b4f50799df22618d7fb8dfbbe978a67f8096e3215c1795003",
+      "Bytes": 2256
+    },
+    "source/tune_repairs.py": {
+      "SHA256": "89d34fb939746549cd73c312d0b7d274dd6d7f83ab422794549094f2d0386bfa",
+      "Bytes": 3397
+    },
+    "source/validate_context_bcdr.py": {
+      "SHA256": "3dbfe0106360207b69c811fcac7e8b30c201b482e8f890914c6c80e3df336731",
+      "Bytes": 7811
+    },
+    "source/validate_repairs.py": {
+      "SHA256": "4f59c7cfb80ef54a7395be21cd1ea0cd374f2dd84119f88d25f6547c3862380a",
+      "Bytes": 3113
+    },
+    "source/validate_tuning.py": {
+      "SHA256": "e82ac374e2214ef6cbface1bc09c82ae4d6098e8cabf4326c6316cee4799cc5a",
+      "Bytes": 1833
+    },
+    "source/verify_adaptive_bcdr.py": {
+      "SHA256": "666cf4e56c179dee1dc374ec7e58c2ce762d0d5992acd318a84231cad74ed438",
+      "Bytes": 2619
+    },
+    "source/verify_agrishield_v6.py": {
+      "SHA256": "1dffd977c1f88e2de853863f59a2ffcbd73c320d4fc7e8b8daea818ee35f216b",
+      "Bytes": 5205
+    },
+    "source/verify_gated_bcdr.py": {
+      "SHA256": "ccd5c764d9d5022b3c04572607797c59863a2f15735fd325a134f4580d279bbe",
+      "Bytes": 3856
+    },
+    "source/water_sensitivity.py": {
+      "SHA256": "e92c2b138d6fde3bc63e89408fb02f156168c8bb7875f0fcac6a2afd0ebae71f",
+      "Bytes": 1767
+    },
+    "training_metadata.json": {
+      "SHA256": "83a9da4766d364c36b9b51dda1e4ab5aecfd093315d03f320249249d08a892ba",
+      "Bytes": 1014
+    }
+  }
+}

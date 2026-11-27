@@ -1,0 +1,19 @@
+{
+  "Version": "V6",
+  "IndependentLocations": 6,
+  "DevelopmentLocationsCompared": 9,
+  "Years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "TotalWeatherRows": 8766,
+  "MissingValues": 0,
+  "WeatherComparisons": 69,
+  "IdenticalWeatherPairs": 0,
+  "MaximumMeanWeatherCorrelation": 0.9754358901307661,
+  "V6ManifestSHA256": "5aa23b0a9e54c8bcbe33f07096dafe9c9949cda190f20b47453dddf82a5a6725",
+  "BaselineManifestSHA256": "ce63fce36e72f8511d0c09f509d05a38394ecee4beb9ccc8e7cb5a204ad1fa22",
+  "RuntimeSeconds": 4.3890398340299726
+}

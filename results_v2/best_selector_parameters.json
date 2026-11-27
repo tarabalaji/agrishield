@@ -1,0 +1,9 @@
+{
+    "bandwidth": 1.0,
+    "shrinkage": 0.0,
+    "utility_weight": 0.0,
+    "beta": 0.5,
+    "complexity_penalty": 0.05,
+    "region_penalty": 0.0,
+    "historical_protection": false
+}

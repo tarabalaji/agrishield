@@ -1,0 +1,11 @@
+Configuration,Module,Target,MAE,R2
+Original Repairs,soil_moisture,MeanSoilWater,6.710945890230272,0.9583490662164603
+Original Repairs,evapotranspiration,TotalActualET,31.911056391794347,0.9126090278380499
+Original Repairs,water_stress,MeanWaterStress,0.009021027841362345,0.7466230012378844
+Original Repairs,agricultural_response,Dry yield (tonne/ha),0.6516372823196787,0.8596207684405561
+Original Repairs,agricultural_response,Seasonal irrigation (mm),44.93536543767581,0.9494282771191
+Optimized Repairs,soil_moisture,MeanSoilWater,6.842672581453585,0.9679803611987619
+Optimized Repairs,evapotranspiration,TotalActualET,32.16768718872803,0.9081665141372977
+Optimized Repairs,water_stress,MeanWaterStress,0.007052423606457529,0.841525869835805
+Optimized Repairs,agricultural_response,Dry yield (tonne/ha),0.7620644314487685,0.8172551313417792
+Optimized Repairs,agricultural_response,Seasonal irrigation (mm),47.502140046798786,0.9419522233625636

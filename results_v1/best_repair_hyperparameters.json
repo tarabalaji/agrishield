@@ -1,0 +1,50 @@
+{
+    "soil_moisture": {
+        "MeanSoilWater": {
+            "n_estimators": 140,
+            "learning_rate": 0.01608561935577669,
+            "max_depth": 4,
+            "min_samples_leaf": 15,
+            "subsample": 0.6413197252500578,
+            "max_features": null
+        }
+    },
+    "evapotranspiration": {
+        "TotalActualET": {
+            "n_estimators": 200,
+            "learning_rate": 0.1474616374382712,
+            "max_depth": 1,
+            "min_samples_leaf": 21,
+            "subsample": 0.757266568941177,
+            "max_features": 0.6
+        }
+    },
+    "water_stress": {
+        "MeanWaterStress": {
+            "n_estimators": 50,
+            "learning_rate": 0.005145973931817231,
+            "max_depth": 4,
+            "min_samples_leaf": 12,
+            "subsample": 0.7587106151197619,
+            "max_features": 0.6
+        }
+    },
+    "agricultural_response": {
+        "Dry yield (tonne/ha)": {
+            "n_estimators": 20,
+            "learning_rate": 0.0403279793256509,
+            "max_depth": 4,
+            "min_samples_leaf": 16,
+            "subsample": 0.735017247922341,
+            "max_features": 0.6
+        },
+        "Seasonal irrigation (mm)": {
+            "n_estimators": 130,
+            "learning_rate": 0.005491154182581254,
+            "max_depth": 4,
+            "min_samples_leaf": 25,
+            "subsample": 0.9054429057541158,
+            "max_features": 0.8
+        }
+    }
+}

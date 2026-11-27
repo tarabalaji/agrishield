@@ -1,0 +1,39 @@
+{
+  "Version": "V6",
+  "ArtifactCount": 8,
+  "V6ManifestSHA256": "5aa23b0a9e54c8bcbe33f07096dafe9c9949cda190f20b47453dddf82a5a6725",
+  "Artifacts": {
+    "baseline_specifications.json": {
+      "SHA256": "a787a6bac90a5e8da5b5e84f743cfa8570261434873c58ba710ff577176348dc",
+      "Bytes": 1483
+    },
+    "direct_utility_models.joblib": {
+      "SHA256": "16df70f783eac987d60246ad0895cc7643ec31a7819fd071a32f59827a0cca52",
+      "Bytes": 18505995
+    },
+    "freeze_v6_baselines.py": {
+      "SHA256": "e2c1ac0d3533b915e9ec947f122d2471cbd11d80f50cde4e3fa554b1069329be",
+      "Bytes": 11600
+    },
+    "marginal_only_models.joblib": {
+      "SHA256": "469a0c305753e7a994472e7a8c2a7cc7793137668e4af7bf1a011707ad18fb36",
+      "Bytes": 39876860
+    },
+    "original_baseline_source.py": {
+      "SHA256": "ad319419e06b5201358fa76ae36e6546545c5615c383647c91cba36b2613d043",
+      "Bytes": 7242
+    },
+    "standard_full_retraining.joblib": {
+      "SHA256": "abe473885518277596f65725405d043eef20c1d9d533d05da7cbb4f87a865a42",
+      "Bytes": 13347850
+    },
+    "temporal_full_retraining.joblib": {
+      "SHA256": "92ce05f6b806c0c6326374fc63c883c0154d50da7a5518ac9c08b6a422590736",
+      "Bytes": 13656954
+    },
+    "training_metadata.json": {
+      "SHA256": "1770c7fa44dce1bdd700b6568a6ac72fdb5fc5abcaa963dcd0ca2594e89f9661",
+      "Bytes": 831
+    }
+  }
+}

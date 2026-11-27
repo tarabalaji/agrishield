@@ -1,0 +1,16 @@
+Module,Target,MAE,R2,Architecture
+soil_moisture,MeanSoilWater,6.111889396228412,0.9712137015017986,Original
+evapotranspiration,TotalActualET,16.19785955161218,0.971283000939998,Original
+water_stress,MeanWaterStress,0.004312689296883533,0.9521963472899835,Original
+agricultural_response,Dry yield (tonne/ha),0.43138120193974666,0.9133221518510339,Original
+agricultural_response,Seasonal irrigation (mm),31.826669285542483,0.9706642732487759,Original
+soil_moisture,MeanSoilWater,5.956648678674826,0.9728786358930442,Randomized
+evapotranspiration,TotalActualET,15.184176619642615,0.9713482831077818,Randomized
+water_stress,MeanWaterStress,0.004239131052557817,0.9503796801375912,Randomized
+agricultural_response,Dry yield (tonne/ha),0.4228115651360572,0.9123852059490123,Randomized
+agricultural_response,Seasonal irrigation (mm),26.352077723472878,0.9817262672298334,Randomized
+soil_moisture,MeanSoilWater,6.415519442480895,0.9676511986462776,Bayesian
+evapotranspiration,TotalActualET,18.183434546471677,0.9667992093620515,Bayesian
+water_stress,MeanWaterStress,0.004610841312070096,0.9296054551194085,Bayesian
+agricultural_response,Dry yield (tonne/ha),0.4419034988634981,0.9255625085786661,Bayesian
+agricultural_response,Seasonal irrigation (mm),27.82255769020428,0.9778765874402946,Bayesian

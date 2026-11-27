@@ -1,0 +1,145 @@
+{
+  "Project": "AgriShield",
+  "Version": "V6",
+  "Architecture": "Fixed Repair50",
+  "FreezeTimestampUTC": "2026-11-27T18:47:23.965293+00:00",
+  "ModelParameters": {
+    "RepairWeight": 0.5,
+    "DirectWeight": 0.5,
+    "WaterWeight": 0.5,
+    "YieldReference": 15.0,
+    "WaterReference": 1000.0
+  },
+  "IndependentLocations": {
+    "merced": {
+      "latitude": 37.3022,
+      "longitude": -120.483,
+      "region": "california",
+      "region_code": 0
+    },
+    "visalia": {
+      "latitude": 36.3302,
+      "longitude": -119.2921,
+      "region": "california",
+      "region_code": 0
+    },
+    "columbus": {
+      "latitude": 41.4297,
+      "longitude": -97.3684,
+      "region": "nebraska",
+      "region_code": 1
+    },
+    "hastings": {
+      "latitude": 40.5861,
+      "longitude": -98.3899,
+      "region": "nebraska",
+      "region_code": 1
+    },
+    "hereford": {
+      "latitude": 34.8151,
+      "longitude": -102.3977,
+      "region": "texas",
+      "region_code": 2
+    },
+    "dumas": {
+      "latitude": 35.8656,
+      "longitude": -101.9732,
+      "region": "texas",
+      "region_code": 2
+    }
+  },
+  "Years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "Scenarios": [
+    "historical",
+    "moderate_warming",
+    "severe_warming",
+    "drought",
+    "compound_shift",
+    "extreme_heatwave",
+    "prolonged_dry_spell",
+    "rainfall_redistribution",
+    "compound_extreme"
+  ],
+  "IrrigationTargets": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "ExpectedLocations": 6,
+  "ExpectedLocationYearClusters": 24,
+  "ExpectedContexts": 216,
+  "ExpectedHistoricalContexts": 24,
+  "ExpectedShiftedContexts": 192,
+  "ExpectedSeasonalSimulations": 2376,
+  "PrimaryMetric": "Mean decision regret",
+  "PrimaryCondition": "Climate Shift",
+  "PrimaryComparison": {
+    "Candidate": "AgriShield V6",
+    "Baseline": "Static"
+  },
+  "Baselines": [
+    "Static",
+    "Standard Full Retraining",
+    "Temporal Full Retraining",
+    "Direct Utility HGB",
+    "Direct Utility Ensemble",
+    "Direct Climate Only",
+    "Marginal-Only Ensemble",
+    "V5.2 Residual Repair",
+    "Fixed Repair25",
+    "Fixed Repair75"
+  ],
+  "SecondaryMetrics": [
+    "Mean selected utility",
+    "Mean crop yield",
+    "Mean irrigation consumption",
+    "Optimal decision rate",
+    "Maximum regret",
+    "95th percentile regret",
+    "Historical regret",
+    "Inference runtime",
+    "Win loss tie counts"
+  ],
+  "StatisticalAnalysis": {
+    "Method": "Paired cluster bootstrap",
+    "PrimaryCluster": "LocationYear",
+    "SensitivityCluster": "Location",
+    "BootstrapIterations": 10000,
+    "ConfidenceLevel": 0.95,
+    "RandomSeed": 42,
+    "Difference": "Baseline regret minus V6 regret",
+    "PrimarySuccessCriterion": "Lower confidence bound for mean regret improvement over static is greater than zero",
+    "SecondaryComparisons": "Exploratory"
+  },
+  "EvaluationRules": [
+    "No training on independent test outcomes",
+    "No hyperparameter changes after freeze",
+    "No blending weight changes after freeze",
+    "No removal of unfavorable test contexts",
+    "Report all completed evaluation results",
+    "Separate historical and shifted results",
+    "Verify weather separation before evaluation",
+    "Use observed agricultural outcomes only for scoring predictions"
+  ],
+  "Limitations": [
+    "Geographic holdout rather than independent temporal forecasting",
+    "Full-season weather information assumed",
+    "AquaCrop simulation rather than field trials",
+    "Potential spatial weather correlation",
+    "Limited number of geographic clusters",
+    "Final architecture selected using development results"
+  ]
+}

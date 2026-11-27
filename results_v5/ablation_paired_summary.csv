@@ -1,0 +1,21 @@
+Scheme,Condition,Configuration,FullBetter,AblationBetter,Tied,MeanRegretIncrease
+geographic,Climate Shift,No Physical Features,19,16,205,0.00010298378281207582
+geographic,Historical,No Physical Features,3,3,24,0.0003263756125318262
+temporal,Climate Shift,No Physical Features,9,2,157,0.000582396909628659
+temporal,Historical,No Physical Features,0,1,20,-0.0006131529660257836
+geographic,Climate Shift,No Temporal Features,16,12,212,0.0016609257455191837
+geographic,Historical,No Temporal Features,3,2,25,0.0022795841010648243
+temporal,Climate Shift,No Temporal Features,4,3,161,0.0003584978524569985
+temporal,Historical,No Temporal Features,0,0,21,0.0
+geographic,Climate Shift,Uniform Weighting,13,8,219,0.00045577799304552475
+geographic,Historical,Uniform Weighting,1,0,29,0.00018447213441843413
+temporal,Climate Shift,Uniform Weighting,2,3,163,4.885333492035285e-05
+temporal,Historical,Uniform Weighting,0,1,20,-0.0006131529660257836
+geographic,Climate Shift,Direct Matched Features,43,24,173,0.0004614848772719118
+geographic,Historical,Direct Matched Features,3,4,23,0.00012431084654477656
+temporal,Climate Shift,Direct Matched Features,7,10,151,-0.00010270510154188524
+temporal,Historical,Direct Matched Features,0,1,20,-0.0006131529660257836
+geographic,Climate Shift,Direct Climate Only,38,18,184,0.000524072992509136
+geographic,Historical,Direct Climate Only,4,2,24,0.0005827489772291158
+temporal,Climate Shift,Direct Climate Only,7,16,145,-0.0004030086510451064
+temporal,Historical,Direct Climate Only,1,2,18,-0.0004195864620588471

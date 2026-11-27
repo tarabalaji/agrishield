@@ -1,0 +1,10 @@
+{
+    "FoldID": "geographic_texas",
+    "Scheme": "geographic",
+    "Contexts": 396,
+    "ProposedChanges": 78,
+    "BeneficialChanges": 25,
+    "HarmfulChanges": 20,
+    "SkippedSubfolds": 2,
+    "RuntimeSeconds": 30.565075332997367
+}

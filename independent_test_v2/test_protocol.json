@@ -1,0 +1,175 @@
+{
+    "project": "AgriShield",
+    "version": "2.0",
+    "timestamp": "2026-11-26T04:44:16.130633+00:00",
+    "locations": {
+        "bakersfield": {
+            "latitude": 35.3733,
+            "longitude": -119.0187,
+            "region": "california",
+            "region_code": 0
+        },
+        "modesto": {
+            "latitude": 37.6391,
+            "longitude": -120.9969,
+            "region": "california",
+            "region_code": 0
+        },
+        "kearney": {
+            "latitude": 40.6993,
+            "longitude": -99.0817,
+            "region": "nebraska",
+            "region_code": 1
+        },
+        "norfolk": {
+            "latitude": 42.0327,
+            "longitude": -97.4138,
+            "region": "nebraska",
+            "region_code": 1
+        },
+        "plainview": {
+            "latitude": 34.1848,
+            "longitude": -101.7068,
+            "region": "texas",
+            "region_code": 2
+        },
+        "amarillo": {
+            "latitude": 35.222,
+            "longitude": -101.8313,
+            "region": "texas",
+            "region_code": 2
+        }
+    },
+    "years": [
+        2022,
+        2023,
+        2024,
+        2025
+    ],
+    "scenarios": {
+        "historical": {
+            "temperature": 0,
+            "precipitation": 1.0
+        },
+        "moderate_warming": {
+            "temperature": 2,
+            "precipitation": 1.0
+        },
+        "severe_warming": {
+            "temperature": 4,
+            "precipitation": 1.0
+        },
+        "drought": {
+            "temperature": 0,
+            "precipitation": 0.7
+        },
+        "compound_shift": {
+            "temperature": 4,
+            "precipitation": 0.7
+        },
+        "extreme_heatwave": {
+            "temperature": 0,
+            "precipitation": 1.0,
+            "heatwave": true
+        },
+        "prolonged_dry_spell": {
+            "temperature": 0,
+            "precipitation": 1.0,
+            "dry_spell": true
+        },
+        "rainfall_redistribution": {
+            "temperature": 0,
+            "precipitation": 1.0,
+            "redistribution": true
+        },
+        "compound_extreme": {
+            "temperature": 3,
+            "precipitation": 0.7,
+            "heatwave": true,
+            "dry_spell": true
+        }
+    },
+    "irrigation_targets": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+    ],
+    "simulation_settings": {
+        "crop": "Maize",
+        "soil": "Loam",
+        "planting_date": "04/15",
+        "initial_water_content": "FC",
+        "simulation_start": "04/01",
+        "simulation_end": "11/30"
+    },
+    "objective": {
+        "yield_reference": 15.0,
+        "water_reference": 1000.0,
+        "water_weight": 0.5
+    },
+    "baselines": {
+        "Static": "None",
+        "Random": [
+            "soil_moisture:1.00|evapotranspiration:1.00",
+            "soil_moisture:1.00|water_stress:1.00",
+            "soil_moisture:1.00|agricultural_response:1.00",
+            "evapotranspiration:1.00|water_stress:1.00",
+            "evapotranspiration:1.00|agricultural_response:1.00",
+            "water_stress:1.00|agricultural_response:1.00"
+        ],
+        "Error-driven": "evapotranspiration:1.00|agricultural_response:1.00",
+        "Greedy": "evapotranspiration:1.00",
+        "Global Binary BCDR": "evapotranspiration:1.00",
+        "Global Partial BCDR": "evapotranspiration:0.50|agricultural_response:0.25",
+        "Soil Moisture Only": "soil_moisture:1.00",
+        "Full Retraining": {
+            "historical_training_years": [
+                2000,
+                2015
+            ],
+            "shifted_training_years": [
+                2016,
+                2021
+            ],
+            "use_frozen_base_hyperparameters": true
+        },
+        "Adaptive BCDR": {
+            "use_frozen_repair_model": true,
+            "use_frozen_selector": true
+        }
+    },
+    "primary_metric": "Mean decision regret",
+    "primary_comparison": "Adaptive BCDR vs Static",
+    "secondary_comparisons": [
+        "Random",
+        "Error-driven",
+        "Greedy",
+        "Global Binary BCDR",
+        "Global Partial BCDR",
+        "Soil Moisture Only",
+        "Full Retraining"
+    ],
+    "statistical_analysis": {
+        "paired_comparisons": true,
+        "bootstrap_cluster": "Location-Year",
+        "bootstrap_iterations": 10000,
+        "confidence_level": 0.95,
+        "random_seed": 42
+    },
+    "rules": [
+        "No tuning using independent test outcomes.",
+        "Report every test location and scenario.",
+        "Verify weather grid separation before simulation.",
+        "Use identical irrigation objectives for all methods.",
+        "Do not exclude locations based on model performance.",
+        "Report historical and shifted performance separately."
+    ]
+}

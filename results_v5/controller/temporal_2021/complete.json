@@ -1,0 +1,13 @@
+{
+  "FoldID": "temporal_2021",
+  "Scheme": "temporal",
+  "InnerFolds": 5,
+  "Contexts": 459,
+  "Configurations": 11,
+  "DecisionEvaluations": 5049,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Direct",
+  "BestFixedRegret": 0.001177933469838634,
+  "OracleRegret": 0.000874608890011654,
+  "RuntimeSeconds": 120.20538737496827
+}

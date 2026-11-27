@@ -1,0 +1,973 @@
+FoldID,Region,Year,Scenario,Scheme,Condition,SelectedConfiguration,FixedConfiguration,Accepted,PredictedGain,Threshold,ControllerModel,FeatureSet,FixedRegret,FixedTarget,AdaptiveRegret,AdaptiveTarget,ActualGain,Improved,Worsened,TargetChanged,NeutralOverride
+temporal_2016,california,2016,compound_extreme,temporal,Climate Shift,StaticRepair,Repair25,True,4.578906771814627e-07,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,california,2016,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.013106215549027467,30,0.013106215549027467,30,0.0,False,False,False,False
+temporal_2016,california,2016,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,california,2016,extreme_heatwave,temporal,Climate Shift,Conservative75,Repair25,True,3.981047745539807e-05,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,california,2016,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,california,2016,moderate_warming,temporal,Climate Shift,Repair,Repair25,True,9.194385354681063e-05,0.0,KNN,Climate,0.0,30,0.00448736127233329,40,-0.00448736127233329,False,True,True,False
+temporal_2016,california,2016,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,california,2016,rainfall_redistribution,temporal,Climate Shift,Conservative50,Repair25,True,0.00012079419908711444,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,california,2016,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.013153706275005783,30,0.013153706275005783,30,0.0,False,False,False,False
+temporal_2016,nebraska,2016,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,nebraska,2016,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,nebraska,2016,drought,temporal,Climate Shift,Repair50,Repair25,True,0.0002454779617405145,0.0,KNN,Climate,0.0008928003660353401,30,0.0008928003660353401,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,extreme_heatwave,temporal,Climate Shift,Conservative50,Repair25,True,0.00021964263326501306,0.0,KNN,Climate,0.008662683565650475,30,0.008662683565650475,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,historical,temporal,Historical,Conservative50,Repair25,True,0.00025812675559953413,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,moderate_warming,temporal,Climate Shift,Conservative50,Repair25,True,0.00018586206737553437,0.0,KNN,Climate,0.0008705245043396648,30,0.0008705245043396648,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,prolonged_dry_spell,temporal,Climate Shift,Conservative50,Repair25,True,0.0002462532151223415,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.00015808342951798482,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,nebraska,2016,severe_warming,temporal,Climate Shift,Repair50,Repair25,True,4.15135196194954e-05,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,texas,2016,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,0.0003484832857369479,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,texas,2016,compound_shift,temporal,Climate Shift,Direct,Repair25,True,0.0002139201379291612,0.0,KNN,Climate,0.009883254936746133,30,0.009883254936746133,30,0.0,False,False,False,True
+temporal_2016,texas,2016,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,texas,2016,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,texas,2016,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,texas,2016,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,4.07649420977724e-05,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,texas,2016,prolonged_dry_spell,temporal,Climate Shift,Repair75,Repair25,True,3.2639393851268436e-05,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2016,texas,2016,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2016,texas,2016,severe_warming,temporal,Climate Shift,Direct,Repair25,True,0.00018658943862972024,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,california,2017,compound_extreme,temporal,Climate Shift,Static,Repair25,True,0.0005758788233406363,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,california,2017,compound_shift,temporal,Climate Shift,Static,Repair25,True,0.0007087341053064813,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,california,2017,drought,temporal,Climate Shift,Static,Repair25,True,0.00010763247864120271,0.0,Ridge,Compact,0.006693685455715803,30,0.006693685455715803,30,0.0,False,False,False,True
+temporal_2017,california,2017,extreme_heatwave,temporal,Climate Shift,Static,Repair25,True,0.0003325947519853571,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,california,2017,historical,temporal,Historical,Repair50,Repair25,True,0.00013097738847145921,0.0,Ridge,Compact,0.0034660074066006352,30,0.0034660074066006352,30,0.0,False,False,False,True
+temporal_2017,california,2017,moderate_warming,temporal,Climate Shift,Static,Repair25,True,0.0004625314362134234,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,california,2017,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,0.00013163435871802018,0.0,Ridge,Compact,0.0034881427913018292,30,0.0034881427913018292,30,0.0,False,False,False,True
+temporal_2017,california,2017,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,9.761904281090734e-05,0.0,Ridge,Compact,0.0059162661290782514,30,0.0059162661290782514,30,0.0,False,False,False,True
+temporal_2017,california,2017,severe_warming,temporal,Climate Shift,Static,Repair25,True,0.0006604862326498083,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,nebraska,2017,compound_extreme,temporal,Climate Shift,StaticDirect,Repair25,True,0.0004086920076649466,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,nebraska,2017,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2017,nebraska,2017,drought,temporal,Climate Shift,Conservative75,Repair25,True,0.0004651165180547829,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,nebraska,2017,extreme_heatwave,temporal,Climate Shift,Conservative75,Repair25,True,0.0011393871940640944,0.0,Ridge,Compact,0.0,20,0.0,10,0.0,False,False,True,True
+temporal_2017,nebraska,2017,historical,temporal,Historical,Static,Repair25,True,0.000879173113887429,0.0,Ridge,Compact,0.010783070034646403,30,0.0,10,0.010783070034646403,True,False,True,False
+temporal_2017,nebraska,2017,moderate_warming,temporal,Climate Shift,Conservative75,Repair25,True,0.0020218963356465796,0.0,Ridge,Compact,0.0032031120042490535,0,0.0032031120042490535,10,0.0,False,False,True,True
+temporal_2017,nebraska,2017,prolonged_dry_spell,temporal,Climate Shift,Direct,Repair25,True,6.374224059644531e-05,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,nebraska,2017,rainfall_redistribution,temporal,Climate Shift,Repair75,Repair25,True,0.0003729261757854114,0.0,Ridge,Compact,0.0,20,0.0,10,0.0,False,False,True,True
+temporal_2017,nebraska,2017,severe_warming,temporal,Climate Shift,Conservative75,Repair25,True,9.823650614226051e-05,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,texas,2017,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,7.351510177485278e-05,0.0,Ridge,Compact,0.001998580881359624,30,0.001998580881359624,30,0.0,False,False,False,True
+temporal_2017,texas,2017,compound_shift,temporal,Climate Shift,Direct,Repair25,True,0.0006067118675948449,0.0,Ridge,Compact,0.0,40,0.00230462506614304,30,-0.00230462506614304,False,True,True,False
+temporal_2017,texas,2017,drought,temporal,Climate Shift,Repair,Repair25,True,0.00018582301056998163,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,texas,2017,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.000281498743492348,0.0,Ridge,Compact,0.006271968154931473,30,0.006271968154931473,30,0.0,False,False,False,True
+temporal_2017,texas,2017,historical,temporal,Historical,Repair,Repair25,True,0.0004269073992029304,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,texas,2017,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2017,texas,2017,prolonged_dry_spell,temporal,Climate Shift,Repair,Repair25,True,0.00027505058243357976,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,texas,2017,rainfall_redistribution,temporal,Climate Shift,Repair,Repair25,True,0.0002927849577276325,0.0,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2017,texas,2017,severe_warming,temporal,Climate Shift,StaticDirect,Repair25,True,9.025869516047418e-05,0.0,Ridge,Compact,0.0029544381360665506,30,0.0029544381360665506,30,0.0,False,False,False,True
+temporal_2018,california,2018,compound_extreme,temporal,Climate Shift,Repair,Repair25,True,0.0002895735999649768,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,compound_shift,temporal,Climate Shift,Repair,Repair25,True,0.0012086158701017197,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,drought,temporal,Climate Shift,Repair,Repair25,True,0.0007904923015432826,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.0005071294065600593,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,historical,temporal,Historical,Repair,Repair25,True,0.0007774068431557403,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,moderate_warming,temporal,Climate Shift,StaticRepair,Repair25,True,0.0006712678274636596,0.00025,Ridge,Compact,0.0026364068153703624,30,0.0026364068153703624,30,0.0,False,False,False,True
+temporal_2018,california,2018,prolonged_dry_spell,temporal,Climate Shift,Repair,Repair25,True,0.0007745482190893893,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,rainfall_redistribution,temporal,Climate Shift,Repair,Repair25,True,0.0005682564034628921,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,california,2018,severe_warming,temporal,Climate Shift,Repair,Repair25,True,0.0011832531742647081,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,nebraska,2018,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.00012612014840550356,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2018,nebraska,2018,compound_shift,temporal,Climate Shift,Conservative25,Repair25,True,0.0006163749271296884,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,nebraska,2018,drought,temporal,Climate Shift,StaticRepair,Repair25,True,0.003264355760391578,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,nebraska,2018,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.00025,Ridge,Compact,0.0,0,0.0,0,0.0,False,False,False,False
+temporal_2018,nebraska,2018,historical,temporal,Historical,Direct,Repair25,True,0.00068192541744418,0.00025,Ridge,Compact,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2018,nebraska,2018,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,0.0013342611543332135,0.00025,Ridge,Compact,0.0,30,0.0,0,0.0,False,False,True,True
+temporal_2018,nebraska,2018,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2018,nebraska,2018,rainfall_redistribution,temporal,Climate Shift,Direct,Repair25,True,0.0021846546524258385,0.00025,Ridge,Compact,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2018,nebraska,2018,severe_warming,temporal,Climate Shift,Conservative25,Repair25,True,0.0007536009781515158,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,texas,2018,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.00025,Ridge,Compact,0.004795319399644393,30,0.004795319399644393,30,0.0,False,False,False,False
+temporal_2018,texas,2018,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.00010685889959255544,0.00025,Ridge,Compact,0.005246797214100707,30,0.005246797214100707,30,0.0,False,False,False,False
+temporal_2018,texas,2018,drought,temporal,Climate Shift,StaticDirect,Repair25,True,0.000974593825801327,0.00025,Ridge,Compact,0.004304966617733719,30,0.004304966617733719,30,0.0,False,False,False,True
+temporal_2018,texas,2018,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.0003474378357154954,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,texas,2018,historical,temporal,Historical,StaticRepair,Repair25,True,0.001084128719009843,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,texas,2018,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.00025,Ridge,Compact,0.00431118572228506,30,0.00431118572228506,30,0.0,False,False,False,False
+temporal_2018,texas,2018,prolonged_dry_spell,temporal,Climate Shift,StaticRepair,Repair25,True,0.001300442606258754,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,texas,2018,rainfall_redistribution,temporal,Climate Shift,StaticRepair,Repair25,True,0.0008076931326371725,0.00025,Ridge,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2018,texas,2018,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.00020899052759310466,0.00025,Ridge,Compact,0.0032446767092531026,30,0.0032446767092531026,30,0.0,False,False,False,False
+temporal_2019,california,2019,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,california,2019,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,5.282149204817151e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,california,2019,drought,temporal,Climate Shift,Repair25,Repair25,False,3.768666293067638e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,california,2019,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,0.00019246551396006608,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2019,california,2019,historical,temporal,Historical,Direct,Repair25,True,0.00018418956974309295,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2019,california,2019,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,california,2019,prolonged_dry_spell,temporal,Climate Shift,Direct,Repair25,True,0.00018448102136913455,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2019,california,2019,rainfall_redistribution,temporal,Climate Shift,Direct,Repair25,True,0.00019131714229156903,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2019,california,2019,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,5.342673939705235e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,nebraska,2019,compound_extreme,temporal,Climate Shift,Repair75,Repair25,True,0.0008280482628539663,0.0001,KNN,Full,0.0,30,0.0,0,0.0,False,False,True,True
+temporal_2019,nebraska,2019,compound_shift,temporal,Climate Shift,Repair75,Repair25,True,0.0005027185108431841,0.0001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2019,nebraska,2019,drought,temporal,Climate Shift,Repair,Repair25,True,0.0007494107762129939,0.0001,KNN,Full,0.0,0,0.0,20,0.0,False,False,True,True
+temporal_2019,nebraska,2019,extreme_heatwave,temporal,Climate Shift,Repair75,Repair25,True,0.0004453532338143986,0.0001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2019,nebraska,2019,historical,temporal,Historical,Repair75,Repair25,True,0.00037994072913132156,0.0001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2019,nebraska,2019,moderate_warming,temporal,Climate Shift,Repair75,Repair25,True,0.000427395827218911,0.0001,KNN,Full,0.0,10,0.0,30,0.0,False,False,True,True
+temporal_2019,nebraska,2019,prolonged_dry_spell,temporal,Climate Shift,Repair75,Repair25,True,0.0005980690365089687,0.0001,KNN,Full,0.0,30,0.0,0,0.0,False,False,True,True
+temporal_2019,nebraska,2019,rainfall_redistribution,temporal,Climate Shift,Repair75,Repair25,True,0.00028002807384715434,0.0001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2019,nebraska,2019,severe_warming,temporal,Climate Shift,Repair,Repair25,True,0.00030004819574225934,0.0001,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+temporal_2019,texas,2019,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,2.1020717351319688e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,2.5463175694662252e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,drought,temporal,Climate Shift,Repair25,Repair25,False,9.213533401743337e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,7.843189313693323e-05,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2019,texas,2019,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,5.8744356590393395e-06,0.0001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.003934914159584246,30,0.003934914159584246,30,0.0,False,False,False,False
+temporal_2020,california,2020,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.006144280122555357,30,0.006144280122555357,30,0.0,False,False,False,False
+temporal_2020,california,2020,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0026704989650508937,30,0.0026704989650508937,30,0.0,False,False,False,False
+temporal_2020,california,2020,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0005673330517544982,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,california,2020,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0025548969587986803,30,0.0025548969587986803,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0017908810858532354,30,0.0017908810858532354,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.01062815340692691,30,0.01062815340692691,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.004850257936976274,0.001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2020,nebraska,2020,historical,temporal,Historical,Repair,Repair25,True,0.004694204809415157,0.001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2020,nebraska,2020,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.004578018926018168,30,0.004578018926018168,30,0.0,False,False,False,False
+temporal_2020,nebraska,2020,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,False
+temporal_2020,nebraska,2020,severe_warming,temporal,Climate Shift,Conservative50,Repair25,True,0.002806993948610632,0.001,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+temporal_2020,texas,2020,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0004763569853433254,0.001,KNN,Full,0.00044134708343024354,30,0.00044134708343024354,30,0.0,False,False,False,False
+temporal_2020,texas,2020,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,8.650729481223494e-05,0.001,KNN,Full,0.009766540814341584,30,0.009766540814341584,30,0.0,False,False,False,False
+temporal_2020,texas,2020,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0004247934861570571,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,texas,2020,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,texas,2020,historical,temporal,Historical,Repair25,Repair25,False,0.0004234374120428899,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,texas,2020,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0002699544685256239,30,0.0002699544685256239,30,0.0,False,False,False,False
+temporal_2020,texas,2020,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,texas,2020,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.001,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2020,texas,2020,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0003954416712336254,0.001,KNN,Full,0.0011725996565629115,30,0.0011725996565629115,30,0.0,False,False,False,False
+temporal_2021,california,2021,compound_extreme,temporal,Climate Shift,Repair25,Direct,True,2.331323240806031e-07,0.0,RandomForest,Climate,0.006637666819728882,30,0.006637666819728882,30,0.0,False,False,False,True
+temporal_2021,california,2021,compound_shift,temporal,Climate Shift,Repair25,Direct,True,2.7588441009352132e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,california,2021,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0031405042470056266,30,0.0031405042470056266,30,0.0,False,False,False,False
+temporal_2021,california,2021,extreme_heatwave,temporal,Climate Shift,Conservative25,Direct,True,1.7176095984247934e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,california,2021,historical,temporal,Historical,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0031083678053054342,30,0.0031083678053054342,30,0.0,False,False,False,False
+temporal_2021,california,2021,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2021,california,2021,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.002439339863412382,30,0.002439339863412382,30,0.0,False,False,False,False
+temporal_2021,california,2021,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0052024016280396435,30,0.0052024016280396435,30,0.0,False,False,False,False
+temporal_2021,california,2021,severe_warming,temporal,Climate Shift,Repair25,Direct,True,1.7905693120299354e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,compound_extreme,temporal,Climate Shift,Repair75,Direct,True,0.00012383335335724478,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,compound_shift,temporal,Climate Shift,Repair75,Direct,True,0.00024450652213575707,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,drought,temporal,Climate Shift,Repair75,Direct,True,0.0005033056767368074,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,extreme_heatwave,temporal,Climate Shift,Repair75,Direct,True,0.0004039602440886602,0.0,RandomForest,Climate,0.008127463580841376,30,0.008127463580841376,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,historical,temporal,Historical,Repair75,Direct,True,0.00040731287357410266,0.0,RandomForest,Climate,0.011995043445514275,30,0.011995043445514275,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,moderate_warming,temporal,Climate Shift,Repair75,Direct,True,0.0005411448716011965,0.0,RandomForest,Climate,0.010485085044616649,30,0.0,10,0.010485085044616649,True,False,True,False
+temporal_2021,nebraska,2021,prolonged_dry_spell,temporal,Climate Shift,Repair75,Direct,True,0.0005413245241608199,0.0,RandomForest,Climate,0.00028813270195604535,30,0.00028813270195604535,30,0.0,False,False,False,True
+temporal_2021,nebraska,2021,rainfall_redistribution,temporal,Climate Shift,Repair75,Direct,True,0.0005807362219986055,0.0,RandomForest,Climate,0.007636962002206316,30,0.0,0,0.007636962002206316,True,False,True,False
+temporal_2021,nebraska,2021,severe_warming,temporal,Climate Shift,Repair75,Direct,True,0.0004647514585979564,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,texas,2021,compound_extreme,temporal,Climate Shift,Repair25,Direct,True,1.4110440380489574e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,texas,2021,compound_shift,temporal,Climate Shift,Repair25,Direct,True,0.00011212043167953332,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2021,texas,2021,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2021,texas,2021,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.004180414739407445,30,0.004180414739407445,30,0.0,False,False,False,False
+temporal_2021,texas,2021,historical,temporal,Historical,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.009380773996889635,30,0.009380773996889635,30,0.0,False,False,False,False
+temporal_2021,texas,2021,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.009277527143936593,30,0.009277527143936593,30,0.0,False,False,False,False
+temporal_2021,texas,2021,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2021,texas,2021,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0,RandomForest,Climate,0.008458373999685076,30,0.008458373999685076,30,0.0,False,False,False,False
+temporal_2021,texas,2021,severe_warming,temporal,Climate Shift,Repair25,Direct,True,9.676791435658957e-05,0.0,RandomForest,Climate,0.005691971379962468,30,0.005691971379962468,30,0.0,False,False,False,True
+temporal_2022,amarillo,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,5.666972614945228e-05,0.0001,RandomForest,Compact,0.0043961864164761,30,0.0043961864164761,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,4.029546179150725e-05,0.0001,RandomForest,Compact,0.0009638254869577256,30,0.0009638254869577256,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,drought,temporal,Climate Shift,Repair75,Repair25,True,0.00029209091403562134,0.0001,RandomForest,Compact,0.0,30,0.004215985481626938,40,-0.004215985481626938,False,True,True,False
+temporal_2022,amarillo,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,5.049443716175373e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,historical,temporal,Historical,Repair25,Repair25,False,7.52121918938661e-06,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,8.843090793397455e-06,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,1.683161864623117e-05,0.0001,RandomForest,Compact,0.004818213812255334,30,0.004818213812255334,30,0.0,False,False,False,False
+temporal_2022,amarillo,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,8.45442458797432e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,4.002531455181923e-05,0.0001,RandomForest,Compact,0.004242438023701167,30,0.004242438023701167,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,5.140863291483921e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,2.856372361649984e-05,0.0001,RandomForest,Compact,0.00020937502762952143,30,0.00020937502762952143,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,2.3233298702872766e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,historical,temporal,Historical,Repair25,Repair25,False,5.006115257749546e-05,0.0001,RandomForest,Compact,0.0014620138528604887,30,0.0014620138528604887,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,5.8743245103376604e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,5.006115257749546e-05,0.0001,RandomForest,Compact,0.0018973675475084661,30,0.0018973675475084661,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,5.814813562147699e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,bakersfield,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,5.169647124822485e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,california,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,9.521241575361156e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,california,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,4.1781076041659364e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,california,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,8.672663496209708e-05,0.0001,RandomForest,Compact,0.0006950698331318339,30,0.0006950698331318339,30,0.0,False,False,False,False
+temporal_2022,california,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,3.638490520240347e-05,0.0001,RandomForest,Compact,0.0008834869826805924,30,0.0008834869826805924,30,0.0,False,False,False,False
+temporal_2022,california,2022,historical,temporal,Historical,Repair25,Repair25,False,2.4071894462151773e-05,0.0001,RandomForest,Compact,0.0024674746639370415,30,0.0024674746639370415,30,0.0,False,False,False,False
+temporal_2022,california,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,4.5160075421941514e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,california,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,2.4071894462151773e-05,0.0001,RandomForest,Compact,0.002584284454273056,30,0.002584284454273056,30,0.0,False,False,False,False
+temporal_2022,california,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,2.4071894462151773e-05,0.0001,RandomForest,Compact,0.0006173557388038375,30,0.0006173557388038375,30,0.0,False,False,False,False
+temporal_2022,california,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,4.626482842667282e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,2.885001675879224e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,5.0093172047922536e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,4.5134717813846616e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,2.921945360922964e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,historical,temporal,Historical,Repair25,Repair25,False,3.524123221832767e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,2.7363001498598312e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,3.464367448312007e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,3.4493423102405674e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,kearney,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,2.7499908053440006e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,7.21439691233059e-05,0.0001,RandomForest,Compact,0.00044605868006897254,30,0.00044605868006897254,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,4.5378855985427286e-05,0.0001,RandomForest,Compact,0.0034067259022413365,30,0.0034067259022413365,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,7.20677874781043e-05,0.0001,RandomForest,Compact,0.0007423850465807513,30,0.0007423850465807513,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.00010297930364864855,0.0001,RandomForest,Compact,4.724924354104765e-05,30,4.724924354104765e-05,30,0.0,False,False,False,True
+temporal_2022,modesto,2022,historical,temporal,Historical,Repair25,Repair25,False,4.226254892769534e-05,0.0001,RandomForest,Compact,0.00048108509963651347,30,0.00048108509963651347,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,5.364810941139715e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,4.2262548927695124e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,9.82878091119856e-05,0.0001,RandomForest,Compact,0.0005585177850988554,30,0.0005585177850988554,30,0.0,False,False,False,False
+temporal_2022,modesto,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,3.9012635021588426e-05,0.0001,RandomForest,Compact,0.005469544849968533,30,0.005469544849968533,30,0.0,False,False,False,False
+temporal_2022,nebraska,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,3.206234539795635e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,nebraska,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,2.4779380781323845e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,nebraska,2022,drought,temporal,Climate Shift,Repair75,Repair25,True,0.000105176121375184,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2022,nebraska,2022,extreme_heatwave,temporal,Climate Shift,Repair75,Repair25,True,0.0010227403462980558,0.0001,RandomForest,Compact,0.0096781377230023,30,0.006127023127759146,20,0.0035511145952431544,True,False,True,False
+temporal_2022,nebraska,2022,historical,temporal,Historical,Repair75,Repair25,True,0.0005029333831605188,0.0001,RandomForest,Compact,0.0065570679337634274,30,0.0,20,0.0065570679337634274,True,False,True,False
+temporal_2022,nebraska,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,6.195105060299855e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,nebraska,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,8.802789781810747e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,nebraska,2022,rainfall_redistribution,temporal,Climate Shift,Repair75,Repair25,True,0.001022207082402297,0.0001,RandomForest,Compact,0.0,10,0.0,10,0.0,False,False,False,True
+temporal_2022,nebraska,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,4.7557041753654074e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,4.923698654462792e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,3.147311198860531e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,4.999218408176416e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,3.803512566229585e-05,0.0001,RandomForest,Compact,0.001384761095788667,30,0.001384761095788667,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,historical,temporal,Historical,Repair25,Repair25,False,7.245971030717178e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,4.1296671589102166e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,3.0497084859274328e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,3.412115122245407e-05,0.0001,RandomForest,Compact,0.011270461525565878,30,0.011270461525565878,30,0.0,False,False,False,False
+temporal_2022,norfolk,2022,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,2.9475718397558724e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,3.2014018077442235e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,compound_shift,temporal,Climate Shift,Repair75,Repair25,True,0.0009317121591333169,0.0001,RandomForest,Compact,0.0,40,0.0,40,0.0,False,False,False,True
+temporal_2022,plainview,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,2.1223561222629144e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,4.995318027364772e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,historical,temporal,Historical,Repair75,Repair25,True,0.0002398057867944079,0.0001,RandomForest,Compact,0.0,30,0.011159438337354777,40,-0.011159438337354777,False,True,True,False
+temporal_2022,plainview,2022,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,0.0006232881384777304,0.0001,RandomForest,Compact,0.001697828015174041,30,0.001697828015174041,30,0.0,False,False,False,True
+temporal_2022,plainview,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,4.298434135355722e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,1.6608449074017543e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,plainview,2022,severe_warming,temporal,Climate Shift,Repair75,Repair25,True,0.0009493629029541663,0.0001,RandomForest,Compact,0.007504209967065911,40,0.007504209967065911,40,0.0,False,False,False,True
+temporal_2022,texas,2022,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,6.190437818953936e-06,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,texas,2022,compound_shift,temporal,Climate Shift,Repair75,Repair25,True,0.0003125359851247106,0.0001,RandomForest,Compact,0.0,40,0.0,40,0.0,False,False,False,True
+temporal_2022,texas,2022,drought,temporal,Climate Shift,Repair25,Repair25,False,2.6864756591869375e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,texas,2022,extreme_heatwave,temporal,Climate Shift,Repair75,Repair25,True,0.0008341022022290282,0.0001,RandomForest,Compact,0.014743054255763166,40,0.014743054255763166,40,0.0,False,False,False,True
+temporal_2022,texas,2022,historical,temporal,Historical,Repair25,Repair25,False,4.10225429012766e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,texas,2022,moderate_warming,temporal,Climate Shift,Repair75,Repair25,True,0.0009142968948511365,0.0001,RandomForest,Compact,0.004307267372378076,40,0.004307267372378076,40,0.0,False,False,False,True
+temporal_2022,texas,2022,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,4.10225429012766e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,texas,2022,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,3.751228514882335e-05,0.0001,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2022,texas,2022,severe_warming,temporal,Climate Shift,Repair75,Repair25,True,0.0009496893692843727,0.0001,RandomForest,Compact,0.002585224105456474,40,0.002585224105456474,40,0.0,False,False,False,True
+temporal_2023,amarillo,2023,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,amarillo,2023,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,amarillo,2023,drought,temporal,Climate Shift,Repair50,Repair25,True,5.0715293457507e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,6.601287419713336e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,historical,temporal,Historical,Repair50,Repair25,True,8.622612410816321e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,moderate_warming,temporal,Climate Shift,Repair50,Repair25,True,4.492461642676012e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,9.192799536519164e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,8.902956134821142e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,amarillo,2023,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,bakersfield,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,8.371750251334677e-05,0.0,RandomForest,Climate,0.01534087181166266,30,0.01534087181166266,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,6.296225828288354e-05,0.0,RandomForest,Climate,0.0052532324686636045,30,0.0052532324686636045,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,drought,temporal,Climate Shift,Direct,Repair25,True,0.0001009306148134541,0.0,RandomForest,Climate,0.00020361240142174886,30,0.00020361240142174886,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.00013644322277034696,0.0,RandomForest,Climate,0.010043556645941587,40,0.0,30,0.010043556645941587,True,False,True,False
+temporal_2023,bakersfield,2023,historical,temporal,Historical,Direct,Repair25,True,9.184438476321076e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,0.0001141618487940486,0.0,RandomForest,Climate,0.0018069973019111396,30,0.0018069973019111396,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,prolonged_dry_spell,temporal,Climate Shift,Direct,Repair25,True,0.00010096372976446232,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,rainfall_redistribution,temporal,Climate Shift,Direct,Repair25,True,0.0001013877745819591,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,bakersfield,2023,severe_warming,temporal,Climate Shift,Direct,Repair25,True,6.554536478259722e-05,0.0,RandomForest,Climate,0.004959370494853177,30,0.004959370494853177,30,0.0,False,False,False,True
+temporal_2023,california,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,7.533901462893587e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,california,2023,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,california,2023,drought,temporal,Climate Shift,Direct,Repair25,True,0.00011963696658925265,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,california,2023,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.00011089338003383723,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,california,2023,historical,temporal,Historical,Direct,Repair25,True,0.00011894562006674282,0.0,RandomForest,Climate,0.005534164032553024,30,0.005534164032553024,30,0.0,False,False,False,True
+temporal_2023,california,2023,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,9.421754014017874e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,california,2023,prolonged_dry_spell,temporal,Climate Shift,Direct,Repair25,True,0.00012298179329513757,0.0,RandomForest,Climate,0.0055617470120402634,30,0.0055617470120402634,30,0.0,False,False,False,True
+temporal_2023,california,2023,rainfall_redistribution,temporal,Climate Shift,Direct,Repair25,True,0.00011466963119175985,0.0,RandomForest,Climate,0.007214847191877594,30,0.007214847191877594,30,0.0,False,False,False,True
+temporal_2023,california,2023,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,kearney,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,4.9829511110918874e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,kearney,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,1.0558033276326277e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,kearney,2023,drought,temporal,Climate Shift,Repair50,Repair25,True,0.00012827414549232533,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,kearney,2023,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,0.00010634469340547309,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,kearney,2023,historical,temporal,Historical,Repair50,Repair25,True,0.00015473995778452366,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,kearney,2023,moderate_warming,temporal,Climate Shift,Repair50,Repair25,True,3.84106046467192e-05,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,kearney,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,0.00013133306961721723,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,kearney,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.00016411810954561378,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,kearney,2023,severe_warming,temporal,Climate Shift,Direct,Repair25,True,6.474397140805721e-07,0.0,RandomForest,Climate,0.005508618582220848,30,0.005508618582220848,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,7.858121179844845e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,8.640984858079024e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,drought,temporal,Climate Shift,Direct,Repair25,True,7.818188824037684e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,9.74125624655384e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,historical,temporal,Historical,Direct,Repair25,True,7.525241186111904e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,moderate_warming,temporal,Climate Shift,Direct,Repair25,True,0.00011748480863355806,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,prolonged_dry_spell,temporal,Climate Shift,Direct,Repair25,True,7.886433271680755e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,rainfall_redistribution,temporal,Climate Shift,Direct,Repair25,True,0.00010233116434428936,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,modesto,2023,severe_warming,temporal,Climate Shift,Direct,Repair25,True,8.3480372201532e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,4.821223782189624e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,6.81168694040106e-06,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,drought,temporal,Climate Shift,Repair50,Repair25,True,6.032305842022367e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,3.787814550955165e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,historical,temporal,Historical,Repair50,Repair25,True,6.705808689576494e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,nebraska,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,6.164623107505357e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,9.223847636320693e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,nebraska,2023,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,norfolk,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,3.782460782129004e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,norfolk,2023,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,norfolk,2023,drought,temporal,Climate Shift,Repair50,Repair25,True,0.00011440253865922464,0.0,RandomForest,Climate,0.0,0,0.00033114405950052106,30,-0.00033114405950052106,False,True,True,False
+temporal_2023,norfolk,2023,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,7.379809608684825e-05,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,norfolk,2023,historical,temporal,Historical,Repair50,Repair25,True,8.544951908742184e-05,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,norfolk,2023,moderate_warming,temporal,Climate Shift,Repair50,Repair25,True,5.965300807810308e-05,0.0,RandomForest,Climate,0.0,0,0.0,0,0.0,False,False,False,True
+temporal_2023,norfolk,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,0.00016331778078526355,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,norfolk,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.00012079149808664016,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,norfolk,2023,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0009742214340517918,30,0.0009742214340517918,30,0.0,False,False,False,False
+temporal_2023,plainview,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,0.00017827946101636413,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,0.0002962596745538959,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,drought,temporal,Climate Shift,Repair50,Repair25,True,4.870063210505649e-06,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,extreme_heatwave,temporal,Climate Shift,Repair50,Repair25,True,2.851925227788897e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,historical,temporal,Historical,Repair50,Repair25,True,3.912468355166685e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,plainview,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,4.122372402397658e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,4.134731145430067e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,plainview,2023,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,texas,2023,compound_extreme,temporal,Climate Shift,Direct,Repair25,True,0.00031399040050792033,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,texas,2023,compound_shift,temporal,Climate Shift,Direct,Repair25,True,0.0003997856586136568,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,texas,2023,drought,temporal,Climate Shift,Direct,Repair25,True,1.382139984145304e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,texas,2023,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2023,texas,2023,historical,temporal,Historical,Repair50,Repair25,True,1.604571064070092e-05,0.0,RandomForest,Climate,7.778146147896514e-05,30,7.778146147896514e-05,30,0.0,False,False,False,True
+temporal_2023,texas,2023,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0,RandomForest,Climate,0.004788429392147853,30,0.004788429392147853,30,0.0,False,False,False,False
+temporal_2023,texas,2023,prolonged_dry_spell,temporal,Climate Shift,Repair50,Repair25,True,1.6463807343710963e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,texas,2023,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,2.7870093479435932e-05,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2023,texas,2023,severe_warming,temporal,Climate Shift,Direct,Repair25,True,0.0003374913906102166,0.0,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,amarillo,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,drought,temporal,Climate Shift,Conservative75,Repair25,True,0.0005102061992006597,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,amarillo,2024,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,amarillo,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,bakersfield,2024,compound_extreme,temporal,Climate Shift,Repair,Repair25,True,0.0006149217687929676,0.0005,KNN,Climate,0.001471496143705453,30,0.001471496143705453,30,0.0,False,False,False,True
+temporal_2024,bakersfield,2024,compound_shift,temporal,Climate Shift,Repair75,Repair25,True,0.0006062276130696354,0.0005,KNN,Climate,0.011383526736999494,30,0.011383526736999494,30,0.0,False,False,False,True
+temporal_2024,bakersfield,2024,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.004882980715040897,40,0.004882980715040897,40,0.0,False,False,False,False
+temporal_2024,bakersfield,2024,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.0009337004174867676,0.0005,KNN,Climate,0.0023611432754067074,30,0.0023611432754067074,30,0.0,False,False,False,True
+temporal_2024,bakersfield,2024,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.006530038639429692,40,0.006530038639429692,40,0.0,False,False,False,False
+temporal_2024,bakersfield,2024,moderate_warming,temporal,Climate Shift,Repair,Repair25,True,0.0006806002001410824,0.0005,KNN,Climate,0.002036080213181357,30,0.0,40,0.002036080213181357,True,False,True,False
+temporal_2024,bakersfield,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.006551811708175426,40,0.006551811708175426,40,0.0,False,False,False,False
+temporal_2024,bakersfield,2024,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.004732178710466384,40,0.004732178710466384,40,0.0,False,False,False,False
+temporal_2024,bakersfield,2024,severe_warming,temporal,Climate Shift,Repair75,Repair25,True,0.0006179904572068706,0.0005,KNN,Climate,0.01165281145042496,30,0.01165281145042496,30,0.0,False,False,False,True
+temporal_2024,california,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,california,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,california,2024,drought,temporal,Climate Shift,Repair,Repair25,True,0.000677718567090428,0.0005,KNN,Climate,0.011438581741081033,30,0.011438581741081033,30,0.0,False,False,False,True
+temporal_2024,california,2024,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.0006043410151475955,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,california,2024,historical,temporal,Historical,Repair,Repair25,True,0.0006923775438146166,0.0005,KNN,Climate,0.008700830691019679,30,0.008700830691019679,30,0.0,False,False,False,True
+temporal_2024,california,2024,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,california,2024,prolonged_dry_spell,temporal,Climate Shift,Repair,Repair25,True,0.000692228488745522,0.0005,KNN,Climate,0.008858668694922911,30,0.008858668694922911,30,0.0,False,False,False,True
+temporal_2024,california,2024,rainfall_redistribution,temporal,Climate Shift,Repair,Repair25,True,0.0006405992465487886,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,california,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,kearney,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,kearney,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,kearney,2024,drought,temporal,Climate Shift,Repair,Repair25,True,0.002300617630999157,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,kearney,2024,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.0030278420675464253,0.0005,KNN,Climate,0.004273147676412403,30,0.0,10,0.004273147676412403,True,False,True,False
+temporal_2024,kearney,2024,historical,temporal,Historical,Repair,Repair25,True,0.0038936330307060827,0.0005,KNN,Climate,0.0,20,0.0,20,0.0,False,False,False,True
+temporal_2024,kearney,2024,moderate_warming,temporal,Climate Shift,Repair,Repair25,True,0.001602305304757134,0.0005,KNN,Climate,0.005762750059504218,30,0.005762750059504218,30,0.0,False,False,False,True
+temporal_2024,kearney,2024,prolonged_dry_spell,temporal,Climate Shift,Conservative50,Repair25,True,0.000985364892757299,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,kearney,2024,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.002582124462414075,0.0005,KNN,Climate,0.014471952656356701,30,0.0,20,0.014471952656356701,True,False,True,False
+temporal_2024,kearney,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,compound_extreme,temporal,Climate Shift,Repair,Repair25,True,0.0005780292746265165,0.0005,KNN,Climate,0.003934945262386025,30,0.003934945262386025,30,0.0,False,False,False,True
+temporal_2024,modesto,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.004563350894726814,30,0.004563350894726814,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,extreme_heatwave,temporal,Climate Shift,Direct,Repair25,True,0.0006075885401508853,0.0005,KNN,Climate,0.006383799443298588,30,0.006383799443298588,30,0.0,False,False,False,True
+temporal_2024,modesto,2024,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,modesto,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0027817228292910112,30,0.0027817228292910112,30,0.0,False,False,False,False
+temporal_2024,nebraska,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,nebraska,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,nebraska,2024,drought,temporal,Climate Shift,Repair,Repair25,True,0.0023639789465591384,0.0005,KNN,Climate,0.0,0,0.0,20,0.0,False,False,True,True
+temporal_2024,nebraska,2024,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.004114062770902402,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,nebraska,2024,historical,temporal,Historical,Repair,Repair25,True,0.0038347381972142205,0.0005,KNN,Climate,0.0,10,0.0,20,0.0,False,False,True,True
+temporal_2024,nebraska,2024,moderate_warming,temporal,Climate Shift,Conservative50,Repair25,True,0.001066872028020101,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,nebraska,2024,prolonged_dry_spell,temporal,Climate Shift,Repair,Repair25,True,0.0005761976840503035,0.0005,KNN,Climate,0.005912830764325805,30,0.0,20,0.005912830764325805,True,False,True,False
+temporal_2024,nebraska,2024,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.0029087057772517974,0.0005,KNN,Climate,0.0,30,0.0,20,0.0,False,False,True,True
+temporal_2024,nebraska,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,norfolk,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,norfolk,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,norfolk,2024,drought,temporal,Climate Shift,Repair,Repair25,True,0.001154007708947434,0.0005,KNN,Climate,0.0,30,0.0,0,0.0,False,False,True,True
+temporal_2024,norfolk,2024,extreme_heatwave,temporal,Climate Shift,Repair,Repair25,True,0.003133939830795033,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,norfolk,2024,historical,temporal,Historical,Repair,Repair25,True,0.0027543049280137045,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2024,norfolk,2024,moderate_warming,temporal,Climate Shift,Repair,Repair25,True,0.0020865588543484866,0.0005,KNN,Climate,0.0,30,0.0,20,0.0,False,False,True,True
+temporal_2024,norfolk,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,norfolk,2024,rainfall_redistribution,temporal,Climate Shift,Repair50,Repair25,True,0.0015441879505615548,0.0005,KNN,Climate,0.0,20,0.0,10,0.0,False,False,True,True
+temporal_2024,norfolk,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.005051390835512981,30,0.005051390835512981,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.007435728607908643,30,0.007435728607908643,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,drought,temporal,Climate Shift,Repair25,Repair25,False,0.00017468155668975662,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,historical,temporal,Historical,Repair25,Repair25,False,0.00016702209884234275,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.00040779406597014607,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,plainview,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,texas,2024,compound_extreme,temporal,Climate Shift,Repair25,Repair25,False,7.689932389588327e-05,0.0005,KNN,Climate,0.003709420517654438,30,0.003709420517654438,30,0.0,False,False,False,False
+temporal_2024,texas,2024,compound_shift,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.00834424770445752,30,0.00834424770445752,30,0.0,False,False,False,False
+temporal_2024,texas,2024,drought,temporal,Climate Shift,Repair25,Repair25,False,0.0003847796582050182,0.0005,KNN,Climate,0.0024089675176897085,30,0.0024089675176897085,30,0.0,False,False,False,False
+temporal_2024,texas,2024,extreme_heatwave,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,texas,2024,historical,temporal,Historical,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,texas,2024,moderate_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,texas,2024,prolonged_dry_spell,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2024,texas,2024,rainfall_redistribution,temporal,Climate Shift,Repair25,Repair25,False,0.00045332508367505324,0.0005,KNN,Climate,0.007800797241623192,30,0.007800797241623192,30,0.0,False,False,False,False
+temporal_2024,texas,2024,severe_warming,temporal,Climate Shift,Repair25,Repair25,False,0.0,0.0005,KNN,Climate,0.005314336711226164,30,0.005314336711226164,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,drought,temporal,Climate Shift,Direct,Direct,False,9.44230022708885e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,4.481058248222104e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,historical,temporal,Historical,Repair50,Direct,True,0.00011198403877526824,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,amarillo,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,5.0231496310134674e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,amarillo,2025,rainfall_redistribution,temporal,Climate Shift,Repair50,Direct,True,0.0001018351748456398,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,amarillo,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,3.837398256479902e-05,0.0001,RandomForest,Full,0.0031156842791854045,30,0.0031156842791854045,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,bakersfield,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0027008488929188834,30,0.0027008488929188834,30,0.0,False,False,False,False
+temporal_2025,california,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,3.7225401016013904e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,california,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,4.3317009316300626e-06,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,7.853471341512353e-05,0.0001,RandomForest,Full,0.0033979321445394284,30,0.0033979321445394284,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,1.7774459971928083e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,moderate_warming,temporal,Climate Shift,Repair75,Direct,True,0.00018420514162397405,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,kearney,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,1.0764980474526785e-05,0.0001,RandomForest,Full,0.012072230090874991,30,0.012072230090874991,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,kearney,2025,severe_warming,temporal,Climate Shift,Repair75,Direct,True,0.00014144442246976003,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,modesto,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0004176833597658858,30,0.0004176833597658858,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0013527484896658226,30,0.0013527484896658226,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.013561309123497955,30,0.013561309123497955,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,modesto,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0012567886773551251,30,0.0012567886773551251,30,0.0,False,False,False,False
+temporal_2025,nebraska,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,nebraska,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,8.504557458989146e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,nebraska,2025,drought,temporal,Climate Shift,Repair75,Direct,True,0.00018433586258236783,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,nebraska,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,8.985339881242773e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,nebraska,2025,historical,temporal,Historical,Repair50,Direct,True,0.00017871373541362328,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,nebraska,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,nebraska,2025,prolonged_dry_spell,temporal,Climate Shift,Repair75,Direct,True,0.0001665810199496622,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,nebraska,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,10,0.0,10,0.0,False,False,False,False
+temporal_2025,nebraska,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,extreme_heatwave,temporal,Climate Shift,Repair75,Direct,True,0.0003237924413396296,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,norfolk,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,norfolk,2025,prolonged_dry_spell,temporal,Climate Shift,Repair50,Direct,True,0.0001685858426139083,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,norfolk,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,6.105061951424198e-05,0.0001,RandomForest,Full,0.0,10,0.0,10,0.0,False,False,False,False
+temporal_2025,norfolk,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0005472407696954784,30,0.0005472407696954784,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,historical,temporal,Historical,Direct,Direct,False,4.079147701677426e-06,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,9.342529968877885e-05,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,plainview,2025,rainfall_redistribution,temporal,Climate Shift,Repair75,Direct,True,0.00011045648473287286,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+temporal_2025,plainview,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,compound_extreme,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.01088153407503556,30,0.01088153407503556,30,0.0,False,False,False,False
+temporal_2025,texas,2025,compound_shift,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.009680768616442736,30,0.009680768616442736,30,0.0,False,False,False,False
+temporal_2025,texas,2025,drought,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0016875555005680942,30,0.0016875555005680942,30,0.0,False,False,False,False
+temporal_2025,texas,2025,extreme_heatwave,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,historical,temporal,Historical,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,moderate_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,prolonged_dry_spell,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,rainfall_redistribution,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+temporal_2025,texas,2025,severe_warming,temporal,Climate Shift,Direct,Direct,False,0.0,0.0001,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2022,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,0.0002509608068374195,0.0,RandomForest,Full,0.0043961864164761,30,0.0043961864164761,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2022,compound_shift,geographic,Climate Shift,Conservative25,Repair75,True,0.0002684751511863007,0.0,RandomForest,Full,0.0009638254869577256,30,0.0009638254869577256,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2022,drought,geographic,Climate Shift,Repair50,Repair75,True,0.0005271236353569702,0.0,RandomForest,Full,0.004215985481626938,40,0.004215985481626938,40,0.0,False,False,False,True
+geographic_amarillo,amarillo,2022,extreme_heatwave,geographic,Climate Shift,Conservative25,Repair75,True,0.0002785015821376404,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2022,historical,geographic,Historical,Repair50,Repair75,True,0.0004679447130691958,0.0,RandomForest,Full,0.001361386104424267,40,0.0,30,0.001361386104424267,True,False,True,False
+geographic_amarillo,amarillo,2022,moderate_warming,geographic,Climate Shift,Repair50,Repair75,True,0.0004228133207647663,0.0,RandomForest,Full,0.010062220062152072,40,0.010062220062152072,40,0.0,False,False,False,True
+geographic_amarillo,amarillo,2022,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair75,True,0.0004583490426434277,0.0,RandomForest,Full,0.004333347223853257,40,0.0,30,0.004333347223853257,True,False,True,False
+geographic_amarillo,amarillo,2022,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair75,True,0.00039242129140656425,0.0,RandomForest,Full,0.0,40,0.004818213812255334,30,-0.004818213812255334,False,True,True,False
+geographic_amarillo,amarillo,2022,severe_warming,geographic,Climate Shift,Conservative25,Repair75,True,0.0003118487240346365,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2023,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,0.0001502876860941518,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2023,compound_shift,geographic,Climate Shift,Direct,Repair75,True,0.0005676332983069066,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2023,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2023,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2024,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,0.0003209968117461638,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,compound_shift,geographic,Climate Shift,Direct,Repair75,True,0.0003317550220410196,0.0,RandomForest,Full,0.008105700242607039,40,0.0,30,0.008105700242607039,True,False,True,False
+geographic_amarillo,amarillo,2024,drought,geographic,Climate Shift,Repair50,Repair75,True,4.333048299838809e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,extreme_heatwave,geographic,Climate Shift,Repair50,Repair75,True,1.9049352412117758e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,historical,geographic,Historical,Repair50,Repair75,True,1.6748855704092243e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,moderate_warming,geographic,Climate Shift,Repair50,Repair75,True,4.411078103097512e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2024,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair75,True,2.3031334552658976e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2024,severe_warming,geographic,Climate Shift,StaticDirect,Repair75,True,6.341430255518503e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2025,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,7.105901277366629e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2025,compound_shift,geographic,Climate Shift,Conservative25,Repair75,True,0.000141811850003013,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_amarillo,amarillo,2025,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_amarillo,amarillo,2025,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.004242438023701167,30,0.004242438023701167,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,drought,geographic,Climate Shift,Repair50,Repair50,False,0.000599999779356303,0.001,KNN,Climate,0.00020937502762952143,30,0.00020937502762952143,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,extreme_heatwave,geographic,Climate Shift,Repair50,Repair50,False,0.0008465675209841474,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,historical,geographic,Historical,Repair50,Repair50,False,0.0005743480792093989,0.001,KNN,Climate,0.0014620138528604887,30,0.0014620138528604887,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,moderate_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0009726334972976554,0.001,KNN,Climate,0.001140861316946129,40,0.001140861316946129,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair50,False,0.0005742808341206137,0.001,KNN,Climate,0.0018973675475084661,30,0.0018973675475084661,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair50,False,0.0005616335682608518,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2022,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0007557342670226755,0.001,KNN,Climate,0.01534087181166266,30,0.01534087181166266,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0007584527919846098,0.001,KNN,Climate,0.0052532324686636045,30,0.0052532324686636045,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,drought,geographic,Climate Shift,Repair50,Repair50,False,0.0006783671777048807,0.001,KNN,Climate,0.00020361240142174886,30,0.00020361240142174886,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,extreme_heatwave,geographic,Climate Shift,Repair50,Repair50,False,0.0008507821914866506,0.001,KNN,Climate,0.010043556645941587,40,0.010043556645941587,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,historical,geographic,Historical,Repair50,Repair50,False,0.0006763501403913732,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,moderate_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0008144780429988714,0.001,KNN,Climate,0.0018069973019111396,30,0.0018069973019111396,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair50,False,0.0006711599070199059,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair50,False,0.0006872637720500953,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2023,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0007366893908490476,0.001,KNN,Climate,0.004959370494853177,30,0.004959370494853177,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.001471496143705453,30,0.001471496143705453,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,8.232759176474624e-05,0.001,KNN,Climate,0.011383526736999494,30,0.011383526736999494,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,drought,geographic,Climate Shift,Repair50,Repair50,False,0.0005739957431281353,0.001,KNN,Climate,0.004882980715040897,40,0.004882980715040897,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,extreme_heatwave,geographic,Climate Shift,Repair50,Repair50,False,0.0008062639426785489,0.001,KNN,Climate,0.0023611432754067074,30,0.0023611432754067074,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,historical,geographic,Historical,Repair50,Repair50,False,0.000567373072307282,0.001,KNN,Climate,0.006530038639429692,40,0.006530038639429692,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,moderate_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.002036080213181357,30,0.002036080213181357,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair50,False,0.0005669681711237627,0.001,KNN,Climate,0.006551811708175426,40,0.006551811708175426,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair50,False,0.0005555720361905117,0.001,KNN,Climate,0.004732178710466384,40,0.004732178710466384,40,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2024,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.001,KNN,Climate,0.01165281145042496,30,0.01165281145042496,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.00013764170528223125,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0005040529172440531,0.001,KNN,Climate,0.0031156842791854045,30,0.0031156842791854045,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,drought,geographic,Climate Shift,Repair50,Repair50,False,0.0005730691391159186,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,extreme_heatwave,geographic,Climate Shift,Repair50,Repair50,False,0.0008372805439821639,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,historical,geographic,Historical,Repair50,Repair50,False,0.0005695225250520015,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,moderate_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0002731172124438928,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair50,False,0.0005695225250520015,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair50,False,0.0005976560258397388,0.001,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_bakersfield,bakersfield,2025,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0007963420418755668,0.001,KNN,Climate,0.0027008488929188834,30,0.0027008488929188834,30,0.0,False,False,False,False
+geographic_california,california,2016,compound_extreme,geographic,Climate Shift,Conservative50,Direct,True,0.007563371174713796,0.001,Ridge,Full,0.0,30,0.0006753331537061591,40,-0.0006753331537061591,False,True,True,False
+geographic_california,california,2016,compound_shift,geographic,Climate Shift,Conservative50,Direct,True,0.005555770298839429,0.001,Ridge,Full,0.01996435247822914,40,0.01996435247822914,40,0.0,False,False,False,True
+geographic_california,california,2016,drought,geographic,Climate Shift,Conservative50,Direct,True,0.0061069653506013975,0.001,Ridge,Full,0.0,30,0.00504919705869411,40,-0.00504919705869411,False,True,True,False
+geographic_california,california,2016,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.006137925404783168,0.001,Ridge,Full,0.0,30,0.010086476780783449,40,-0.010086476780783449,False,True,True,False
+geographic_california,california,2016,historical,geographic,Historical,Conservative25,Direct,True,0.005701483001784944,0.001,Ridge,Full,0.0,30,0.006121455118269115,40,-0.006121455118269115,False,True,True,False
+geographic_california,california,2016,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.005046213490982795,0.001,Ridge,Full,0.00448736127233329,40,0.00448736127233329,40,0.0,False,False,False,True
+geographic_california,california,2016,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.005701483001784944,0.001,Ridge,Full,0.0,30,0.006121455118269115,40,-0.006121455118269115,False,True,True,False
+geographic_california,california,2016,rainfall_redistribution,geographic,Climate Shift,Conservative50,Direct,True,0.006688024955210001,0.001,Ridge,Full,0.0,30,0.005709077593982315,40,-0.005709077593982315,False,True,True,False
+geographic_california,california,2016,severe_warming,geographic,Climate Shift,Conservative50,Direct,True,0.005258592688505526,0.001,Ridge,Full,0.020098494524254384,40,0.020098494524254384,40,0.0,False,False,False,True
+geographic_california,california,2017,compound_extreme,geographic,Climate Shift,Conservative50,Direct,True,0.0014353077539454953,0.001,Ridge,Full,0.011499272767985125,40,0.011499272767985125,40,0.0,False,False,False,True
+geographic_california,california,2017,compound_shift,geographic,Climate Shift,Conservative50,Direct,True,0.004011065916637078,0.001,Ridge,Full,0.006584461027886679,40,0.006584461027886679,40,0.0,False,False,False,True
+geographic_california,california,2017,drought,geographic,Climate Shift,Conservative25,Direct,True,0.0012019383561269522,0.001,Ridge,Full,0.006693685455715803,30,0.0,40,0.006693685455715803,True,False,True,False
+geographic_california,california,2017,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.0024997148540546656,0.001,Ridge,Full,0.0,30,0.007690175523961562,40,-0.007690175523961562,False,True,True,False
+geographic_california,california,2017,historical,geographic,Historical,Conservative25,Direct,True,0.0012860406133280969,0.001,Ridge,Full,0.0034660074066006352,30,0.0,40,0.0034660074066006352,True,False,True,False
+geographic_california,california,2017,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.0018165030106674174,0.001,Ridge,Full,0.0,30,0.009624430302851983,40,-0.009624430302851983,False,True,True,False
+geographic_california,california,2017,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.001285384614876829,0.001,Ridge,Full,0.0034881427913018292,30,0.0,40,0.0034881427913018292,True,False,True,False
+geographic_california,california,2017,rainfall_redistribution,geographic,Climate Shift,Conservative25,Direct,True,0.0012991960123081266,0.001,Ridge,Full,0.0059162661290782514,30,0.0,40,0.0059162661290782514,True,False,True,False
+geographic_california,california,2017,severe_warming,geographic,Climate Shift,Conservative50,Direct,True,0.004423356216005255,0.001,Ridge,Full,0.007366480385503027,40,0.007366480385503027,40,0.0,False,False,False,True
+geographic_california,california,2018,compound_extreme,geographic,Climate Shift,Conservative25,Direct,True,0.006368146264844331,0.001,Ridge,Full,0.0,30,0.008479145219909445,40,-0.008479145219909445,False,True,True,False
+geographic_california,california,2018,compound_shift,geographic,Climate Shift,Conservative50,Direct,True,0.007429429100306431,0.001,Ridge,Full,0.0,30,0.013352199850755475,40,-0.013352199850755475,False,True,True,False
+geographic_california,california,2018,drought,geographic,Climate Shift,Conservative25,Direct,True,0.00549881460106749,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2018,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.004850818186388323,0.001,Ridge,Full,0.0,30,0.005575877806755392,40,-0.005575877806755392,False,True,True,False
+geographic_california,california,2018,historical,geographic,Historical,Conservative25,Direct,True,0.005337878041569647,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2018,moderate_warming,geographic,Climate Shift,StaticRepair,Direct,True,0.004293675656784459,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2018,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.005353855365637677,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2018,rainfall_redistribution,geographic,Climate Shift,Conservative25,Direct,True,0.004699015641622435,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2018,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.007245817840527162,0.001,Ridge,Full,0.0,30,0.013371372738083254,40,-0.013371372738083254,False,True,True,False
+geographic_california,california,2019,compound_extreme,geographic,Climate Shift,Conservative50,Direct,True,0.005526721330634516,0.001,Ridge,Full,0.0,30,0.020799764359470174,40,-0.020799764359470174,False,True,True,False
+geographic_california,california,2019,compound_shift,geographic,Climate Shift,Conservative50,Direct,True,0.007611915969991732,0.001,Ridge,Full,0.0,30,0.014708855159927037,40,-0.014708855159927037,False,True,True,False
+geographic_california,california,2019,drought,geographic,Climate Shift,StaticDirect,Direct,True,0.0061437950116605975,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2019,extreme_heatwave,geographic,Climate Shift,Conservative50,Direct,True,0.003927468786831274,0.001,Ridge,Full,0.0,30,0.018941131637096764,40,-0.018941131637096764,False,True,True,False
+geographic_california,california,2019,historical,geographic,Historical,StaticDirect,Direct,True,0.0064404869804316174,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2019,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.005510066654049675,0.001,Ridge,Full,0.0,30,0.0164641432727185,40,-0.0164641432727185,False,True,True,False
+geographic_california,california,2019,prolonged_dry_spell,geographic,Climate Shift,StaticDirect,Direct,True,0.006428111283293421,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2019,rainfall_redistribution,geographic,Climate Shift,StaticRepair,Direct,True,0.006939086496891386,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2019,severe_warming,geographic,Climate Shift,Conservative50,Direct,True,0.007212837118535152,0.001,Ridge,Full,0.0,30,0.021347819130403956,40,-0.021347819130403956,False,True,True,False
+geographic_california,california,2020,compound_extreme,geographic,Climate Shift,Conservative50,Direct,True,0.0028087187102639,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2020,compound_shift,geographic,Climate Shift,Conservative50,Direct,True,0.001929116175288863,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2020,drought,geographic,Climate Shift,Direct,Direct,False,0.00032175632380498855,0.001,Ridge,Full,0.0026704989650508937,30,0.0026704989650508937,30,0.0,False,False,False,False
+geographic_california,california,2020,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_california,california,2020,historical,geographic,Historical,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_california,california,2020,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0017745430456577171,40,0.0017745430456577171,40,0.0,False,False,False,False
+geographic_california,california,2020,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_california,california,2020,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_california,california,2020,severe_warming,geographic,Climate Shift,Conservative50,Direct,True,0.00130087759730339,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2021,compound_extreme,geographic,Climate Shift,Conservative25,Direct,True,0.007476850021578076,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2021,compound_shift,geographic,Climate Shift,Conservative25,Direct,True,0.007591856912872334,0.001,Ridge,Full,0.008258290747715835,40,0.008258290747715835,40,0.0,False,False,False,True
+geographic_california,california,2021,drought,geographic,Climate Shift,StaticRepair,Direct,True,0.0036013949077276126,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2021,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.002670436305577222,0.001,Ridge,Full,0.0,30,0.0003335204642460621,40,-0.0003335204642460621,False,True,True,False
+geographic_california,california,2021,historical,geographic,Historical,StaticRepair,Direct,True,0.0035977668539913217,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2021,moderate_warming,geographic,Climate Shift,Conservative25,Direct,True,0.005580054453315241,0.001,Ridge,Full,0.005574643697246251,40,0.005574643697246251,40,0.0,False,False,False,True
+geographic_california,california,2021,prolonged_dry_spell,geographic,Climate Shift,StaticRepair,Direct,True,0.0038392729932493807,0.001,Ridge,Full,0.0,40,0.0,40,0.0,False,False,False,True
+geographic_california,california,2021,rainfall_redistribution,geographic,Climate Shift,Conservative25,Direct,True,0.0022080273686106433,0.001,Ridge,Full,0.0052024016280396435,30,0.0,40,0.0052024016280396435,True,False,True,False
+geographic_california,california,2021,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.007578686634092646,0.001,Ridge,Full,0.008281190143868578,40,0.008281190143868578,40,0.0,False,False,False,True
+geographic_california,california,2022,compound_extreme,geographic,Climate Shift,StaticDirect,Direct,True,0.004523452331518363,0.001,Ridge,Full,0.011749955627359088,40,0.011749955627359088,40,0.0,False,False,False,True
+geographic_california,california,2022,compound_shift,geographic,Climate Shift,Conservative25,Direct,True,0.004782776122623099,0.001,Ridge,Full,0.01147358039984231,40,0.01147358039984231,40,0.0,False,False,False,True
+geographic_california,california,2022,drought,geographic,Climate Shift,Conservative25,Direct,True,0.001296512835807089,0.001,Ridge,Full,0.0006950698331318339,30,0.0,40,0.0006950698331318339,True,False,True,False
+geographic_california,california,2022,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.003985755436428269,0.001,Ridge,Full,0.0008834869826805924,30,0.0,40,0.0008834869826805924,True,False,True,False
+geographic_california,california,2022,historical,geographic,Historical,Conservative25,Direct,True,0.0030760231811204613,0.001,Ridge,Full,0.0024674746639370415,30,0.0,40,0.0024674746639370415,True,False,True,False
+geographic_california,california,2022,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.0016544154547067768,0.001,Ridge,Full,0.006235913638061197,40,0.006235913638061197,40,0.0,False,False,False,True
+geographic_california,california,2022,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.003087807027721336,0.001,Ridge,Full,0.002584284454273056,30,0.0,40,0.002584284454273056,True,False,True,False
+geographic_california,california,2022,rainfall_redistribution,geographic,Climate Shift,Conservative50,Direct,True,0.004546083738568893,0.001,Ridge,Full,0.0006173557388038375,30,0.0,40,0.0006173557388038375,True,False,True,False
+geographic_california,california,2022,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.0062704061728432944,0.001,Ridge,Full,0.010924863979564547,40,0.010924863979564547,40,0.0,False,False,False,True
+geographic_california,california,2023,compound_extreme,geographic,Climate Shift,Conservative25,Direct,True,0.004672512678189453,0.001,Ridge,Full,0.0,30,0.0028224053000676097,40,-0.0028224053000676097,False,True,True,False
+geographic_california,california,2023,compound_shift,geographic,Climate Shift,Conservative25,Direct,True,0.004943115252426273,0.001,Ridge,Full,0.0,30,0.005530076037183251,40,-0.005530076037183251,False,True,True,False
+geographic_california,california,2023,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_california,california,2023,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.0024374334371070182,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2023,historical,geographic,Historical,Direct,Direct,False,0.0,0.001,Ridge,Full,0.005534164032553024,30,0.005534164032553024,30,0.0,False,False,False,False
+geographic_california,california,2023,moderate_warming,geographic,Climate Shift,Conservative25,Direct,True,0.0022067047634162884,0.001,Ridge,Full,0.0,30,0.006211546106845045,40,-0.006211546106845045,False,True,True,False
+geographic_california,california,2023,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.001,Ridge,Full,0.0055617470120402634,30,0.0055617470120402634,30,0.0,False,False,False,False
+geographic_california,california,2023,rainfall_redistribution,geographic,Climate Shift,Repair50,Direct,True,0.0012574806428159203,0.001,Ridge,Full,0.007214847191877594,30,0.007214847191877594,30,0.0,False,False,False,True
+geographic_california,california,2023,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.004308756409040824,0.001,Ridge,Full,0.0,30,0.003398751349514617,40,-0.003398751349514617,False,True,True,False
+geographic_california,california,2024,compound_extreme,geographic,Climate Shift,Conservative25,Direct,True,0.007179212574503884,0.001,Ridge,Full,0.010031188598943086,40,0.010031188598943086,40,0.0,False,False,False,True
+geographic_california,california,2024,compound_shift,geographic,Climate Shift,Conservative25,Direct,True,0.005627756385056058,0.001,Ridge,Full,0.012907377242180107,40,0.012907377242180107,40,0.0,False,False,False,True
+geographic_california,california,2024,drought,geographic,Climate Shift,Conservative25,Direct,True,0.0029030483315807174,0.001,Ridge,Full,0.011438581741081033,30,0.0,40,0.011438581741081033,True,False,True,False
+geographic_california,california,2024,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.0027696591551566916,0.001,Ridge,Full,0.0,30,0.005064763947585371,40,-0.005064763947585371,False,True,True,False
+geographic_california,california,2024,historical,geographic,Historical,Conservative25,Direct,True,0.0026145972712195388,0.001,Ridge,Full,0.008700830691019679,30,0.0,40,0.008700830691019679,True,False,True,False
+geographic_california,california,2024,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.004077470662285636,0.001,Ridge,Full,0.0060810677352294285,40,0.0060810677352294285,40,0.0,False,False,False,True
+geographic_california,california,2024,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.0026316748798167803,0.001,Ridge,Full,0.008858668694922911,30,0.0,40,0.008858668694922911,True,False,True,False
+geographic_california,california,2024,rainfall_redistribution,geographic,Climate Shift,Conservative25,Direct,True,0.002483441902754913,0.001,Ridge,Full,0.0,30,0.0007808980787100683,40,-0.0007808980787100683,False,True,True,False
+geographic_california,california,2024,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.0059156860949158,0.001,Ridge,Full,0.013578718066435458,40,0.013578718066435458,40,0.0,False,False,False,True
+geographic_california,california,2025,compound_extreme,geographic,Climate Shift,Conservative50,Direct,True,0.004914760040730049,0.001,Ridge,Full,0.00018095625968406193,40,0.00018095625968406193,40,0.0,False,False,False,True
+geographic_california,california,2025,compound_shift,geographic,Climate Shift,Conservative25,Direct,True,0.00408382396583672,0.001,Ridge,Full,0.000730210370925799,40,0.000730210370925799,40,0.0,False,False,False,True
+geographic_california,california,2025,drought,geographic,Climate Shift,Conservative25,Direct,True,0.0019969056208229926,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2025,extreme_heatwave,geographic,Climate Shift,Conservative25,Direct,True,0.0024562062470899547,0.001,Ridge,Full,0.0,30,0.004263778391777828,40,-0.004263778391777828,False,True,True,False
+geographic_california,california,2025,historical,geographic,Historical,Conservative25,Direct,True,0.0027149157733438833,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2025,moderate_warming,geographic,Climate Shift,Conservative50,Direct,True,0.004124298171797459,0.001,Ridge,Full,0.003173747986355391,40,0.003173747986355391,40,0.0,False,False,False,True
+geographic_california,california,2025,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Direct,True,0.0027149157733438833,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2025,rainfall_redistribution,geographic,Climate Shift,Conservative25,Direct,True,0.001596072018828429,0.001,Ridge,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_california,california,2025,severe_warming,geographic,Climate Shift,Conservative25,Direct,True,0.004794826349977494,0.001,Ridge,Full,0.0010226110781833553,40,0.0010226110781833553,40,0.0,False,False,False,True
+geographic_kearney,kearney,2022,compound_extreme,geographic,Climate Shift,Static,Repair75,True,2.6238217138321038e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,compound_shift,geographic,Climate Shift,Conservative25,Repair75,True,3.4763873932960334e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,drought,geographic,Climate Shift,Static,Repair75,True,8.979209951098495e-06,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,extreme_heatwave,geographic,Climate Shift,Static,Repair75,True,4.190544250579336e-06,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2022,moderate_warming,geographic,Climate Shift,Conservative25,Repair75,True,2.5526865852446923e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Repair75,True,2.346864011002858e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2022,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2022,severe_warming,geographic,Climate Shift,Conservative25,Repair75,True,3.252572746208557e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2023,compound_extreme,geographic,Climate Shift,StaticRepair,Repair75,True,1.562419861376367e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2023,compound_shift,geographic,Climate Shift,Static,Repair75,True,3.4455681535742956e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2023,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2023,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,10,0.0,10,0.0,False,False,False,False
+geographic_kearney,kearney,2023,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,0,0.0,0,0.0,False,False,False,False
+geographic_kearney,kearney,2023,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.01037586458617501,30,0.01037586458617501,30,0.0,False,False,False,False
+geographic_kearney,kearney,2023,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2023,rainfall_redistribution,geographic,Climate Shift,Static,Repair75,True,1.8371025570397027e-05,0.0,RandomForest,Compact,0.021316456711520715,30,0.021316456711520715,30,0.0,False,False,False,True
+geographic_kearney,kearney,2023,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.005508618582220848,30,0.005508618582220848,30,0.0,False,False,False,False
+geographic_kearney,kearney,2024,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,5.759977812104587e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2024,compound_shift,geographic,Climate Shift,Static,Repair75,True,4.337486176957941e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2024,drought,geographic,Climate Shift,Repair25,Repair75,True,4.676306930628056e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2024,extreme_heatwave,geographic,Climate Shift,Static,Repair75,True,2.2043849057656884e-05,0.0,RandomForest,Compact,0.004273147676412403,30,0.004273147676412403,30,0.0,False,False,False,True
+geographic_kearney,kearney,2024,historical,geographic,Historical,Direct,Repair75,True,2.736935984214324e-06,0.0,RandomForest,Compact,0.0,20,0.010594935222735358,30,-0.010594935222735358,False,True,True,False
+geographic_kearney,kearney,2024,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.005762750059504218,30,0.005762750059504218,30,0.0,False,False,False,False
+geographic_kearney,kearney,2024,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2024,rainfall_redistribution,geographic,Climate Shift,Repair25,Repair75,True,0.0001930585448714024,0.0,RandomForest,Compact,0.0,20,0.014471952656356701,30,-0.014471952656356701,False,True,True,False
+geographic_kearney,kearney,2024,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2025,compound_extreme,geographic,Climate Shift,Direct,Repair75,True,2.4446655918210387e-05,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_kearney,kearney,2025,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0033979321445394284,30,0.0033979321445394284,30,0.0,False,False,False,False
+geographic_kearney,kearney,2025,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,0,0.0,0,0.0,False,False,False,False
+geographic_kearney,kearney,2025,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,10,0.0,10,0.0,False,False,False,False
+geographic_kearney,kearney,2025,historical,geographic,Historical,Direct,Repair75,True,7.650542085973436e-05,0.0,RandomForest,Compact,0.0,20,0.0,30,0.0,False,False,True,True
+geographic_kearney,kearney,2025,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_kearney,kearney,2025,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,0,0.0,0,0.0,False,False,False,False
+geographic_kearney,kearney,2025,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,20,0.0,20,0.0,False,False,False,False
+geographic_kearney,kearney,2025,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Compact,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_modesto,modesto,2022,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,0.001517193763630062,0.0,KNN,Climate,0.00044605868006897254,30,0.00044605868006897254,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,compound_shift,geographic,Climate Shift,Direct,Repair75,True,0.00130766304495791,0.0,KNN,Climate,0.0034067259022413365,30,0.0034067259022413365,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,drought,geographic,Climate Shift,Direct,Repair75,True,0.0023754851203440725,0.0,KNN,Climate,0.0007423850465807513,30,0.0007423850465807513,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,extreme_heatwave,geographic,Climate Shift,Direct,Repair75,True,0.0017348526045962722,0.0,KNN,Climate,4.724924354104765e-05,30,4.724924354104765e-05,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,historical,geographic,Historical,Direct,Repair75,True,0.0023574757965691535,0.0,KNN,Climate,0.00048108509963651347,30,0.00048108509963651347,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.0030357213573622976,40,0.0030357213573622976,40,0.0,False,False,False,False
+geographic_modesto,modesto,2022,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair75,True,0.002358432763777392,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,rainfall_redistribution,geographic,Climate Shift,Direct,Repair75,True,0.002395141739775813,0.0,KNN,Climate,0.0005585177850988554,30,0.0005585177850988554,30,0.0,False,False,False,True
+geographic_modesto,modesto,2022,severe_warming,geographic,Climate Shift,Conservative25,Repair75,True,0.0016783290018616156,0.0,KNN,Climate,0.005469544849968533,30,0.005469544849968533,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_modesto,modesto,2023,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.004610503480188988,40,0.004610503480188988,40,0.0,False,False,False,False
+geographic_modesto,modesto,2023,drought,geographic,Climate Shift,Direct,Repair75,True,0.0016914716845415163,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,extreme_heatwave,geographic,Climate Shift,Direct,Repair75,True,0.001625664874819787,0.0,KNN,Climate,0.0065457160248464374,40,0.0,30,0.0065457160248464374,True,False,True,False
+geographic_modesto,modesto,2023,historical,geographic,Historical,Direct,Repair75,True,0.0016982458296522316,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,moderate_warming,geographic,Climate Shift,Direct,Repair75,True,0.0007110805430732472,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair75,True,0.0016983098455983013,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,rainfall_redistribution,geographic,Climate Shift,Direct,Repair75,True,0.0017014776125965627,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2023,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.010317825901817512,40,0.010317825901817512,40,0.0,False,False,False,False
+geographic_modesto,modesto,2024,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.003934945262386025,30,0.003934945262386025,30,0.0,False,False,False,False
+geographic_modesto,modesto,2024,compound_shift,geographic,Climate Shift,Conservative25,Repair75,True,0.0010099746178750648,0.0,KNN,Climate,0.004563350894726814,30,0.004563350894726814,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,drought,geographic,Climate Shift,Direct,Repair75,True,0.0021205748503160134,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,extreme_heatwave,geographic,Climate Shift,Direct,Repair75,True,0.0016495626267725894,0.0,KNN,Climate,0.006383799443298588,30,0.006383799443298588,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,historical,geographic,Historical,Direct,Repair75,True,0.0020845497564768952,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,moderate_warming,geographic,Climate Shift,Conservative25,Repair75,True,0.0009322234191182816,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair75,True,0.0020847430675483398,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,rainfall_redistribution,geographic,Climate Shift,Direct,Repair75,True,0.0029618925419735106,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2024,severe_warming,geographic,Climate Shift,Conservative25,Repair75,True,0.0008622638649037509,0.0,KNN,Climate,0.0027817228292910112,30,0.0027817228292910112,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,compound_extreme,geographic,Climate Shift,Direct,Repair75,True,0.0008484536952522283,0.0,KNN,Climate,0.0004176833597658858,30,0.0004176833597658858,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,compound_shift,geographic,Climate Shift,Conservative25,Repair75,True,0.0009374836308311829,0.0,KNN,Climate,0.0,40,0.0013527484896658226,30,-0.0013527484896658226,False,True,True,False
+geographic_modesto,modesto,2025,drought,geographic,Climate Shift,Direct,Repair75,True,0.0019055484403450271,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,extreme_heatwave,geographic,Climate Shift,Direct,Repair75,True,0.0017932968436106453,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,historical,geographic,Historical,Direct,Repair75,True,0.0015171040396095876,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.0,40,0.0,40,0.0,False,False,False,False
+geographic_modesto,modesto,2025,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair75,True,0.0015171771295721492,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,rainfall_redistribution,geographic,Climate Shift,Direct,Repair75,True,0.0015049069980768597,0.0,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_modesto,modesto,2025,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,KNN,Climate,0.0,40,0.0,40,0.0,False,False,False,False
+geographic_nebraska,nebraska,2016,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2016,compound_shift,geographic,Climate Shift,Direct,Repair50,True,0.0002769670190725537,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,drought,geographic,Climate Shift,Repair,Repair50,True,0.0004571337444870939,0.0,KNN,Full,0.0008928003660353401,30,0.0008928003660353401,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,extreme_heatwave,geographic,Climate Shift,Direct,Repair50,True,0.000240060142700653,0.0,KNN,Full,0.008662683565650475,30,0.008662683565650475,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,historical,geographic,Historical,Repair,Repair50,True,0.00047804010340808233,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,moderate_warming,geographic,Climate Shift,Direct,Repair50,True,0.0002901859982157955,0.0,KNN,Full,0.0008705245043396648,30,0.0008705245043396648,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair50,True,0.00026991369023951755,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,rainfall_redistribution,geographic,Climate Shift,Repair,Repair50,True,0.0005488213311601496,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2016,severe_warming,geographic,Climate Shift,Direct,Repair50,True,0.00027101658180519344,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,compound_extreme,geographic,Climate Shift,Repair,Repair50,True,0.0003145304037726266,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,compound_shift,geographic,Climate Shift,Direct,Repair50,True,0.0002741943274984294,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,drought,geographic,Climate Shift,Repair,Repair50,True,0.0006402097974739093,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,extreme_heatwave,geographic,Climate Shift,Direct,Repair50,True,0.00023821362205489905,0.0,KNN,Full,0.00134899672387645,30,0.00134899672387645,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,historical,geographic,Historical,Repair,Repair50,True,0.0004774963559187003,0.0,KNN,Full,0.010783070034646403,30,0.010783070034646403,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,moderate_warming,geographic,Climate Shift,Direct,Repair50,True,0.0002494460061026433,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair50,True,0.0005597869757616885,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,rainfall_redistribution,geographic,Climate Shift,Repair,Repair50,True,0.0005660855311093236,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2017,severe_warming,geographic,Climate Shift,Direct,Repair50,True,0.00025931663916175596,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2018,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0032949097099536084,0,0.0032949097099536084,0,0.0,False,False,False,False
+geographic_nebraska,nebraska,2018,drought,geographic,Climate Shift,Repair75,Repair50,True,0.000487393470784225,0.0,KNN,Full,0.0,0,0.0,30,0.0,False,False,True,True
+geographic_nebraska,nebraska,2018,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.00039413911029288957,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,historical,geographic,Historical,Repair,Repair50,True,0.0006021316962845696,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,moderate_warming,geographic,Climate Shift,Repair75,Repair50,True,0.0005060840525109159,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair50,True,0.0005080255142213888,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair50,True,0.0004842181059076698,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2018,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2019,compound_extreme,geographic,Climate Shift,Repair,Repair50,True,0.0005097160067688115,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,compound_shift,geographic,Climate Shift,Repair,Repair50,True,0.00046825678776464324,0.0,KNN,Full,0.0,30,0.0,10,0.0,False,False,True,True
+geographic_nebraska,nebraska,2019,drought,geographic,Climate Shift,Repair,Repair50,True,0.0006288285077826806,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,extreme_heatwave,geographic,Climate Shift,Repair,Repair50,True,0.0006414646501808874,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,historical,geographic,Historical,Repair,Repair50,True,0.0006170109117966502,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,moderate_warming,geographic,Climate Shift,Repair,Repair50,True,0.0006461683522168743,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair50,True,0.0006113929898339423,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,rainfall_redistribution,geographic,Climate Shift,Repair,Repair50,True,0.0006385819232098135,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2019,severe_warming,geographic,Climate Shift,Repair,Repair50,True,0.0004128335500316661,0.0,KNN,Full,0.0,40,0.0,10,0.0,False,False,True,True
+geographic_nebraska,nebraska,2020,compound_extreme,geographic,Climate Shift,Direct,Repair50,True,7.21820025039124e-05,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0017908810858532354,30,0.0017908810858532354,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2020,drought,geographic,Climate Shift,Repair75,Repair50,True,0.00021608693599324547,0.0,KNN,Full,0.01062815340692691,30,0.01062815340692691,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.0005155484766309264,0.0,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,historical,geographic,Historical,Repair75,Repair50,True,0.00049113295841419,0.0,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,moderate_warming,geographic,Climate Shift,Repair75,Repair50,True,0.0006196585844043237,0.0,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair50,True,0.0002148335076015155,0.0,KNN,Full,0.004578018926018168,30,0.004578018926018168,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair50,True,0.0005988696777852074,0.0,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+geographic_nebraska,nebraska,2020,severe_warming,geographic,Climate Shift,Direct,Repair50,True,0.0002454970484445302,0.0,KNN,Full,0.0,30,0.0,0,0.0,False,False,True,True
+geographic_nebraska,nebraska,2021,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2021,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2021,drought,geographic,Climate Shift,Repair75,Repair50,True,0.0005120213140497386,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.000634309488565061,0.0,KNN,Full,0.008127463580841376,30,0.008127463580841376,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,historical,geographic,Historical,Repair75,Repair50,True,0.0005722891089713492,0.0,KNN,Full,0.011995043445514275,30,0.011995043445514275,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,moderate_warming,geographic,Climate Shift,Repair,Repair50,True,0.000525107168593446,0.0,KNN,Full,0.010485085044616649,30,0.010485085044616649,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair50,True,0.00063967742307206,0.0,KNN,Full,0.00028813270195604535,30,0.00028813270195604535,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,rainfall_redistribution,geographic,Climate Shift,Repair,Repair50,True,0.0007149786608376453,0.0,KNN,Full,0.007636962002206316,30,0.007636962002206316,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2021,severe_warming,geographic,Climate Shift,Direct,Repair50,True,0.0002483113346761741,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2022,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.01810094006478702,40,0.01810094006478702,40,0.0,False,False,False,False
+geographic_nebraska,nebraska,2022,drought,geographic,Climate Shift,Repair75,Repair50,True,0.00018664234605333973,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.00035182622089945364,0.0,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,historical,geographic,Historical,Repair75,Repair50,True,0.0003310302980827052,0.0,KNN,Full,0.0065570679337634274,30,0.0,0,0.0065570679337634274,True,False,True,False
+geographic_nebraska,nebraska,2022,moderate_warming,geographic,Climate Shift,Repair75,Repair50,True,0.0002720265103228832,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,prolonged_dry_spell,geographic,Climate Shift,Direct,Repair50,True,0.0002972800456944771,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair50,True,0.00030710585130093167,0.0,KNN,Full,0.0,10,0.0,10,0.0,False,False,False,True
+geographic_nebraska,nebraska,2022,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2023,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2023,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2023,drought,geographic,Climate Shift,Repair75,Repair50,True,7.733402423099511e-05,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2023,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.0004513527163998482,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2023,historical,geographic,Historical,Repair75,Repair50,True,0.0006484905990818703,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2023,moderate_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2023,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair50,True,0.00017013881379881676,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2023,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair50,True,0.0006317196109904704,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2023,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2024,compound_extreme,geographic,Climate Shift,Direct,Repair50,True,0.0003328181515951088,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2024,drought,geographic,Climate Shift,Repair,Repair50,True,0.000660147283617982,0.0,KNN,Full,0.00958103568604396,30,0.00958103568604396,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,extreme_heatwave,geographic,Climate Shift,Repair75,Repair50,True,0.0003850310183997447,0.0,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,historical,geographic,Historical,Repair,Repair50,True,0.0007202886766475036,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,moderate_warming,geographic,Climate Shift,Direct,Repair50,True,0.00026597156284949384,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair50,True,0.0006344536789855265,0.0,KNN,Full,0.005912830764325805,30,0.005912830764325805,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair50,True,0.0005227833874116151,0.0,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+geographic_nebraska,nebraska,2024,severe_warming,geographic,Climate Shift,Direct,Repair50,True,0.00026965255318320714,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,compound_extreme,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2025,compound_shift,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_nebraska,nebraska,2025,drought,geographic,Climate Shift,Repair75,Repair50,True,0.000567323529685671,0.0,KNN,Full,0.0,0,0.0,0,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,extreme_heatwave,geographic,Climate Shift,Repair,Repair50,True,0.0006189105335805227,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,historical,geographic,Historical,Repair,Repair50,True,0.0006196474709770047,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,moderate_warming,geographic,Climate Shift,Direct,Repair50,True,0.00024544163125721154,0.0,KNN,Full,0.0,40,0.0,30,0.0,False,False,True,True
+geographic_nebraska,nebraska,2025,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair50,True,0.000487745480971995,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,rainfall_redistribution,geographic,Climate Shift,Repair,Repair50,True,0.0007025636633770022,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_nebraska,nebraska,2025,severe_warming,geographic,Climate Shift,Repair50,Repair50,False,0.0,0.0,KNN,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,compound_extreme,geographic,Climate Shift,Direct,Repair75,True,0.0006189420237795941,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2022,compound_shift,geographic,Climate Shift,Direct,Repair75,True,0.0007882315280054383,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2022,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.001384761095788667,30,0.001384761095788667,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,9.80908639640417e-05,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.011270461525565878,30,0.011270461525565878,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2022,severe_warming,geographic,Climate Shift,Direct,Repair75,True,0.0007202349324401414,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2023,compound_extreme,geographic,Climate Shift,Direct,Repair75,True,0.0005018662403649929,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2023,compound_shift,geographic,Climate Shift,Direct,Repair75,True,0.00040813115784528616,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2023,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.00033114405950052106,30,0.00033114405950052106,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,0,0.0,0,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,0,0.0,0,0.0,False,False,False,False
+geographic_norfolk,norfolk,2023,severe_warming,geographic,Climate Shift,Direct,Repair75,True,0.00036604799508460455,0.00025,KNN,Climate,0.0009742214340517918,30,0.0009742214340517918,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2024,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2024,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0001519083916357868,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2024,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2024,extreme_heatwave,geographic,Climate Shift,Repair,Repair75,True,0.0002986033409289005,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2024,historical,geographic,Historical,Repair,Repair75,True,0.00029883884596443484,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2024,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2024,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair75,True,0.00033290520651070555,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_norfolk,norfolk,2024,rainfall_redistribution,geographic,Climate Shift,Repair,Repair75,True,0.00029223892426528736,0.00025,KNN,Climate,0.0,10,0.0,10,0.0,False,False,False,True
+geographic_norfolk,norfolk,2024,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.00012109420616536904,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,1.216270531478685e-05,0.00025,KNN,Climate,0.0,20,0.0,20,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.00010751358204168845,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,historical,geographic,Historical,Repair75,Repair75,False,0.00012167709513004408,0.00025,KNN,Climate,0.0,50,0.0,50,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.00021257459502926185,0.00025,KNN,Climate,0.0,10,0.0,10,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.00014302130811097858,0.00025,KNN,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_norfolk,norfolk,2025,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.00017027767850237335,0.00025,KNN,Climate,0.0,20,0.0,20,0.0,False,False,False,False
+geographic_plainview,plainview,2022,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2022,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,40,0.0,40,0.0,False,False,False,False
+geographic_plainview,plainview,2022,drought,geographic,Climate Shift,Conservative25,Repair75,True,1.2940780267379484e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2022,extreme_heatwave,geographic,Climate Shift,Conservative50,Repair75,True,5.535091241219833e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2022,historical,geographic,Historical,Conservative25,Repair75,True,3.12666500925892e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2022,moderate_warming,geographic,Climate Shift,Direct,Repair75,True,0.00024931464762070624,0.0,RandomForest,Full,0.0,40,0.001697828015174041,30,-0.001697828015174041,False,True,True,False
+geographic_plainview,plainview,2022,prolonged_dry_spell,geographic,Climate Shift,Conservative25,Repair75,True,8.661218297808951e-06,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2022,rainfall_redistribution,geographic,Climate Shift,Conservative25,Repair75,True,5.741146114330762e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2022,severe_warming,geographic,Climate Shift,StaticRepair,Repair75,True,9.533611671854857e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2023,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,prolonged_dry_spell,geographic,Climate Shift,Repair,Repair75,True,8.540827806878407e-06,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2023,rainfall_redistribution,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2023,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,compound_extreme,geographic,Climate Shift,Conservative25,Repair75,True,3.7210361286488334e-05,0.0,RandomForest,Full,0.005051390835512981,30,0.005051390835512981,30,0.0,False,False,False,True
+geographic_plainview,plainview,2024,compound_shift,geographic,Climate Shift,StaticRepair,Repair75,True,4.374652003331621e-05,0.0,RandomForest,Full,0.007435728607908643,30,0.007435728607908643,30,0.0,False,False,False,True
+geographic_plainview,plainview,2024,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,extreme_heatwave,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,prolonged_dry_spell,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2024,rainfall_redistribution,geographic,Climate Shift,Direct,Repair75,True,0.00039962810926653177,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2024,severe_warming,geographic,Climate Shift,StaticRepair,Repair75,True,2.426523175405701e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2025,compound_extreme,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2025,compound_shift,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0005472407696954784,30,0.0005472407696954784,30,0.0,False,False,False,False
+geographic_plainview,plainview,2025,drought,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2025,extreme_heatwave,geographic,Climate Shift,Repair25,Repair75,True,5.455625132964621e-06,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2025,historical,geographic,Historical,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2025,moderate_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_plainview,plainview,2025,prolonged_dry_spell,geographic,Climate Shift,Repair50,Repair75,True,2.3875730411130258e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2025,rainfall_redistribution,geographic,Climate Shift,Repair50,Repair75,True,2.5879323576912363e-05,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,True
+geographic_plainview,plainview,2025,severe_warming,geographic,Climate Shift,Repair75,Repair75,False,0.0,0.0,RandomForest,Full,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.009883254936746133,30,0.009883254936746133,30,0.0,False,False,False,False
+geographic_texas,texas,2016,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2016,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.001998580881359624,30,0.001998580881359624,30,0.0,False,False,False,False
+geographic_texas,texas,2017,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.00230462506614304,30,0.00230462506614304,30,0.0,False,False,False,False
+geographic_texas,texas,2017,drought,geographic,Climate Shift,Direct,Direct,False,2.8918951871807785e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.006271968154931473,30,0.006271968154931473,30,0.0,False,False,False,False
+geographic_texas,texas,2017,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2017,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0029544381360665506,30,0.0029544381360665506,30,0.0,False,False,False,False
+geographic_texas,texas,2018,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.004795319399644393,30,0.004795319399644393,30,0.0,False,False,False,False
+geographic_texas,texas,2018,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.005246797214100707,30,0.005246797214100707,30,0.0,False,False,False,False
+geographic_texas,texas,2018,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.004304966617733719,30,0.004304966617733719,30,0.0,False,False,False,False
+geographic_texas,texas,2018,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2018,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2018,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.00431118572228506,30,0.00431118572228506,30,0.0,False,False,False,False
+geographic_texas,texas,2018,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2018,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2018,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0032446767092531026,30,0.0032446767092531026,30,0.0,False,False,False,False
+geographic_texas,texas,2019,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,drought,geographic,Climate Shift,Direct,Direct,False,7.569520203244419e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2019,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.00044134708343024354,30,0.00044134708343024354,30,0.0,False,False,False,False
+geographic_texas,texas,2020,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.009766540814341584,30,0.009766540814341584,30,0.0,False,False,False,False
+geographic_texas,texas,2020,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0002699544685256239,30,0.0002699544685256239,30,0.0,False,False,False,False
+geographic_texas,texas,2020,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2020,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0011725996565629115,30,0.0011725996565629115,30,0.0,False,False,False,False
+geographic_texas,texas,2021,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2021,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2021,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2021,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,4.2223825666470394e-05,0.00025,RandomForest,Climate,0.004180414739407445,30,0.004180414739407445,30,0.0,False,False,False,False
+geographic_texas,texas,2021,historical,geographic,Historical,Direct,Direct,False,2.9009632142262668e-05,0.00025,RandomForest,Climate,0.009380773996889635,30,0.009380773996889635,30,0.0,False,False,False,False
+geographic_texas,texas,2021,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.009277527143936593,30,0.009277527143936593,30,0.0,False,False,False,False
+geographic_texas,texas,2021,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,1.756079476070518e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2021,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,5.2172432257677854e-05,0.00025,RandomForest,Climate,0.008458373999685076,30,0.008458373999685076,30,0.0,False,False,False,False
+geographic_texas,texas,2021,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.005691971379962468,30,0.005691971379962468,30,0.0,False,False,False,False
+geographic_texas,texas,2022,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.012273413796154875,30,0.012273413796154875,30,0.0,False,False,False,False
+geographic_texas,texas,2022,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2022,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,historical,geographic,Historical,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,7.778146147896514e-05,30,7.778146147896514e-05,30,0.0,False,False,False,False
+geographic_texas,texas,2023,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.004788429392147853,30,0.004788429392147853,30,0.0,False,False,False,False
+geographic_texas,texas,2023,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,3.684462911426336e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2023,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2024,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.003709420517654438,30,0.003709420517654438,30,0.0,False,False,False,False
+geographic_texas,texas,2024,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.00834424770445752,30,0.00834424770445752,30,0.0,False,False,False,False
+geographic_texas,texas,2024,drought,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0024089675176897085,30,0.0024089675176897085,30,0.0,False,False,False,False
+geographic_texas,texas,2024,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2024,historical,geographic,Historical,Direct,Direct,False,3.8471140935371546e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2024,moderate_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2024,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,9.20780656631418e-07,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2024,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,1.6504975898319271e-06,0.00025,RandomForest,Climate,0.007800797241623192,30,0.007800797241623192,30,0.0,False,False,False,False
+geographic_texas,texas,2024,severe_warming,geographic,Climate Shift,Direct,Direct,False,5.86416937747641e-06,0.00025,RandomForest,Climate,0.005314336711226164,30,0.005314336711226164,30,0.0,False,False,False,False
+geographic_texas,texas,2025,compound_extreme,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.01088153407503556,30,0.01088153407503556,30,0.0,False,False,False,False
+geographic_texas,texas,2025,compound_shift,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.009680768616442736,30,0.009680768616442736,30,0.0,False,False,False,False
+geographic_texas,texas,2025,drought,geographic,Climate Shift,Direct,Direct,False,3.459569676959298e-05,0.00025,RandomForest,Climate,0.0016875555005680942,30,0.0016875555005680942,30,0.0,False,False,False,False
+geographic_texas,texas,2025,extreme_heatwave,geographic,Climate Shift,Direct,Direct,False,1.3051943623065788e-06,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2025,historical,geographic,Historical,Direct,Direct,False,0.000119668189562558,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2025,moderate_warming,geographic,Climate Shift,Direct,Direct,False,1.6155386501699796e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2025,prolonged_dry_spell,geographic,Climate Shift,Direct,Direct,False,0.00010143352034541493,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2025,rainfall_redistribution,geographic,Climate Shift,Direct,Direct,False,4.6527930896777506e-05,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False
+geographic_texas,texas,2025,severe_warming,geographic,Climate Shift,Direct,Direct,False,0.0,0.00025,RandomForest,Climate,0.0,30,0.0,30,0.0,False,False,False,False

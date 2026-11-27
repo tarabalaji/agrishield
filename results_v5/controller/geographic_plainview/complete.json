@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_plainview",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 450,
+  "Configurations": 11,
+  "DecisionEvaluations": 4950,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Repair75",
+  "BestFixedRegret": 0.0013299877710226512,
+  "OracleRegret": 0.0006807355677981708,
+  "RuntimeSeconds": 119.68597454205155
+}

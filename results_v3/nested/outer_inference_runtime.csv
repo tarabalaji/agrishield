@@ -1,0 +1,172 @@
+FoldID,Scheme,Method,Contexts,InferenceSeconds
+temporal_2016,temporal,Static,27,0.02578841696958989
+temporal_2016,temporal,Ungated Adaptive BCDR,27,0.11329441703855991
+temporal_2016,temporal,Standard Full Retraining,27,0.009213207988068461
+temporal_2016,temporal,Temporal Full Retraining,27,0.009790790965780616
+temporal_2016,temporal,Direct Utility RF,27,0.02468212496023625
+temporal_2016,temporal,Direct Utility HGB,27,0.01894787489436567
+temporal_2016,temporal,Direct Utility Ensemble,27,0.021383417071774602
+temporal_2016,temporal,Marginal-Only Ensemble,27,0.6143357079708949
+temporal_2016,temporal,Gated BCDR,27,0.20815891702659428
+temporal_2017,temporal,Static,27,0.009350833017379045
+temporal_2017,temporal,Ungated Adaptive BCDR,27,0.11117395805194974
+temporal_2017,temporal,Standard Full Retraining,27,0.009123708005063236
+temporal_2017,temporal,Temporal Full Retraining,27,0.010011040954850614
+temporal_2017,temporal,Direct Utility RF,27,0.013010625028982759
+temporal_2017,temporal,Direct Utility HGB,27,0.011770416982471943
+temporal_2017,temporal,Direct Utility Ensemble,27,0.02299374993890524
+temporal_2017,temporal,Marginal-Only Ensemble,27,0.6592007910367101
+temporal_2017,temporal,Gated BCDR,27,0.20527212496381253
+temporal_2018,temporal,Static,27,0.009307166910730302
+temporal_2018,temporal,Ungated Adaptive BCDR,27,0.1103457499993965
+temporal_2018,temporal,Standard Full Retraining,27,0.009331042063422501
+temporal_2018,temporal,Temporal Full Retraining,27,0.009833790943957865
+temporal_2018,temporal,Direct Utility RF,27,0.01424312498420477
+temporal_2018,temporal,Direct Utility HGB,27,0.00542570895049721
+temporal_2018,temporal,Direct Utility Ensemble,27,0.03364099992904812
+temporal_2018,temporal,Marginal-Only Ensemble,27,0.5793348329607397
+temporal_2018,temporal,Gated BCDR,27,0.19109837501309812
+temporal_2019,temporal,Static,27,0.009312790934927762
+temporal_2019,temporal,Ungated Adaptive BCDR,27,0.1161230419529602
+temporal_2019,temporal,Standard Full Retraining,27,0.009285749983973801
+temporal_2019,temporal,Temporal Full Retraining,27,0.009812041069380939
+temporal_2019,temporal,Direct Utility RF,27,0.014204167062416673
+temporal_2019,temporal,Direct Utility HGB,27,0.0060724999057129025
+temporal_2019,temporal,Direct Utility Ensemble,27,0.03501358302310109
+temporal_2019,temporal,Marginal-Only Ensemble,27,0.5995461250422522
+temporal_2019,temporal,Gated BCDR,27,0.3631743750302121
+temporal_2020,temporal,Static,27,0.010367333074100316
+temporal_2020,temporal,Ungated Adaptive BCDR,27,0.1259868749184534
+temporal_2020,temporal,Standard Full Retraining,27,0.009500207961536944
+temporal_2020,temporal,Temporal Full Retraining,27,0.010579250054433942
+temporal_2020,temporal,Direct Utility RF,27,0.025754750007763505
+temporal_2020,temporal,Direct Utility HGB,27,0.012404666980728507
+temporal_2020,temporal,Direct Utility Ensemble,27,0.03605049999896437
+temporal_2020,temporal,Marginal-Only Ensemble,27,0.691993625019677
+temporal_2020,temporal,Gated BCDR,27,0.27185529202688485
+temporal_2021,temporal,Static,27,0.01016166596673429
+temporal_2021,temporal,Ungated Adaptive BCDR,27,0.14625791704747826
+temporal_2021,temporal,Standard Full Retraining,27,0.01043108303565532
+temporal_2021,temporal,Temporal Full Retraining,27,0.01164158305618912
+temporal_2021,temporal,Direct Utility RF,27,0.050867291050963104
+temporal_2021,temporal,Direct Utility HGB,27,0.01996449998114258
+temporal_2021,temporal,Direct Utility Ensemble,27,0.037044167052954435
+temporal_2021,temporal,Marginal-Only Ensemble,27,0.7861666249809787
+temporal_2021,temporal,Gated BCDR,27,0.20245358301326632
+temporal_2022,temporal,Static,81,0.017234083032235503
+temporal_2022,temporal,Ungated Adaptive BCDR,81,0.33654462499544024
+temporal_2022,temporal,Standard Full Retraining,81,0.017852541990578175
+temporal_2022,temporal,Temporal Full Retraining,81,0.02011987497098744
+temporal_2022,temporal,Direct Utility RF,81,0.014182749902829528
+temporal_2022,temporal,Direct Utility HGB,81,0.009574458003044128
+temporal_2022,temporal,Direct Utility Ensemble,81,0.03548191697336733
+temporal_2022,temporal,Marginal-Only Ensemble,81,1.7684263749979436
+temporal_2022,temporal,Gated BCDR,81,0.5797193750040606
+temporal_2023,temporal,Static,81,0.01843854202888906
+temporal_2023,temporal,Ungated Adaptive BCDR,81,0.3205055829603225
+temporal_2023,temporal,Standard Full Retraining,81,0.017885042005218565
+temporal_2023,temporal,Temporal Full Retraining,81,0.02078987506683916
+temporal_2023,temporal,Direct Utility RF,81,0.026822916930541396
+temporal_2023,temporal,Direct Utility HGB,81,0.006680959020741284
+temporal_2023,temporal,Direct Utility Ensemble,81,0.03414812497794628
+temporal_2023,temporal,Marginal-Only Ensemble,81,2.4608665419509634
+temporal_2023,temporal,Gated BCDR,81,0.6534459999529645
+temporal_2024,temporal,Static,81,0.025013750069774687
+temporal_2024,temporal,Ungated Adaptive BCDR,81,0.7108025830239058
+temporal_2024,temporal,Standard Full Retraining,81,0.14628808305133134
+temporal_2024,temporal,Temporal Full Retraining,81,0.03139116696547717
+temporal_2024,temporal,Direct Utility RF,81,0.02361479203682393
+temporal_2024,temporal,Direct Utility HGB,81,0.022609957959502935
+temporal_2024,temporal,Direct Utility Ensemble,81,0.057720249984413385
+temporal_2024,temporal,Marginal-Only Ensemble,81,2.5431763330707327
+temporal_2024,temporal,Gated BCDR,81,0.5284410410095006
+temporal_2025,temporal,Static,81,0.02209199999924749
+temporal_2025,temporal,Ungated Adaptive BCDR,81,0.3419301249086857
+temporal_2025,temporal,Standard Full Retraining,81,0.018894832930527627
+temporal_2025,temporal,Temporal Full Retraining,81,0.020627667079679668
+temporal_2025,temporal,Direct Utility RF,81,0.014304457930848002
+temporal_2025,temporal,Direct Utility HGB,81,0.010417875018902123
+temporal_2025,temporal,Direct Utility Ensemble,81,0.035376125015318394
+temporal_2025,temporal,Marginal-Only Ensemble,81,1.9595794999040663
+temporal_2025,temporal,Gated BCDR,81,0.7248871250776574
+geographic_amarillo,geographic,Static,36,0.0111107089323923
+geographic_amarillo,geographic,Ungated Adaptive BCDR,36,0.17062012490350753
+geographic_amarillo,geographic,Standard Full Retraining,36,0.010695374920032918
+geographic_amarillo,geographic,Temporal Full Retraining,36,0.011594709008932114
+geographic_amarillo,geographic,Direct Utility RF,36,0.025455207913182676
+geographic_amarillo,geographic,Direct Utility HGB,36,0.010943333036266267
+geographic_amarillo,geographic,Direct Utility Ensemble,36,0.035003499942831695
+geographic_amarillo,geographic,Marginal-Only Ensemble,36,0.8000124579994008
+geographic_amarillo,geographic,Gated BCDR,36,0.2557812089798972
+geographic_bakersfield,geographic,Static,36,0.00987891701515764
+geographic_bakersfield,geographic,Ungated Adaptive BCDR,36,0.1495881249429658
+geographic_bakersfield,geographic,Standard Full Retraining,36,0.009751749923452735
+geographic_bakersfield,geographic,Temporal Full Retraining,36,0.01042962505016476
+geographic_bakersfield,geographic,Direct Utility RF,36,0.013343417085707188
+geographic_bakersfield,geographic,Direct Utility HGB,36,0.006705333944410086
+geographic_bakersfield,geographic,Direct Utility Ensemble,36,0.03189837501849979
+geographic_bakersfield,geographic,Marginal-Only Ensemble,36,0.7639653329970315
+geographic_bakersfield,geographic,Gated BCDR,36,0.2148401669692248
+geographic_california,geographic,Static,90,0.011022292077541351
+geographic_california,geographic,Ungated Adaptive BCDR,90,0.3702594159403816
+geographic_california,geographic,Standard Full Retraining,90,0.015620167017914355
+geographic_california,geographic,Temporal Full Retraining,90,0.018115708022378385
+geographic_california,geographic,Direct Utility RF,90,0.027332209050655365
+geographic_california,geographic,Direct Utility HGB,90,0.008839832968078554
+geographic_california,geographic,Direct Utility Ensemble,90,0.03473262500483543
+geographic_california,geographic,Marginal-Only Ensemble,90,2.101372250006534
+geographic_california,geographic,Gated BCDR,90,1.8457942079985514
+geographic_kearney,geographic,Static,36,0.010842458927072585
+geographic_kearney,geographic,Ungated Adaptive BCDR,36,0.18433683400508016
+geographic_kearney,geographic,Standard Full Retraining,36,0.010609416989609599
+geographic_kearney,geographic,Temporal Full Retraining,36,0.011805749963968992
+geographic_kearney,geographic,Direct Utility RF,36,0.014188291970640421
+geographic_kearney,geographic,Direct Utility HGB,36,0.005739000043831766
+geographic_kearney,geographic,Direct Utility Ensemble,36,0.03420016705058515
+geographic_kearney,geographic,Marginal-Only Ensemble,36,0.859979624976404
+geographic_kearney,geographic,Gated BCDR,36,0.3590729159768671
+geographic_modesto,geographic,Static,36,0.009843625011853874
+geographic_modesto,geographic,Ungated Adaptive BCDR,36,0.14985724992584437
+geographic_modesto,geographic,Standard Full Retraining,36,0.00973308295942843
+geographic_modesto,geographic,Temporal Full Retraining,36,0.010200666962191463
+geographic_modesto,geographic,Direct Utility RF,36,0.025403082952834666
+geographic_modesto,geographic,Direct Utility HGB,36,0.006157124997116625
+geographic_modesto,geographic,Direct Utility Ensemble,36,0.031662499997764826
+geographic_modesto,geographic,Marginal-Only Ensemble,36,0.8445225410396233
+geographic_modesto,geographic,Gated BCDR,36,0.2536567079368979
+geographic_nebraska,geographic,Static,90,0.015034915995784104
+geographic_nebraska,geographic,Ungated Adaptive BCDR,90,0.33944591600447893
+geographic_nebraska,geographic,Standard Full Retraining,90,0.01861875003669411
+geographic_nebraska,geographic,Temporal Full Retraining,90,0.022322332952171564
+geographic_nebraska,geographic,Direct Utility RF,90,0.025201332988217473
+geographic_nebraska,geographic,Direct Utility HGB,90,0.00798012490849942
+geographic_nebraska,geographic,Direct Utility Ensemble,90,0.035233458038419485
+geographic_nebraska,geographic,Marginal-Only Ensemble,90,2.323890500003472
+geographic_nebraska,geographic,Gated BCDR,90,0.5183093340601772
+geographic_norfolk,geographic,Static,36,0.010745665989816189
+geographic_norfolk,geographic,Ungated Adaptive BCDR,36,0.15084379201289266
+geographic_norfolk,geographic,Standard Full Retraining,36,0.010544082964770496
+geographic_norfolk,geographic,Temporal Full Retraining,36,0.012280166032724082
+geographic_norfolk,geographic,Direct Utility RF,36,0.026158667053095996
+geographic_norfolk,geographic,Direct Utility HGB,36,0.0070575830759480596
+geographic_norfolk,geographic,Direct Utility Ensemble,36,0.034515707986429334
+geographic_norfolk,geographic,Marginal-Only Ensemble,36,0.993057000101544
+geographic_norfolk,geographic,Gated BCDR,36,0.25552254205103964
+geographic_plainview,geographic,Static,36,0.00994370796252042
+geographic_plainview,geographic,Ungated Adaptive BCDR,36,0.16557291604112834
+geographic_plainview,geographic,Standard Full Retraining,36,0.010541417053900659
+geographic_plainview,geographic,Temporal Full Retraining,36,0.01197300001513213
+geographic_plainview,geographic,Direct Utility RF,36,0.013627666980028152
+geographic_plainview,geographic,Direct Utility HGB,36,0.006232000072486699
+geographic_plainview,geographic,Direct Utility Ensemble,36,0.020847374922595918
+geographic_plainview,geographic,Marginal-Only Ensemble,36,0.9254560839617625
+geographic_plainview,geographic,Gated BCDR,36,0.3272434580139816
+geographic_texas,geographic,Static,90,0.015776292071677744
+geographic_texas,geographic,Ungated Adaptive BCDR,90,0.39414908294565976
+geographic_texas,geographic,Standard Full Retraining,90,0.018454625038430095
+geographic_texas,geographic,Temporal Full Retraining,90,0.021405583014711738
+geographic_texas,geographic,Direct Utility RF,90,0.026979333022609353
+geographic_texas,geographic,Direct Utility HGB,90,0.006530915969051421
+geographic_texas,geographic,Direct Utility Ensemble,90,0.035391999990679324
+geographic_texas,geographic,Marginal-Only Ensemble,90,2.539340041927062
+geographic_texas,geographic,Gated BCDR,90,0.8294987499248236

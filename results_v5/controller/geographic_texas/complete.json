@@ -1,0 +1,13 @@
+{
+  "FoldID": "geographic_texas",
+  "Scheme": "geographic",
+  "InnerFolds": 5,
+  "Contexts": 396,
+  "Configurations": 11,
+  "DecisionEvaluations": 4356,
+  "ControllerFeatures": 91,
+  "BestFixedConfiguration": "Direct",
+  "BestFixedRegret": 0.001658001960732747,
+  "OracleRegret": 0.0011225992280813459,
+  "RuntimeSeconds": 106.18947333295364
+}

@@ -1,0 +1,22 @@
+{
+  "FoldID": "temporal_2024",
+  "Scheme": "temporal",
+  "Contexts": 405,
+  "Model": "KNN",
+  "FeatureSet": "Climate",
+  "FeatureCount": 68,
+  "Threshold": 0.0005,
+  "FixedConfiguration": "Repair25",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.0011498841338364386,
+  "FixedObjective": 0.0014697857076891765,
+  "AdaptiveShiftedRegret": 0.0011498841338364386,
+  "FixedShiftedRegret": 0.0012301619291414786,
+  "AdaptiveHistoricalRegret": 0.0009895506599675431,
+  "FixedHistoricalRegret": 0.001229174438515241,
+  "ObjectiveImprovementPercent": 21.76518469183463,
+  "Accepted": 92,
+  "Improved": 10,
+  "Worsened": 4,
+  "RuntimeSeconds": 4.351151291979477
+}

@@ -1,0 +1,647 @@
+FoldID,Scheme,Condition,Method,Contexts,MeanRegret,MaxRegret
+geographic_amarillo,geographic,Climate Shift,Configuration Oracle,32,0.00016750037198230705,0.0043961864164761
+geographic_amarillo,geographic,Climate Shift,Direct Climate Only,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,Direct Utility Ensemble,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,Direct Utility HGB,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,Direct Utility RF,32,0.0007352185876970084,0.018708780994048935
+geographic_amarillo,geographic,Climate Shift,Fixed Repair25,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,Fixed Repair50,32,0.0010175666094398503,0.010062220062152072
+geographic_amarillo,geographic,Climate Shift,Fixed Repair75,32,0.0010024145285522854,0.010062220062152072
+geographic_amarillo,geographic,Climate Shift,Gated BCDR,32,0.0005713726861967562,0.008105700242607039
+geographic_amarillo,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.0010024145285522854,0.010062220062152072
+geographic_amarillo,geographic,Climate Shift,Marginal-Only Ensemble,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,Standard Full Retraining,32,0.0019826329170588228,0.0229315326880577
+geographic_amarillo,geographic,Climate Shift,Static,32,0.0009389920712781705,0.011763820322605256
+geographic_amarillo,geographic,Climate Shift,Temporal Full Retraining,32,0.012628961032821757,0.09471873879187831
+geographic_amarillo,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.00031806955361528624,0.004818213812255334
+geographic_amarillo,geographic,Climate Shift,V5.2 Residual Repair,32,0.0010024145285522854,0.010062220062152072
+geographic_amarillo,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.0007642634768583803,0.010062220062152072
+geographic_amarillo,geographic,Historical,Configuration Oracle,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Direct Climate Only,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Direct Utility Ensemble,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Direct Utility HGB,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Direct Utility RF,4,5.778078513257734e-05,0.00023112314053030936
+geographic_amarillo,geographic,Historical,Fixed Repair25,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Fixed Repair50,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Fixed Repair75,4,0.00034034652610606675,0.001361386104424267
+geographic_amarillo,geographic,Historical,Gated BCDR,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Inner-Selected Fixed Blend,4,0.00034034652610606675,0.001361386104424267
+geographic_amarillo,geographic,Historical,Marginal-Only Ensemble,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Standard Full Retraining,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Static,4,0.0,0.0
+geographic_amarillo,geographic,Historical,Temporal Full Retraining,4,0.002483476295567638,0.009702782041740243
+geographic_amarillo,geographic,Historical,Ungated Adaptive BCDR,4,0.0,0.0
+geographic_amarillo,geographic,Historical,V5.2 Residual Repair,4,0.0003981273112386441,0.001361386104424267
+geographic_amarillo,geographic,Historical,V5.3 Adaptive Controller,4,0.0,0.0
+geographic_bakersfield,geographic,Climate Shift,Configuration Oracle,32,0.002081211745499762,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Direct Climate Only,32,0.0021448392521616795,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Direct Utility Ensemble,32,0.0021448392521616795,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Direct Utility HGB,32,0.0021448392521616795,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Direct Utility RF,32,0.002191931743075866,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Fixed Repair25,32,0.0029639182452749387,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Fixed Repair50,32,0.002999570161429505,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Fixed Repair75,32,0.002935942654767588,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Gated BCDR,32,0.0029639182452749387,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.002999570161429505,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Marginal-Only Ensemble,32,0.0021448392521616795,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Standard Full Retraining,32,0.0021478090153642,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Static,32,0.0029639182452749387,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Temporal Full Retraining,32,0.0016406270710196125,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.0029639182452749387,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,V5.2 Residual Repair,32,0.002935942654767588,0.01534087181166266
+geographic_bakersfield,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.002999570161429505,0.01534087181166266
+geographic_bakersfield,geographic,Historical,Configuration Oracle,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Direct Climate Only,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Direct Utility Ensemble,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Direct Utility HGB,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Direct Utility RF,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Fixed Repair25,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Fixed Repair50,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Fixed Repair75,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Gated BCDR,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Inner-Selected Fixed Blend,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Marginal-Only Ensemble,4,0.00036550346321512217,0.0014620138528604887
+geographic_bakersfield,geographic,Historical,Standard Full Retraining,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Static,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,Temporal Full Retraining,4,0.0012533155104767768,0.005013262041907107
+geographic_bakersfield,geographic,Historical,Ungated Adaptive BCDR,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,V5.2 Residual Repair,4,0.001998013123072545,0.006530038639429692
+geographic_bakersfield,geographic,Historical,V5.3 Adaptive Controller,4,0.001998013123072545,0.006530038639429692
+geographic_california,geographic,Climate Shift,Configuration Oracle,80,0.0003616302598635518,0.013153706275005783
+geographic_california,geographic,Climate Shift,Direct Climate Only,80,0.0030475539711430173,0.020098494524254384
+geographic_california,geographic,Climate Shift,Direct Utility Ensemble,80,0.0032407750465113213,0.020098494524254384
+geographic_california,geographic,Climate Shift,Direct Utility HGB,80,0.0032924367649941762,0.020098494524254384
+geographic_california,geographic,Climate Shift,Direct Utility RF,80,0.005814254810086986,0.021347819130403956
+geographic_california,geographic,Climate Shift,Fixed Repair25,80,0.0014446620928560791,0.013153706275005783
+geographic_california,geographic,Climate Shift,Fixed Repair50,80,0.0014446620928560791,0.013153706275005783
+geographic_california,geographic,Climate Shift,Fixed Repair75,80,0.001335765729650934,0.013153706275005783
+geographic_california,geographic,Climate Shift,Gated BCDR,80,0.00527081424927967,0.021347819130403956
+geographic_california,geographic,Climate Shift,Inner-Selected Fixed Blend,80,0.0030475539711430173,0.020098494524254384
+geographic_california,geographic,Climate Shift,Marginal-Only Ensemble,80,0.0035143878471494555,0.020098494524254384
+geographic_california,geographic,Climate Shift,Standard Full Retraining,80,0.0044090761240046464,0.020799764359470174
+geographic_california,geographic,Climate Shift,Static,80,0.01852781942487499,0.04730839346546223
+geographic_california,geographic,Climate Shift,Temporal Full Retraining,80,0.005212015809042401,0.021347819130403956
+geographic_california,geographic,Climate Shift,Ungated Adaptive BCDR,80,0.004933736667383058,0.021347819130403956
+geographic_california,geographic,Climate Shift,V5.2 Residual Repair,80,0.001335765729650934,0.013153706275005783
+geographic_california,geographic,Climate Shift,V5.3 Adaptive Controller,80,0.005047857107821389,0.021347819130403956
+geographic_california,geographic,Historical,Configuration Oracle,10,0.0,0.0
+geographic_california,geographic,Historical,Direct Climate Only,10,0.002016847679411038,0.008700830691019679
+geographic_california,geographic,Historical,Direct Utility Ensemble,10,0.002322472681976895,0.008700830691019679
+geographic_california,geographic,Historical,Direct Utility HGB,10,0.002322472681976895,0.008700830691019679
+geographic_california,geographic,Historical,Direct Utility RF,10,0.003361012927657303,0.013412040154936022
+geographic_california,geographic,Historical,Fixed Repair25,10,0.0023276844599415814,0.008700830691019679
+geographic_california,geographic,Historical,Fixed Repair50,10,0.0023276844599415814,0.008700830691019679
+geographic_california,geographic,Historical,Fixed Repair75,10,0.001774268056686279,0.008700830691019679
+geographic_california,geographic,Historical,Gated BCDR,10,0.0011655619150822139,0.006121455118269115
+geographic_california,geographic,Historical,Inner-Selected Fixed Blend,10,0.002016847679411038,0.008700830691019679
+geographic_california,geographic,Historical,Marginal-Only Ensemble,10,0.002569220148370599,0.008700830691019679
+geographic_california,geographic,Historical,Standard Full Retraining,10,0.002263590306565544,0.006121455118269115
+geographic_california,geographic,Historical,Static,10,0.007397461365183178,0.023345464111645953
+geographic_california,geographic,Historical,Temporal Full Retraining,10,0.002592185296812688,0.008700830691019679
+geographic_california,geographic,Historical,Ungated Adaptive BCDR,10,0.0005534164032553023,0.005534164032553024
+geographic_california,geographic,Historical,V5.2 Residual Repair,10,0.001774268056686279,0.008700830691019679
+geographic_california,geographic,Historical,V5.3 Adaptive Controller,10,0.0011655619150822139,0.006121455118269115
+geographic_kearney,geographic,Climate Shift,Configuration Oracle,32,0.0009161972827766221,0.01037586458617501
+geographic_kearney,geographic,Climate Shift,Direct Climate Only,32,0.002411842265862635,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Direct Utility Ensemble,32,0.001368445803287769,0.014471952656356701
+geographic_kearney,geographic,Climate Shift,Direct Utility HGB,32,0.0009161972827766221,0.01037586458617501
+geographic_kearney,geographic,Climate Shift,Direct Utility RF,32,0.0019010492106349038,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Fixed Repair25,32,0.002411842265862635,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Fixed Repair50,32,0.0015823365550116444,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Fixed Repair75,32,0.0015823365550116444,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Gated BCDR,32,0.002721682985337877,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.0015823365550116444,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Marginal-Only Ensemble,32,0.0017457029936276125,0.014471952656356701
+geographic_kearney,geographic,Climate Shift,Standard Full Retraining,32,0.0027870279902039267,0.03863061278154001
+geographic_kearney,geographic,Climate Shift,Static,32,0.003440503365032807,0.03747420480659447
+geographic_kearney,geographic,Climate Shift,Temporal Full Retraining,32,0.0028664496809208753,0.021316456711520715
+geographic_kearney,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.004016886886487665,0.027750751177282984
+geographic_kearney,geographic,Climate Shift,V5.2 Residual Repair,32,0.0009161972827766221,0.01037586458617501
+geographic_kearney,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.0020345850755227914,0.021316456711520715
+geographic_kearney,geographic,Historical,Configuration Oracle,4,0.0,0.0
+geographic_kearney,geographic,Historical,Direct Climate Only,4,0.0026487338056838394,0.010594935222735358
+geographic_kearney,geographic,Historical,Direct Utility Ensemble,4,0.0,0.0
+geographic_kearney,geographic,Historical,Direct Utility HGB,4,0.0,0.0
+geographic_kearney,geographic,Historical,Direct Utility RF,4,0.0,0.0
+geographic_kearney,geographic,Historical,Fixed Repair25,4,0.0,0.0
+geographic_kearney,geographic,Historical,Fixed Repair50,4,0.0,0.0
+geographic_kearney,geographic,Historical,Fixed Repair75,4,0.0,0.0
+geographic_kearney,geographic,Historical,Gated BCDR,4,0.0,0.0
+geographic_kearney,geographic,Historical,Inner-Selected Fixed Blend,4,0.0,0.0
+geographic_kearney,geographic,Historical,Marginal-Only Ensemble,4,0.0026487338056838394,0.010594935222735358
+geographic_kearney,geographic,Historical,Standard Full Retraining,4,0.0,0.0
+geographic_kearney,geographic,Historical,Static,4,0.0,0.0
+geographic_kearney,geographic,Historical,Temporal Full Retraining,4,0.0,0.0
+geographic_kearney,geographic,Historical,Ungated Adaptive BCDR,4,0.0,0.0
+geographic_kearney,geographic,Historical,V5.2 Residual Repair,4,0.0,0.0
+geographic_kearney,geographic,Historical,V5.3 Adaptive Controller,4,0.0026487338056838394,0.010594935222735358
+geographic_modesto,geographic,Climate Shift,Configuration Oracle,32,0.0008984994780302444,0.006383799443298588
+geographic_modesto,geographic,Climate Shift,Direct Climate Only,32,0.00140383842460896,0.013561309123497955
+geographic_modesto,geographic,Climate Shift,Direct Utility Ensemble,32,0.00140383842460896,0.013561309123497955
+geographic_modesto,geographic,Climate Shift,Direct Utility HGB,32,0.00140383842460896,0.013561309123497955
+geographic_modesto,geographic,Climate Shift,Direct Utility RF,32,0.0011721585796881928,0.015352071868170114
+geographic_modesto,geographic,Climate Shift,Fixed Repair25,32,0.000980047514499649,0.006383799443298588
+geographic_modesto,geographic,Climate Shift,Fixed Repair50,32,0.0016118367872964556,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,Fixed Repair75,32,0.0016644296894119705,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,Gated BCDR,32,0.0016511114334638033,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.0016644296894119705,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,Marginal-Only Ensemble,32,0.00140383842460896,0.013561309123497955
+geographic_modesto,geographic,Climate Shift,Standard Full Retraining,32,0.002526764696109865,0.015352071868170114
+geographic_modesto,geographic,Climate Shift,Static,32,0.0016118367872964556,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,Temporal Full Retraining,32,0.0013861891779127881,0.015352071868170114
+geographic_modesto,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.0021308636793441194,0.015352071868170114
+geographic_modesto,geographic,Climate Shift,V5.2 Residual Repair,32,0.0016644296894119705,0.010317825901817512
+geographic_modesto,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.0015021494539375763,0.010317825901817512
+geographic_modesto,geographic,Historical,Configuration Oracle,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Direct Climate Only,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Direct Utility Ensemble,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Direct Utility HGB,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Direct Utility RF,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Fixed Repair25,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Fixed Repair50,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Fixed Repair75,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Gated BCDR,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Inner-Selected Fixed Blend,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Marginal-Only Ensemble,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Standard Full Retraining,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Static,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Temporal Full Retraining,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,Ungated Adaptive BCDR,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,V5.2 Residual Repair,4,0.00012027127490912837,0.00048108509963651347
+geographic_modesto,geographic,Historical,V5.3 Adaptive Controller,4,0.00012027127490912837,0.00048108509963651347
+geographic_nebraska,geographic,Climate Shift,Configuration Oracle,80,0.0006255812929243737,0.01062815340692691
+geographic_nebraska,geographic,Climate Shift,Direct Climate Only,80,0.0012411988924849182,0.01062815340692691
+geographic_nebraska,geographic,Climate Shift,Direct Utility Ensemble,80,0.0008713352970499966,0.01062815340692691
+geographic_nebraska,geographic,Climate Shift,Direct Utility HGB,80,0.0010798399192754465,0.02285357788539133
+geographic_nebraska,geographic,Climate Shift,Direct Utility RF,80,0.0013990392809049303,0.022208266759644935
+geographic_nebraska,geographic,Climate Shift,Fixed Repair25,80,0.0012411988924849182,0.01062815340692691
+geographic_nebraska,geographic,Climate Shift,Fixed Repair50,80,0.0011524927266678877,0.01810094006478702
+geographic_nebraska,geographic,Climate Shift,Fixed Repair75,80,0.0011196990353152026,0.01810094006478702
+geographic_nebraska,geographic,Climate Shift,Gated BCDR,80,0.004070813128042897,0.055906777232800575
+geographic_nebraska,geographic,Climate Shift,Inner-Selected Fixed Blend,80,0.0011524927266678877,0.01810094006478702
+geographic_nebraska,geographic,Climate Shift,Marginal-Only Ensemble,80,0.0012000125211104982,0.01062815340692691
+geographic_nebraska,geographic,Climate Shift,Standard Full Retraining,80,0.009795802702220593,0.36241190391564393
+geographic_nebraska,geographic,Climate Shift,Static,80,0.004146302981260843,0.055906777232800575
+geographic_nebraska,geographic,Climate Shift,Temporal Full Retraining,80,0.003821271931839056,0.05847776199336674
+geographic_nebraska,geographic,Climate Shift,Ungated Adaptive BCDR,80,0.004115202060483436,0.055906777232800575
+geographic_nebraska,geographic,Climate Shift,V5.2 Residual Repair,80,0.0016913637882683395,0.019658300398998407
+geographic_nebraska,geographic,Climate Shift,V5.3 Adaptive Controller,80,0.0011524927266678877,0.01810094006478702
+geographic_nebraska,geographic,Historical,Configuration Oracle,10,0.0010783070034646402,0.010783070034646403
+geographic_nebraska,geographic,Historical,Direct Climate Only,10,0.0029335181413924103,0.011995043445514275
+geographic_nebraska,geographic,Historical,Direct Utility Ensemble,10,0.00331978325236455,0.021202789078131223
+geographic_nebraska,geographic,Historical,Direct Utility HGB,10,0.004585694700117926,0.024654157923048037
+geographic_nebraska,geographic,Historical,Direct Utility RF,10,0.003565432576670213,0.012876212286541455
+geographic_nebraska,geographic,Historical,Fixed Repair25,10,0.0029335181413924103,0.011995043445514275
+geographic_nebraska,geographic,Historical,Fixed Repair50,10,0.0029335181413924103,0.011995043445514275
+geographic_nebraska,geographic,Historical,Fixed Repair75,10,0.0022778113480160676,0.011995043445514275
+geographic_nebraska,geographic,Historical,Gated BCDR,10,0.001734013796840983,0.010783070034646403
+geographic_nebraska,geographic,Historical,Inner-Selected Fixed Blend,10,0.0029335181413924103,0.011995043445514275
+geographic_nebraska,geographic,Historical,Marginal-Only Ensemble,10,0.0029335181413924103,0.011995043445514275
+geographic_nebraska,geographic,Historical,Standard Full Retraining,10,0.002487125573205573,0.012876212286541455
+geographic_nebraska,geographic,Historical,Static,10,0.001734013796840983,0.010783070034646403
+geographic_nebraska,geographic,Historical,Temporal Full Retraining,10,0.0011995043445514274,0.011995043445514275
+geographic_nebraska,geographic,Historical,Ungated Adaptive BCDR,10,0.001734013796840983,0.010783070034646403
+geographic_nebraska,geographic,Historical,V5.2 Residual Repair,10,0.0023659282321187858,0.012876212286541455
+geographic_nebraska,geographic,Historical,V5.3 Adaptive Controller,10,0.0022778113480160676,0.011995043445514275
+geographic_norfolk,geographic,Climate Shift,Configuration Oracle,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Direct Climate Only,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Direct Utility Ensemble,32,0.000425920126731448,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Direct Utility HGB,32,0.000425920126731448,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Direct Utility RF,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Fixed Repair25,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Fixed Repair50,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Fixed Repair75,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Gated BCDR,32,0.0015431528633497206,0.023655165431083258
+geographic_norfolk,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Marginal-Only Ensemble,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Climate Shift,Standard Full Retraining,32,0.004950960701334474,0.06680029771478968
+geographic_norfolk,geographic,Climate Shift,Static,32,0.0015431528633497206,0.023655165431083258
+geographic_norfolk,geographic,Climate Shift,Temporal Full Retraining,32,8.476044263333246e-05,0.001384761095788667
+geographic_norfolk,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.0016539491423681121,0.023655165431083258
+geographic_norfolk,geographic,Climate Shift,V5.2 Residual Repair,32,0.0008039289436283688,0.011765138081200943
+geographic_norfolk,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.0004362683785908393,0.011270461525565878
+geographic_norfolk,geographic,Historical,Configuration Oracle,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Direct Climate Only,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Direct Utility Ensemble,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Direct Utility HGB,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Direct Utility RF,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Fixed Repair25,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Fixed Repair50,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Fixed Repair75,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Gated BCDR,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Inner-Selected Fixed Blend,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Marginal-Only Ensemble,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Standard Full Retraining,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Static,4,0.0,0.0
+geographic_norfolk,geographic,Historical,Temporal Full Retraining,4,0.0015354998752482862,0.006141999500993145
+geographic_norfolk,geographic,Historical,Ungated Adaptive BCDR,4,0.0,0.0
+geographic_norfolk,geographic,Historical,V5.2 Residual Repair,4,0.0,0.0
+geographic_norfolk,geographic,Historical,V5.3 Adaptive Controller,4,0.0,0.0
+geographic_plainview,geographic,Climate Shift,Configuration Oracle,32,0.00040732375665990944,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Direct Climate Only,32,0.00046576064214858687,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Direct Utility Ensemble,32,0.0004603808821340982,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Direct Utility HGB,32,0.00046576064214858687,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Direct Utility RF,32,0.0007915843220195548,0.0145432156104629
+geographic_plainview,geographic,Climate Shift,Fixed Repair25,32,0.0004603808821340982,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Fixed Repair50,32,0.00040732375665990944,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Fixed Repair75,32,0.00040732375665990944,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Gated BCDR,32,0.0009235291624188312,0.014648592648647818
+geographic_plainview,geographic,Climate Shift,Inner-Selected Fixed Blend,32,0.00040732375665990944,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Marginal-Only Ensemble,32,0.00046576064214858687,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,Standard Full Retraining,32,0.0011716439518768829,0.014118744521112725
+geographic_plainview,geographic,Climate Shift,Static,32,0.0008704720369446424,0.014648592648647818
+geographic_plainview,geographic,Climate Shift,Temporal Full Retraining,32,0.002144554386890086,0.03650379634147016
+geographic_plainview,geographic,Climate Shift,Ungated Adaptive BCDR,32,0.0024353182329524027,0.01846571459513302
+geographic_plainview,geographic,Climate Shift,V5.2 Residual Repair,32,0.00040732375665990944,0.007435728607908643
+geographic_plainview,geographic,Climate Shift,V5.3 Adaptive Controller,32,0.0004603808821340982,0.007435728607908643
+geographic_plainview,geographic,Historical,Configuration Oracle,4,0.0,0.0
+geographic_plainview,geographic,Historical,Direct Climate Only,4,0.0,0.0
+geographic_plainview,geographic,Historical,Direct Utility Ensemble,4,0.0,0.0
+geographic_plainview,geographic,Historical,Direct Utility HGB,4,0.0,0.0
+geographic_plainview,geographic,Historical,Direct Utility RF,4,0.002789859584338694,0.011159438337354777
+geographic_plainview,geographic,Historical,Fixed Repair25,4,0.0,0.0
+geographic_plainview,geographic,Historical,Fixed Repair50,4,0.0,0.0
+geographic_plainview,geographic,Historical,Fixed Repair75,4,0.0,0.0
+geographic_plainview,geographic,Historical,Gated BCDR,4,0.0,0.0
+geographic_plainview,geographic,Historical,Inner-Selected Fixed Blend,4,0.0,0.0
+geographic_plainview,geographic,Historical,Marginal-Only Ensemble,4,0.0,0.0
+geographic_plainview,geographic,Historical,Standard Full Retraining,4,0.0,0.0
+geographic_plainview,geographic,Historical,Static,4,0.0,0.0
+geographic_plainview,geographic,Historical,Temporal Full Retraining,4,0.007941989379987913,0.020608519182596874
+geographic_plainview,geographic,Historical,Ungated Adaptive BCDR,4,0.002789859584338694,0.011159438337354777
+geographic_plainview,geographic,Historical,V5.2 Residual Repair,4,0.002789859584338694,0.011159438337354777
+geographic_plainview,geographic,Historical,V5.3 Adaptive Controller,4,0.0,0.0
+geographic_texas,geographic,Climate Shift,Configuration Oracle,80,0.0007634709019636685,0.009883254936746133
+geographic_texas,geographic,Climate Shift,Direct Climate Only,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Direct Utility Ensemble,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Direct Utility HGB,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Direct Utility RF,80,0.0019812438564653424,0.01989631111906942
+geographic_texas,geographic,Climate Shift,Fixed Repair25,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Fixed Repair50,80,0.0017859228107128297,0.01088153407503556
+geographic_texas,geographic,Climate Shift,Fixed Repair75,80,0.0016028247572121665,0.01088153407503556
+geographic_texas,geographic,Climate Shift,Gated BCDR,80,0.00523497055106562,0.06997781394840874
+geographic_texas,geographic,Climate Shift,Inner-Selected Fixed Blend,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Marginal-Only Ensemble,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Climate Shift,Standard Full Retraining,80,0.002393147758017736,0.03183193139352669
+geographic_texas,geographic,Climate Shift,Static,80,0.006434125027204271,0.06997781394840874
+geographic_texas,geographic,Climate Shift,Temporal Full Retraining,80,0.001999755399622609,0.016320951069786815
+geographic_texas,geographic,Climate Shift,Ungated Adaptive BCDR,80,0.00523497055106562,0.06997781394840874
+geographic_texas,geographic,Climate Shift,V5.2 Residual Repair,80,0.001582704533145203,0.01088153407503556
+geographic_texas,geographic,Climate Shift,V5.3 Adaptive Controller,80,0.0018933001649639486,0.012273413796154875
+geographic_texas,geographic,Historical,Configuration Oracle,10,0.0,0.0
+geographic_texas,geographic,Historical,Direct Climate Only,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Direct Utility Ensemble,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Direct Utility HGB,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Direct Utility RF,10,0.001487331944717296,0.009380773996889635
+geographic_texas,geographic,Historical,Fixed Repair25,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Fixed Repair50,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Fixed Repair75,10,7.778146147896515e-06,7.778146147896514e-05
+geographic_texas,geographic,Historical,Gated BCDR,10,0.007193473055966171,0.0663411189412435
+geographic_texas,geographic,Historical,Inner-Selected Fixed Blend,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Marginal-Only Ensemble,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Standard Full Retraining,10,0.0009458555458368601,0.009380773996889635
+geographic_texas,geographic,Historical,Static,10,0.008977153669115667,0.0663411189412435
+geographic_texas,geographic,Historical,Temporal Full Retraining,10,0.0012657191292664515,0.009380773996889635
+geographic_texas,geographic,Historical,Ungated Adaptive BCDR,10,0.007193473055966171,0.0663411189412435
+geographic_texas,geographic,Historical,V5.2 Residual Repair,10,7.778146147896515e-06,7.778146147896514e-05
+geographic_texas,geographic,Historical,V5.3 Adaptive Controller,10,0.0009458555458368601,0.009380773996889635
+temporal_2016,temporal,Climate Shift,Configuration Oracle,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Direct Climate Only,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Direct Utility Ensemble,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Direct Utility HGB,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Direct Utility RF,24,0.002318814577689519,0.020098494524254384
+temporal_2016,temporal,Climate Shift,Fixed Repair25,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Fixed Repair50,24,0.0021273561028807564,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Fixed Repair75,24,0.0032442179026139772,0.02175548613490319
+temporal_2016,temporal,Climate Shift,Gated BCDR,24,0.0024484595668548548,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Marginal-Only Ensemble,24,0.0019403827165335359,0.013153706275005783
+temporal_2016,temporal,Climate Shift,Standard Full Retraining,24,0.007032968048537244,0.055906777232800575
+temporal_2016,temporal,Climate Shift,Static,24,0.0038353785820754577,0.02175548613490319
+temporal_2016,temporal,Climate Shift,Temporal Full Retraining,24,0.0010331926935460377,0.009883254936746133
+temporal_2016,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.0027816402723452407,0.013153706275005783
+temporal_2016,temporal,Climate Shift,V5.2 Residual Repair,24,0.0037371567656244533,0.02175548613490319
+temporal_2016,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.0021273561028807564,0.013153706275005783
+temporal_2016,temporal,Historical,Configuration Oracle,3,0.0,0.0
+temporal_2016,temporal,Historical,Direct Climate Only,3,0.0,0.0
+temporal_2016,temporal,Historical,Direct Utility Ensemble,3,0.0,0.0
+temporal_2016,temporal,Historical,Direct Utility HGB,3,0.0,0.0
+temporal_2016,temporal,Historical,Direct Utility RF,3,0.0,0.0
+temporal_2016,temporal,Historical,Fixed Repair25,3,0.0,0.0
+temporal_2016,temporal,Historical,Fixed Repair50,3,0.0,0.0
+temporal_2016,temporal,Historical,Fixed Repair75,3,0.0,0.0
+temporal_2016,temporal,Historical,Gated BCDR,3,0.0,0.0
+temporal_2016,temporal,Historical,Inner-Selected Fixed Blend,3,0.0,0.0
+temporal_2016,temporal,Historical,Marginal-Only Ensemble,3,0.0,0.0
+temporal_2016,temporal,Historical,Standard Full Retraining,3,0.002040485039423038,0.006121455118269115
+temporal_2016,temporal,Historical,Static,3,0.0,0.0
+temporal_2016,temporal,Historical,Temporal Full Retraining,3,0.0,0.0
+temporal_2016,temporal,Historical,Ungated Adaptive BCDR,3,0.0,0.0
+temporal_2016,temporal,Historical,V5.2 Residual Repair,3,0.002040485039423038,0.006121455118269115
+temporal_2016,temporal,Historical,V5.3 Adaptive Controller,3,0.0,0.0
+temporal_2017,temporal,Climate Shift,Configuration Oracle,24,0.0008595581705307387,0.006271968154931473
+temporal_2017,temporal,Climate Shift,Direct Climate Only,24,0.001290695972436376,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Direct Utility Ensemble,24,0.0013679507757852344,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Direct Utility HGB,24,0.0013679507757852344,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Direct Utility RF,24,0.0034737335180576125,0.027087152514521873
+temporal_2017,temporal,Climate Shift,Fixed Repair25,24,0.0012719247313626076,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Fixed Repair50,24,0.0024005560861343526,0.027087152514521873
+temporal_2017,temporal,Climate Shift,Fixed Repair75,24,0.0024005560861343526,0.027087152514521873
+temporal_2017,temporal,Climate Shift,Gated BCDR,24,0.0020928188047170115,0.021555573040878295
+temporal_2017,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.0012719247313626076,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Marginal-Only Ensemble,24,0.0012344877756081906,0.006693685455715803
+temporal_2017,temporal,Climate Shift,Standard Full Retraining,24,0.008347455257667424,0.07693951632045559
+temporal_2017,temporal,Climate Shift,Static,24,0.0029119146546752787,0.021555573040878295
+temporal_2017,temporal,Climate Shift,Temporal Full Retraining,24,0.003330689800850384,0.027087152514521873
+temporal_2017,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.0022262818048940556,0.021555573040878295
+temporal_2017,temporal,Climate Shift,V5.2 Residual Repair,24,0.0021216525254795274,0.027087152514521873
+temporal_2017,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.0013679507757852344,0.006693685455715803
+temporal_2017,temporal,Historical,Configuration Oracle,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Direct Climate Only,3,0.004749692480415679,0.010783070034646403
+temporal_2017,temporal,Historical,Direct Utility Ensemble,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Direct Utility HGB,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Direct Utility RF,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Fixed Repair25,3,0.004749692480415679,0.010783070034646403
+temporal_2017,temporal,Historical,Fixed Repair50,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Fixed Repair75,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Gated BCDR,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Inner-Selected Fixed Blend,3,0.004749692480415679,0.010783070034646403
+temporal_2017,temporal,Historical,Marginal-Only Ensemble,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Standard Full Retraining,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Static,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,Temporal Full Retraining,3,0.0,0.0
+temporal_2017,temporal,Historical,Ungated Adaptive BCDR,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,V5.2 Residual Repair,3,0.0011553358022002118,0.0034660074066006352
+temporal_2017,temporal,Historical,V5.3 Adaptive Controller,3,0.0011553358022002118,0.0034660074066006352
+temporal_2018,temporal,Climate Shift,Configuration Oracle,24,0.0008872781570472601,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Direct Climate Only,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Direct Utility Ensemble,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Direct Utility HGB,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Direct Utility RF,24,0.0014461253637141347,0.008479145219909445
+temporal_2018,temporal,Climate Shift,Fixed Repair25,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Fixed Repair50,24,0.0011896930685855827,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Fixed Repair75,24,0.0011896930685855827,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Gated BCDR,24,0.0013659444777160228,0.008243314986797201
+temporal_2018,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Marginal-Only Ensemble,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Climate Shift,Standard Full Retraining,24,0.0024272479858588277,0.03877007794662857
+temporal_2018,temporal,Climate Shift,Static,24,0.0018867778110493543,0.012499999999999956
+temporal_2018,temporal,Climate Shift,Temporal Full Retraining,24,0.0033568342889807637,0.04050247023757425
+temporal_2018,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.0013659444777160228,0.008243314986797201
+temporal_2018,temporal,Climate Shift,V5.2 Residual Repair,24,0.0010544982057000367,0.005246797214100707
+temporal_2018,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.001022473019932806,0.005246797214100707
+temporal_2018,temporal,Historical,Configuration Oracle,3,0.0,0.0
+temporal_2018,temporal,Historical,Direct Climate Only,3,0.0,0.0
+temporal_2018,temporal,Historical,Direct Utility Ensemble,3,0.0,0.0
+temporal_2018,temporal,Historical,Direct Utility HGB,3,0.0,0.0
+temporal_2018,temporal,Historical,Direct Utility RF,3,0.0,0.0
+temporal_2018,temporal,Historical,Fixed Repair25,3,0.0,0.0
+temporal_2018,temporal,Historical,Fixed Repair50,3,0.0,0.0
+temporal_2018,temporal,Historical,Fixed Repair75,3,0.0,0.0
+temporal_2018,temporal,Historical,Gated BCDR,3,0.0,0.0
+temporal_2018,temporal,Historical,Inner-Selected Fixed Blend,3,0.0,0.0
+temporal_2018,temporal,Historical,Marginal-Only Ensemble,3,0.0,0.0
+temporal_2018,temporal,Historical,Standard Full Retraining,3,0.0,0.0
+temporal_2018,temporal,Historical,Static,3,0.0,0.0
+temporal_2018,temporal,Historical,Temporal Full Retraining,3,0.0,0.0
+temporal_2018,temporal,Historical,Ungated Adaptive BCDR,3,0.0,0.0
+temporal_2018,temporal,Historical,V5.2 Residual Repair,3,0.0,0.0
+temporal_2018,temporal,Historical,V5.3 Adaptive Controller,3,0.0,0.0
+temporal_2019,temporal,Climate Shift,Configuration Oracle,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Direct Climate Only,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Direct Utility Ensemble,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Direct Utility HGB,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Direct Utility RF,24,0.003809519196155182,0.020799764359470174
+temporal_2019,temporal,Climate Shift,Fixed Repair25,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Fixed Repair50,24,0.0007952587095458411,0.01132434517805625
+temporal_2019,temporal,Climate Shift,Fixed Repair75,24,0.0007952587095458411,0.01132434517805625
+temporal_2019,temporal,Climate Shift,Gated BCDR,24,0.0010416180323851998,0.024998832777244795
+temporal_2019,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Marginal-Only Ensemble,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Standard Full Retraining,24,0.0025834680909197355,0.020799764359470174
+temporal_2019,temporal,Climate Shift,Static,24,0.0020790843486019894,0.024998832777244795
+temporal_2019,temporal,Climate Shift,Temporal Full Retraining,24,0.0,0.0
+temporal_2019,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.0016336110154868781,0.024998832777244795
+temporal_2019,temporal,Climate Shift,V5.2 Residual Repair,24,0.0007952587095458411,0.01132434517805625
+temporal_2019,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.0,0.0
+temporal_2019,temporal,Historical,Configuration Oracle,3,0.0,0.0
+temporal_2019,temporal,Historical,Direct Climate Only,3,0.0,0.0
+temporal_2019,temporal,Historical,Direct Utility Ensemble,3,0.0,0.0
+temporal_2019,temporal,Historical,Direct Utility HGB,3,0.0,0.0
+temporal_2019,temporal,Historical,Direct Utility RF,3,0.0,0.0
+temporal_2019,temporal,Historical,Fixed Repair25,3,0.0,0.0
+temporal_2019,temporal,Historical,Fixed Repair50,3,0.0,0.0
+temporal_2019,temporal,Historical,Fixed Repair75,3,0.0,0.0
+temporal_2019,temporal,Historical,Gated BCDR,3,0.0,0.0
+temporal_2019,temporal,Historical,Inner-Selected Fixed Blend,3,0.0,0.0
+temporal_2019,temporal,Historical,Marginal-Only Ensemble,3,0.0,0.0
+temporal_2019,temporal,Historical,Standard Full Retraining,3,0.0,0.0
+temporal_2019,temporal,Historical,Static,3,0.0,0.0
+temporal_2019,temporal,Historical,Temporal Full Retraining,3,0.0,0.0
+temporal_2019,temporal,Historical,Ungated Adaptive BCDR,3,0.0059715291976579765,0.01791458759297393
+temporal_2019,temporal,Historical,V5.2 Residual Repair,3,0.0,0.0
+temporal_2019,temporal,Historical,V5.3 Adaptive Controller,3,0.0,0.0
+temporal_2020,temporal,Climate Shift,Configuration Oracle,24,0.001820088799130093,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Direct Climate Only,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Direct Utility Ensemble,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Direct Utility HGB,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Direct Utility RF,24,0.0018535947106331312,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Fixed Repair25,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Fixed Repair50,24,0.001820088799130093,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Fixed Repair75,24,0.0018940280926991644,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Gated BCDR,24,0.0037241699922666155,0.024982230142665318
+temporal_2020,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Marginal-Only Ensemble,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Climate Shift,Standard Full Retraining,24,0.004588810532736469,0.041372067813174485
+temporal_2020,temporal,Climate Shift,Static,24,0.0045975524252334045,0.024982230142665318
+temporal_2020,temporal,Climate Shift,Temporal Full Retraining,24,0.0016244016204504848,0.009766540814341584
+temporal_2020,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.0037241699922666155,0.024982230142665318
+temporal_2020,temporal,Climate Shift,V5.2 Residual Repair,24,0.0023295086784610453,0.012242415144138374
+temporal_2020,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.0018313369019853272,0.01062815340692691
+temporal_2020,temporal,Historical,Configuration Oracle,3,0.0,0.0
+temporal_2020,temporal,Historical,Direct Climate Only,3,0.0,0.0
+temporal_2020,temporal,Historical,Direct Utility Ensemble,3,0.0,0.0
+temporal_2020,temporal,Historical,Direct Utility HGB,3,0.0,0.0
+temporal_2020,temporal,Historical,Direct Utility RF,3,0.0008731424144115355,0.0026194272432346066
+temporal_2020,temporal,Historical,Fixed Repair25,3,0.0,0.0
+temporal_2020,temporal,Historical,Fixed Repair50,3,0.0,0.0
+temporal_2020,temporal,Historical,Fixed Repair75,3,0.0,0.0
+temporal_2020,temporal,Historical,Gated BCDR,3,0.0,0.0
+temporal_2020,temporal,Historical,Inner-Selected Fixed Blend,3,0.0,0.0
+temporal_2020,temporal,Historical,Marginal-Only Ensemble,3,0.0,0.0
+temporal_2020,temporal,Historical,Standard Full Retraining,3,0.0,0.0
+temporal_2020,temporal,Historical,Static,3,0.0,0.0
+temporal_2020,temporal,Historical,Temporal Full Retraining,3,0.0018386100523130795,0.005515830156939239
+temporal_2020,temporal,Historical,Ungated Adaptive BCDR,3,0.0,0.0
+temporal_2020,temporal,Historical,V5.2 Residual Repair,3,0.0,0.0
+temporal_2020,temporal,Historical,V5.3 Adaptive Controller,3,0.0,0.0
+temporal_2021,temporal,Climate Shift,Configuration Oracle,24,0.0014389202826948545,0.009277527143936593
+temporal_2021,temporal,Climate Shift,Direct Climate Only,24,0.002981910131283271,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Direct Utility Ensemble,24,0.002663703381191341,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Direct Utility HGB,24,0.002663703381191341,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Direct Utility RF,24,0.0019340022136612224,0.009277527143936593
+temporal_2021,temporal,Climate Shift,Fixed Repair25,24,0.002663703381191341,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Fixed Repair50,24,0.0017775645985632453,0.009277527143936593
+temporal_2021,temporal,Climate Shift,Fixed Repair75,24,0.0017775645985632453,0.009277527143936593
+temporal_2021,temporal,Climate Shift,Gated BCDR,24,0.0029691285360767677,0.010178326759660572
+temporal_2021,temporal,Climate Shift,Inner-Selected Fixed Blend,24,0.002981910131283271,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Marginal-Only Ensemble,24,0.002981910131283271,0.010485085044616649
+temporal_2021,temporal,Climate Shift,Standard Full Retraining,24,0.008547608844491877,0.06417160667791788
+temporal_2021,temporal,Climate Shift,Static,24,0.00378545334867512,0.019591795502360454
+temporal_2021,temporal,Climate Shift,Temporal Full Retraining,24,0.0025237642365966936,0.009502953599706876
+temporal_2021,temporal,Climate Shift,Ungated Adaptive BCDR,24,0.00415414115022381,0.022466500557828506
+temporal_2021,temporal,Climate Shift,V5.2 Residual Repair,24,0.0014389202826948545,0.009277527143936593
+temporal_2021,temporal,Climate Shift,V5.3 Adaptive Controller,24,0.0022268248376656474,0.009277527143936593
+temporal_2021,temporal,Historical,Configuration Oracle,3,0.0071252724808013035,0.011995043445514275
+temporal_2021,temporal,Historical,Direct Climate Only,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Direct Utility Ensemble,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Direct Utility HGB,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Direct Utility RF,3,0.0031269246656298786,0.009380773996889635
+temporal_2021,temporal,Historical,Fixed Repair25,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Fixed Repair50,3,0.0071252724808013035,0.011995043445514275
+temporal_2021,temporal,Historical,Fixed Repair75,3,0.0071252724808013035,0.011995043445514275
+temporal_2021,temporal,Historical,Gated BCDR,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Inner-Selected Fixed Blend,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Marginal-Only Ensemble,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Standard Full Retraining,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Static,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,Temporal Full Retraining,3,0.0010361226017684781,0.0031083678053054342
+temporal_2021,temporal,Historical,Ungated Adaptive BCDR,3,0.008161395082569781,0.011995043445514275
+temporal_2021,temporal,Historical,V5.2 Residual Repair,3,0.0071252724808013035,0.011995043445514275
+temporal_2021,temporal,Historical,V5.3 Adaptive Controller,3,0.008161395082569781,0.011995043445514275
+temporal_2022,temporal,Climate Shift,Configuration Oracle,72,0.0006246984900113578,0.011270461525565878
+temporal_2022,temporal,Climate Shift,Direct Climate Only,72,0.0009402599403800135,0.011270461525565878
+temporal_2022,temporal,Climate Shift,Direct Utility Ensemble,72,0.0010921935115973684,0.011270461525565878
+temporal_2022,temporal,Climate Shift,Direct Utility HGB,72,0.001032370353647673,0.011270461525565878
+temporal_2022,temporal,Climate Shift,Direct Utility RF,72,0.0023398669213726547,0.01557230343114624
+temporal_2022,temporal,Climate Shift,Fixed Repair25,72,0.0011826254012654396,0.014743054255763166
+temporal_2022,temporal,Climate Shift,Fixed Repair50,72,0.0012175998105217298,0.014743054255763166
+temporal_2022,temporal,Climate Shift,Fixed Repair75,72,0.0015032866784240873,0.014743054255763166
+temporal_2022,temporal,Climate Shift,Gated BCDR,72,0.0010039177351838775,0.012273413796154875
+temporal_2022,temporal,Climate Shift,Inner-Selected Fixed Blend,72,0.0011826254012654396,0.014743054255763166
+temporal_2022,temporal,Climate Shift,Marginal-Only Ensemble,72,0.0009402599403800135,0.011270461525565878
+temporal_2022,temporal,Climate Shift,Standard Full Retraining,72,0.002047907678993859,0.025174417304268393
+temporal_2022,temporal,Climate Shift,Static,72,0.0010039177351838775,0.012273413796154875
+temporal_2022,temporal,Climate Shift,Temporal Full Retraining,72,0.0017119609675078555,0.014743054255763166
+temporal_2022,temporal,Climate Shift,Ungated Adaptive BCDR,72,0.0013165067781656242,0.035570819368373474
+temporal_2022,temporal,Climate Shift,V5.2 Residual Repair,72,0.0019216752143377074,0.014743054255763166
+temporal_2022,temporal,Climate Shift,V5.3 Adaptive Controller,72,0.001191859719131881,0.014743054255763166
+temporal_2022,temporal,Historical,Configuration Oracle,9,0.0004900637351593381,0.0024674746639370415
+temporal_2022,temporal,Historical,Direct Climate Only,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Direct Utility Ensemble,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Direct Utility HGB,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Direct Utility RF,9,0.0032565201057061944,0.013839296746003149
+temporal_2022,temporal,Historical,Fixed Repair25,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Fixed Repair50,9,0.0004900637351593381,0.0024674746639370415
+temporal_2022,temporal,Historical,Fixed Repair75,9,0.0017300013281987578,0.011159438337354777
+temporal_2022,temporal,Historical,Gated BCDR,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Inner-Selected Fixed Blend,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Marginal-Only Ensemble,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Standard Full Retraining,9,0.003722100218846484,0.013839296746003149
+temporal_2022,temporal,Historical,Static,9,0.0012186268389108301,0.0065570679337634274
+temporal_2022,temporal,Historical,Temporal Full Retraining,9,0.002319716642155899,0.013839296746003149
+temporal_2022,temporal,Historical,Ungated Adaptive BCDR,9,0.0019010712279100685,0.0065570679337634274
+temporal_2022,temporal,Historical,V5.2 Residual Repair,9,0.002040632614908512,0.011159438337354777
+temporal_2022,temporal,Historical,V5.3 Adaptive Controller,9,0.0017300013281987578,0.011159438337354777
+temporal_2023,temporal,Climate Shift,Configuration Oracle,72,0.0007168326123729261,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Direct Climate Only,72,0.0007168326123729261,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Direct Utility Ensemble,72,0.0008655410657850862,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Direct Utility HGB,72,0.0008609418427364679,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Direct Utility RF,72,0.0024325123883060687,0.01861917732661833
+temporal_2023,temporal,Climate Shift,Fixed Repair25,72,0.0008563264546776703,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Fixed Repair50,72,0.001159176308377024,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Fixed Repair75,72,0.001159176308377024,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Gated BCDR,72,0.0017503334150784906,0.021316456711520715
+temporal_2023,temporal,Climate Shift,Inner-Selected Fixed Blend,72,0.0008563264546776703,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Marginal-Only Ensemble,72,0.0007168326123729261,0.01534087181166266
+temporal_2023,temporal,Climate Shift,Standard Full Retraining,72,0.00505986588941545,0.10548992943742408
+temporal_2023,temporal,Climate Shift,Static,72,0.0023443183232095314,0.021316456711520715
+temporal_2023,temporal,Climate Shift,Temporal Full Retraining,72,0.014011688466701236,0.2764788770051274
+temporal_2023,temporal,Climate Shift,Ungated Adaptive BCDR,72,0.0021022253527319045,0.01670638834280902
+temporal_2023,temporal,Climate Shift,V5.2 Residual Repair,72,0.0014209037671475905,0.01534087181166266
+temporal_2023,temporal,Climate Shift,V5.3 Adaptive Controller,72,0.0007214318354215445,0.01534087181166266
+temporal_2023,temporal,Historical,Configuration Oracle,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Direct Climate Only,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Direct Utility Ensemble,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Direct Utility HGB,9,0.0020542397533970494,0.012876212286541455
+temporal_2023,temporal,Historical,Direct Utility RF,9,0.0011404458894327025,0.005534164032553024
+temporal_2023,temporal,Historical,Fixed Repair25,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Fixed Repair50,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Fixed Repair75,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Gated BCDR,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Inner-Selected Fixed Blend,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Marginal-Only Ensemble,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Standard Full Retraining,9,0.0031323266469237433,0.012876212286541455
+temporal_2023,temporal,Historical,Static,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,Temporal Full Retraining,9,0.009861039216196929,0.05590634561259633
+temporal_2023,temporal,Historical,Ungated Adaptive BCDR,9,0.0006235494993368876,0.005534164032553024
+temporal_2023,temporal,Historical,V5.2 Residual Repair,9,0.0020542397533970494,0.012876212286541455
+temporal_2023,temporal,Historical,V5.3 Adaptive Controller,9,0.0006235494993368876,0.005534164032553024
+temporal_2024,temporal,Climate Shift,Configuration Oracle,72,0.001421019971713366,0.01165281145042496
+temporal_2024,temporal,Climate Shift,Direct Climate Only,72,0.002040732398113057,0.014471952656356701
+temporal_2024,temporal,Climate Shift,Direct Utility Ensemble,72,0.0018992604753250261,0.014471952656356701
+temporal_2024,temporal,Climate Shift,Direct Utility HGB,72,0.0016982611328756276,0.01165281145042496
+temporal_2024,temporal,Climate Shift,Direct Utility RF,72,0.002135775104507783,0.01646749366508715
+temporal_2024,temporal,Climate Shift,Fixed Repair25,72,0.002132203723774706,0.014471952656356701
+temporal_2024,temporal,Climate Shift,Fixed Repair50,72,0.0018718551080418018,0.01165281145042496
+temporal_2024,temporal,Climate Shift,Fixed Repair75,72,0.0018977342832271497,0.01165281145042496
+temporal_2024,temporal,Climate Shift,Gated BCDR,72,0.003047818000351652,0.023655165431083258
+temporal_2024,temporal,Climate Shift,Inner-Selected Fixed Blend,72,0.002132203723774706,0.014471952656356701
+temporal_2024,temporal,Climate Shift,Marginal-Only Ensemble,72,0.002040732398113057,0.014471952656356701
+temporal_2024,temporal,Climate Shift,Standard Full Retraining,72,0.0026397864685888126,0.03863061278154001
+temporal_2024,temporal,Climate Shift,Static,72,0.003568293067109909,0.03747420480659447
+temporal_2024,temporal,Climate Shift,Temporal Full Retraining,72,0.0034777636542806267,0.022470671544374266
+temporal_2024,temporal,Climate Shift,Ungated Adaptive BCDR,72,0.0032613166567164236,0.027750751177282984
+temporal_2024,temporal,Climate Shift,V5.2 Residual Repair,72,0.0021109575036184014,0.015352071868170114
+temporal_2024,temporal,Climate Shift,V5.3 Adaptive Controller,72,0.0017614535666875357,0.01165281145042496
+temporal_2024,temporal,Historical,Configuration Oracle,9,0.0009667589656688532,0.008700830691019679
+temporal_2024,temporal,Historical,Direct Climate Only,9,0.002143973990417226,0.010594935222735358
+temporal_2024,temporal,Historical,Direct Utility Ensemble,9,0.0009667589656688532,0.008700830691019679
+temporal_2024,temporal,Historical,Direct Utility HGB,9,0.0009667589656688532,0.008700830691019679
+temporal_2024,temporal,Historical,Direct Utility RF,9,0.0009667589656688532,0.008700830691019679
+temporal_2024,temporal,Historical,Fixed Repair25,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Fixed Repair50,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Fixed Repair75,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Gated BCDR,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Inner-Selected Fixed Blend,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Marginal-Only Ensemble,9,0.002143973990417226,0.010594935222735358
+temporal_2024,temporal,Historical,Standard Full Retraining,9,0.0007255598488255213,0.006530038639429692
+temporal_2024,temporal,Historical,Static,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,Temporal Full Retraining,9,0.003765865532836051,0.016876559033262573
+temporal_2024,temporal,Historical,Ungated Adaptive BCDR,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,V5.2 Residual Repair,9,0.0016923188144943745,0.008700830691019679
+temporal_2024,temporal,Historical,V5.3 Adaptive Controller,9,0.0016923188144943745,0.008700830691019679
+temporal_2025,temporal,Climate Shift,Configuration Oracle,72,0.00024159931248278322,0.01088153407503556
+temporal_2025,temporal,Climate Shift,Direct Climate Only,72,0.0008426711669381301,0.013561309123497955
+temporal_2025,temporal,Climate Shift,Direct Utility Ensemble,72,0.0011454684019863483,0.014980223166349949
+temporal_2025,temporal,Climate Shift,Direct Utility HGB,72,0.0011454684019863483,0.014980223166349949
+temporal_2025,temporal,Climate Shift,Direct Utility RF,72,0.002211802288542166,0.06272233855864551
+temporal_2025,temporal,Climate Shift,Fixed Repair25,72,0.0005660120262896063,0.012072230090874991
+temporal_2025,temporal,Climate Shift,Fixed Repair50,72,0.0009703065034547959,0.012072230090874991
+temporal_2025,temporal,Climate Shift,Fixed Repair75,72,0.0014291050945074112,0.019534325976607758
+temporal_2025,temporal,Climate Shift,Gated BCDR,72,0.0009732555796315357,0.012072230090874991
+temporal_2025,temporal,Climate Shift,Inner-Selected Fixed Blend,72,0.0008426711669381301,0.013561309123497955
+temporal_2025,temporal,Climate Shift,Marginal-Only Ensemble,72,0.0008426711669381301,0.013561309123497955
+temporal_2025,temporal,Climate Shift,Standard Full Retraining,72,0.0024533357475655195,0.060919505944160623
+temporal_2025,temporal,Climate Shift,Static,72,0.0009732555796315357,0.012072230090874991
+temporal_2025,temporal,Climate Shift,Temporal Full Retraining,72,0.002594434014521878,0.06272233855864551
+temporal_2025,temporal,Climate Shift,Ungated Adaptive BCDR,72,0.0012942717170929725,0.0184503348782451
+temporal_2025,temporal,Climate Shift,V5.2 Residual Repair,72,0.001898933129119543,0.022062480410872554
+temporal_2025,temporal,Climate Shift,V5.3 Adaptive Controller,72,0.0008426711669381301,0.013561309123497955
+temporal_2025,temporal,Historical,Configuration Oracle,9,0.0,0.0
+temporal_2025,temporal,Historical,Direct Climate Only,9,0.0,0.0
+temporal_2025,temporal,Historical,Direct Utility Ensemble,9,0.0006137471877328456,0.0055237246895956105
+temporal_2025,temporal,Historical,Direct Utility HGB,9,0.0006137471877328456,0.0055237246895956105
+temporal_2025,temporal,Historical,Direct Utility RF,9,0.0013874286738242301,0.0055237246895956105
+temporal_2025,temporal,Historical,Fixed Repair25,9,0.0,0.0
+temporal_2025,temporal,Historical,Fixed Repair50,9,0.0006137471877328456,0.0055237246895956105
+temporal_2025,temporal,Historical,Fixed Repair75,9,0.0006137471877328456,0.0055237246895956105
+temporal_2025,temporal,Historical,Gated BCDR,9,0.0,0.0
+temporal_2025,temporal,Historical,Inner-Selected Fixed Blend,9,0.0,0.0
+temporal_2025,temporal,Historical,Marginal-Only Ensemble,9,0.0,0.0
+temporal_2025,temporal,Historical,Standard Full Retraining,9,0.001170776303500302,0.0055237246895956105
+temporal_2025,temporal,Historical,Static,9,0.0,0.0
+temporal_2025,temporal,Historical,Temporal Full Retraining,9,2.568034894781215e-05,0.00023112314053030936
+temporal_2025,temporal,Historical,Ungated Adaptive BCDR,9,0.0,0.0
+temporal_2025,temporal,Historical,V5.2 Residual Repair,9,0.0006394275366806577,0.0055237246895956105
+temporal_2025,temporal,Historical,V5.3 Adaptive Controller,9,0.0,0.0

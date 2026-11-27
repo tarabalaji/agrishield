@@ -1,0 +1,22 @@
+{
+  "FoldID": "geographic_california",
+  "Scheme": "geographic",
+  "Contexts": 396,
+  "Model": "Ridge",
+  "FeatureSet": "Full",
+  "FeatureCount": 91,
+  "Threshold": 0.001,
+  "FixedConfiguration": "Direct",
+  "AdaptiveEnabled": true,
+  "AdaptiveObjective": 0.001125688045397071,
+  "FixedObjective": 0.0013537508403564694,
+  "AdaptiveShiftedRegret": 0.001125688045397071,
+  "FixedShiftedRegret": 0.0013537508403564694,
+  "AdaptiveHistoricalRegret": 0.0009510622275962096,
+  "FixedHistoricalRegret": 0.0011666311601710242,
+  "ObjectiveImprovementPercent": 16.84673339883911,
+  "Accepted": 143,
+  "Improved": 25,
+  "Worsened": 12,
+  "RuntimeSeconds": 5.029936208971776
+}

@@ -1,0 +1,22 @@
+{
+  "Version": "V6",
+  "BaselineCount": 10,
+  "TotalMethodsIncludingV6": 11,
+  "DevelopmentRows": 5874,
+  "DevelopmentContexts": 534,
+  "DevelopmentLocations": 9,
+  "NewTrainedRegressors": 14,
+  "MarginalTrainingPairs": 29370,
+  "FullRetrainingOOFGrouping": "Region",
+  "DevelopmentDatasetSHA256": "c49f127a6a9725d544f8b56825252065d0ac9646f3028212bbe29347a8e30a7b",
+  "V6ManifestSHA256": "5aa23b0a9e54c8bcbe33f07096dafe9c9949cda190f20b47453dddf82a5a6725",
+  "FreezeTimestampUTC": "2026-11-27T19:58:08.583740+00:00",
+  "TrainingRuntimesSeconds": {
+    "StandardFullRetraining": 68.91698954196181,
+    "TemporalFullRetraining": 290.1825138749555,
+    "DirectUtilityModels": 2.1914296658942476,
+    "MarginalOnlyEnsemble": 12.705481875105761
+  },
+  "TotalRuntimeSeconds": 374.3453402079176,
+  "IndependentValidationPerformed": false
+}
