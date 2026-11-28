@@ -435,7 +435,8 @@ print("\nGATE ACCEPTANCE SUMMARY")
 
 gate_logs["ProposedChange"] = gate_logs["StaticTarget"] != gate_logs["AdaptiveTarget"]
 
-print(gate_logs.groupby("Scheme")[["ProposedChange", "Accepted"]].sum().to_string())
+print(gate_logs.groupby("Scheme"
+)[["ProposedChange", "Accepted"]].sum().to_string())
 
 print("\nTotal decisions:", len(decisions))
 

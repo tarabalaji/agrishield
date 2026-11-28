@@ -77,7 +77,7 @@ for module in MODULES:
 print("\nTEST 4: DATASET INTEGRITY")
 
 required_features = list(
-    set(feature for config in MODULES.values() for feature in config["features"])
+    {feature for config in MODULES.values() for feature in config["features"]} 
 )
 
 assert not data[required_features + targets].isna().any().any()
